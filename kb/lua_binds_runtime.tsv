@@ -1,0 +1,905 @@
+table	function	signature	native_rva	invoker_rva	form
+AI	AddCoverEntity	AI.AddCoverEntity(entityID)	dd12a0	14cc810	member
+AI	AutoDisable	AI.AutoDisable()	dd3df0	de2ec0	functor
+AI	BreakEvent	AI.BreakEvent(entityID, pos, radius)	dd1260	dd5a20	member
+AI	ChangeParameter	AI.ChangeParameter()	dd9e00	0	handler
+AI	EditNavMarkup	AI.EditNavMarkup(markupGUID, setFlags, unsetFlags)	dd41f0	dd4550	member
+AI	EnableWeaponAccessory	AI.EnableWeaponAccessory()	dda180	0	handler
+AI	GetBehaviorVariable	AI.GetBehaviorVariable(entityId, variableName)	dd4110	dd5aa0	member
+AI	GetFactionOf	AI.GetFactionOf(entityID)	dd2d80	14cc810	member
+AI	Hostile	AI.Hostile()	dd2e70	dd12d0	functor
+AI	IsEnabled	AI.IsEnabled()	dd36b0	0	handler
+AI	PlayCommunication	AI.PlayCommunication(entityId, commName, channelName, contextExpirity, [skipSound], [skipAnimation], [targetId], [target])	dd3990	dd5a60	member
+AI	PlayDeathCommunication	AI.PlayDeathCommunication(entityId, commName, channelName, contextExpirity)	dd3c10	dd5a60	member
+AI	ProcessBalancedDamage	AI.ProcessBalancedDamage()	dd3830	ddfc50	functor
+AI	RemoveCoverEntity	AI.RemoveCoverEntity(entityID)	dd12d0	14cc810	member
+AI	ResetParameters	AI.ResetParameters()	de29e0	0	handler
+AI	SetBehaviorVariable	AI.SetBehaviorVariable(entityId, variableName, value)	dd4050	dd5a80	member
+AI	SetPostures	AI.SetPostures(entityId, templateName, postures)	ddfc50	dd5a40	member
+AI	SetRefPointDirection	AI.SetRefPointDirection()	dd3290	dd2d80	functor
+AI	SetRefPointPosition	AI.SetRefPointPosition()	dd3100	dd2d80	functor
+AI	SetStance	AI.SetStance()	dd3520	dd2d80	functor
+AI	UpdateGlobalPerceptionScale	AI.UpdateGlobalPerceptionScale(visualScale, audioScale, [filterType], [faction])	de2ec0	dd5ac0	member
+ActionMapManager	EnableActionFilter	ActionMapManager.EnableActionFilter(name, enable)	1a12ab0	1a1ea34	member
+ActionMapManager	EnableActionMap	ActionMapManager.EnableActionMap(name, enable)	1a12af8	1a1ea34	member
+ActionMapManager	LoadFromXML	ActionMapManager.LoadFromXML(name)	1a12b28	1b391bc	member
+Actor	CreateActor	Actor.CreateActor(channelId, actorParams)	1a18bec	1a1ea20	member
+Arcade	RadicalActive	Arcade.RadicalActive()	160330	4711dc	functor
+Arcade	RadicalRendererInitialised	Arcade.RadicalRendererInitialised()	1603a0	4711dc	functor
+Arcade	StartRadical	Arcade.StartRadical(entityId)	15edc0	648334	member
+Arcade	StopRadical	Arcade.StopRadical()	160304	4711dc	functor
+Boids	CreateFlock	Boids.CreateFlock(entity,nType,tParamsTable)	951b4c	942034	member
+Boids	EnableFlock	Boids.EnableFlock(entity,bEnable)	93711c	942048	member
+Boids	OnBoidHit	Boids.OnBoidHit(boidEntity,hit)	9371ec	93cf20	member
+Boids	SetAttractionPoint	Boids.SetAttractionPoint(entity,point)	93f20c	942070	member
+Boids	SetFlockParams	Boids.SetFlockParams(entity,tParamsTable)	95056c	93cf0c	member
+Boids	SetFlockPercentEnabled	Boids.SetFlockPercentEnabled(entity,fPercentage)	93717c	94205c	member
+ClaimLocations	Claimed	ClaimLocations.Claimed(entityId)	3a2634	648334	member
+ClaimLocations	Enabled	ClaimLocations.Enabled(entityId)	3a1d08	648334	member
+ClaimLocations	IsInCombat	ClaimLocations.IsInCombat()	36cd2c	25df250	functor
+ClaimLocations	OverrideInteractEntity	ClaimLocations.OverrideInteractEntity(entityId,overrideId)	368388	5804d0	member
+ClaimLocations	UnBlock	ClaimLocations.UnBlock(entityId)	3a1d38	648334	member
+ClaimLocations	UnHideIcon	ClaimLocations.UnHideIcon(entityId)	39bdb0	648334	member
+CryAction	ActivateExtensionForGameObject	CryAction.ActivateExtensionForGameObject(entityId, extension, activate)	1abf6a8	7fd0d0	member
+CryAction	AutoDisablePhysics	CryAction.AutoDisablePhysics(entityId, bUseAutoDisable)	1ac384c	53f18c	member
+CryAction	BanPlayer	CryAction.BanPlayer(playerId, message)	1abf758	53f128	member
+CryAction	BindGameObjectToNetwork	CryAction.BindGameObjectToNetwork(entityId)	1abf66c	648334	member
+CryAction	ClearEntityTags	CryAction.ClearEntityTags(entityId)	1abf850	648334	member
+CryAction	ClearStaticTag	CryAction.ClearStaticTag(entityId, staticId)	1abf850	53f128	member
+CryAction	ConnectToServer	CryAction.ConnectToServer(server)	1abf594	1acbed4	member
+CryAction	CreateGameObjectForEntity	CryAction.CreateGameObjectForEntity(entityId)	1abf630	648334	member
+CryAction	DontSyncPhysics	CryAction.DontSyncPhysics(entityId)	1abf87c	648334	member
+CryAction	ForceGameObjectUpdate	CryAction.ForceGameObjectUpdate(entityId, force)	1abf5e4	53f18c	member
+CryAction	GetClassName	CryAction.GetClassName(classId)	1ac3c04	1af9bec	member
+CryAction	GetPlayerList	CryAction.GetPlayerList()	1acfb90	1b2ebfc	member
+CryAction	GetServer	CryAction.GetServer(number)	1ac34ac	1af9bec	member
+CryAction	GetServerTime	CryAction.GetServerTime()	1ac3534	1b2ebfc	member
+CryAction	GetWaterInfo	CryAction.GetWaterInfo(pos)	1ac7810	188100	member
+CryAction	HasAI	CryAction.HasAI(entityId)	1ac3b68	648334	member
+CryAction	IsChannelOnHold	CryAction.IsChannelOnHold(channelId)	1ac35c0	1af9bec	member
+CryAction	IsChannelSpecial	CryAction.IsChannelSpecial(entityId/channelId)	1ac31f8	1b2ebfc	member
+CryAction	IsClient	CryAction.IsClient()	1ac3368	1b2ebfc	member
+CryAction	IsGameObjectProbablyVisible	CryAction.IsGameObjectProbablyVisible(entityId)	1ac3440	648334	member
+CryAction	IsGameStarted	CryAction.IsGameStarted()	1ac30a0	1b2ebfc	member
+CryAction	IsImmersivenessEnabled	CryAction.IsImmersivenessEnabled()	1ac318c	1b2ebfc	member
+CryAction	IsRMIServer	CryAction.IsRMIServer()	1ac3114	1b2ebfc	member
+CryAction	IsServer	CryAction.IsServer()	1ac33d4	1b2ebfc	member
+CryAction	LoadXML	CryAction.LoadXML(definitionFile, dataFile)	1ac2f9c	3de538	member
+CryAction	PauseGame	CryAction.PauseGame(pause)	1ac3660	4d1344	member
+CryAction	Persistant2DText	CryAction.Persistant2DText(text, size, color, name, timeout)	1abf828	1ac8dc0	member
+CryAction	PersistantArrow	CryAction.PersistantArrow(pos, radius, color, dir, name, timeout)	1abf828	1ac8dac	member
+CryAction	PersistantEntityTag	CryAction.PersistantEntityTag(entityId, text)	1ad3600	53f128	member
+CryAction	PersistantLine	CryAction.PersistantLine(start, end, color, name, timeout)	1abf828	1ac8d98	member
+CryAction	PersistantSphere	CryAction.PersistantSphere(pos, radius, color, name, timeout)	1abf828	1ac8d84	member
+CryAction	PreLoadADB	CryAction.PreLoadADB(adbFileName)	1abf8d4	1b391bc	member
+CryAction	RefreshPings	CryAction.RefreshPings()	1abf550	1b2ebfc	member
+CryAction	RegisterWithAI	CryAction.RegisterWithAI()	1ac38e0	72bbc	functor
+CryAction	ResetToNormalCamera	CryAction.ResetToNormalCamera()	1abf7e8	72bbc	functor
+CryAction	SaveXML	CryAction.SaveXML(definitionFile, dataFile, dataTable)	1ac2fe0	1ac8d70	member
+CryAction	SendGameplayEvent	CryAction.SendGameplayEvent(entityId, event, [desc], [value], [ID|ptr], [str])	1ac36d4	3323b4	member
+CryAction	SetNetworkParent	CryAction.SetNetworkParent(entityId, parentId)	1abf710	5804d0	member
+CryAction	SetViewCamera	CryAction.SetViewCamera()	1acfd0c	72bbc	functor
+DialogSystem	CreateSession	DialogSystem.CreateSession(scriptID)	1b0f358	1b391bc	member
+DialogSystem	DeleteSession	DialogSystem.DeleteSession(sessionID)	1b18b9c	1af9bec	member
+DialogSystem	IsEntityInDialog	DialogSystem.IsEntityInDialog(entityID)	1af6ae8	648334	member
+DialogSystem	Play	DialogSystem.Play(sessionID)	1b1a578	1af9bec	member
+DialogSystem	SetActor	DialogSystem.SetActor(sessionID, actorID, entityID)	1b080f0	1af9c44	member
+DialogSystem	Stop	DialogSystem.Stop(sessionID)	1b1bb7c	1af9bec	member
+Emergent	DeleteActivity	Emergent.DeleteActivity(entityId)	398690	648334	member
+Emergent	DisablePopulationArea	Emergent.DisablePopulationArea(entityId, immediate)	36e238	53f18c	member
+Emergent	DiscoverEntity	Emergent.DiscoverEntity(entityId)	39629c	648334	member
+Emergent	EnableActivity	Emergent.EnableActivity(entityId, enable)	37e648	53f18c	member
+Emergent	EnableActivityGroupPoint	Emergent.EnableActivityGroupPoint(entityId, bEnable)	382c98	53f18c	member
+Emergent	EnableAlarmArea	Emergent.EnableAlarmArea(entityId, bDefaultEnabled)	377664	53f18c	member
+Emergent	EnableDiscoveryArea	Emergent.EnableDiscoveryArea(entityId, bDefaultEnabled)	3777a4	53f18c	member
+Emergent	EnableDynamicPatrolArea	Emergent.EnableDynamicPatrolArea(entityId, bDefaultEnabled)	3772a4	53f18c	member
+Emergent	EnableDynamicStimsArea	Emergent.EnableDynamicStimsArea(entityId, bDefaultEnabled)	377344	53f18c	member
+Emergent	EnableExplorationDriversArea	Emergent.EnableExplorationDriversArea(entityId, bDefaultEnabled)	3775c4	53f18c	member
+Emergent	EnableKnowledgebaseArea	Emergent.EnableKnowledgebaseArea(entityId, bDefaultEnabled)	377704	53f18c	member
+Emergent	EnableMapRegionArea	Emergent.EnableMapRegionArea(entityId, bDefaultEnabled)	377484	53f18c	member
+Emergent	EnablePacingArea	Emergent.EnablePacingArea(entityId, bDefaultEnabled)	377858	53f18c	member
+Emergent	EnablePopulationArea	Emergent.EnablePopulationArea(entityId, immediate)	36e1b0	53f18c	member
+Emergent	EnableReinforcementArea	Emergent.EnableReinforcementArea(entityId, bDefaultEnabled)	377524	53f18c	member
+Emergent	EnableUprisingArea	Emergent.EnableUprisingArea(entityId, bDefaultEnabled)	3773e4	53f18c	member
+Emergent	EnableUprisingEventArea	Emergent.EnableUprisingEventArea(entityId, bDefaultEnabled)	377204	53f18c	member
+Emergent	FastTravelToEntity	Emergent.FastTravelToEntity(entityId)	367344	648334	member
+Emergent	GetFastTravelDestinationForLocalPlayer	Emergent.GetFastTravelDestinationForLocalPlayer()	368a28	0	handler
+Emergent	GetNameForGroupCrc	Emergent.GetNameForGroupCrc(groupNameCrc)	371654	1b391bc	member
+Emergent	IsActivityEnabled	Emergent.IsActivityEnabled(entityId)	37e5b0	648334	member
+Emergent	KillPopulationArea	Emergent.KillPopulationArea(entityId)	37cf1c	648334	member
+Emergent	MapRegionAreaFanfare	Emergent.MapRegionAreaFanfare(entityId)	382ce4	648334	member
+Emergent	MapRegionAreaSetState	Emergent.MapRegionAreaSetState(entityId, state)	3986fc	3323b4	member
+Emergent	OnAlarmAreaPropertyChanged	Emergent.OnAlarmAreaPropertyChanged(entityId)	377614	53f18c	member
+Emergent	OnDiscoveryAreaPropertyChanged	Emergent.OnDiscoveryAreaPropertyChanged(entityId)	377754	53f18c	member
+Emergent	OnDynamicPatrolAreaPropertyChanged	Emergent.OnDynamicPatrolAreaPropertyChanged(entityId)	377254	53f18c	member
+Emergent	OnDynamicStimsAreaPropertyChanged	Emergent.OnDynamicStimsAreaPropertyChanged(entityId)	3772f4	53f18c	member
+Emergent	OnExplorationDriversAreaPropertyChanged	Emergent.OnExplorationDriversAreaPropertyChanged(entityId)	377574	53f18c	member
+Emergent	OnKnowledgebaseAreaPropertyChanged	Emergent.OnKnowledgebaseAreaPropertyChanged(entityId)	3776b4	53f18c	member
+Emergent	OnMapRegionAreaPropertyChanged	Emergent.OnMapRegionAreaPropertyChanged(entityId)	377434	53f18c	member
+Emergent	OnPacingAreaPropertyChanged	Emergent.OnPacingAreaPropertyChanged(entityId)	3777f4	53f18c	member
+Emergent	OnReinforcementAreaPropertyChanged	Emergent.OnReinforcementAreaPropertyChanged(entityId)	3774d4	53f18c	member
+Emergent	OnUprisingAreaPropertyChanged	Emergent.OnUprisingAreaPropertyChanged(entityId)	377394	53f18c	member
+Emergent	OnUprisingEventAreaPropertyChanged	Emergent.OnUprisingEventAreaPropertyChanged(entityId)	3771b4	53f18c	member
+Emergent	RegisterActivityGroupPoint	Emergent.RegisterActivityGroupPoint(entityId, pGroupName, bEnabledAtStart)	3896f8	7fd0d0	member
+Emergent	RegisterAlarmArea	Emergent.RegisterAlarmArea(entityId, bDefaultEnabled)	382f50	53f18c	member
+Emergent	RegisterDiscoverable	Emergent.RegisterDiscoverable(entityId, category, radius)	389730	3742b8	member
+Emergent	RegisterDiscoveryArea	Emergent.RegisterDiscoveryArea(entityId, bDefaultEnabled)	382ff0	53f18c	member
+Emergent	RegisterDynamicPatrolArea	Emergent.RegisterDynamicPatrolArea(entityId, bDefaultEnabled)	382d70	53f18c	member
+Emergent	RegisterDynamicStimsArea	Emergent.RegisterDynamicStimsArea(entityId, bDefaultEnabled)	382dc0	53f18c	member
+Emergent	RegisterExplorationDriversArea	Emergent.RegisterExplorationDriversArea(entityId, bDefaultEnabled)	382f00	53f18c	member
+Emergent	RegisterHideSpot	Emergent.RegisterHideSpot(entityId)	3673e0	648334	member
+Emergent	RegisterKnowledgebaseArea	Emergent.RegisterKnowledgebaseArea(entityId, bDefaultEnabled)	382fa0	53f18c	member
+Emergent	RegisterMapRegionArea	Emergent.RegisterMapRegionArea(entityId, bDefaultEnabled)	382e60	53f18c	member
+Emergent	RegisterPacingArea	Emergent.RegisterPacingArea(entityId, bDefaultEnabled)	383040	53f18c	member
+Emergent	RegisterReinforcementArea	Emergent.RegisterReinforcementArea(entityId, bDefaultEnabled)	382eb0	53f18c	member
+Emergent	RegisterSafeHouse	Emergent.RegisterSafeHouse(entityId)	367388	648334	member
+Emergent	RegisterUprisingArea	Emergent.RegisterUprisingArea(entityId, bDefaultEnabled)	382e10	53f18c	member
+Emergent	RegisterUprisingEventArea	Emergent.RegisterUprisingEventArea(entityId, bDefaultEnabled)	382d20	53f18c	member
+Emergent	RegisterUprisingEventPoint	Emergent.RegisterUprisingEventPoint(entityId, pCategory)	3672c8	53f128	member
+Emergent	RegisterWithEmergentSpawnManager	Emergent.RegisterWithEmergentSpawnManager()	36dfe4	0	handler
+Emergent	ResetPopulationArea	Emergent.ResetPopulationArea()	36e150	0	handler
+Emergent	SpawnActivity	Emergent.SpawnActivity(entityId)	3a3e00	648334	member
+Emergent	UnregisterActivityGroupPoint	Emergent.UnregisterActivityGroupPoint(entityId)	37af90	648334	member
+Emergent	UnregisterAlarmArea	Emergent.UnregisterAlarmArea(entityId)	389944	648334	member
+Emergent	UnregisterDiscoverable	Emergent.UnregisterDiscoverable(entityId)	396270	648334	member
+Emergent	UnregisterDiscoveryArea	Emergent.UnregisterDiscoveryArea(entityId)	3899cc	648334	member
+Emergent	UnregisterDynamicPatrolArea	Emergent.UnregisterDynamicPatrolArea(entityId)	3897ac	648334	member
+Emergent	UnregisterDynamicStimsArea	Emergent.UnregisterDynamicStimsArea(entityId)	3897f0	648334	member
+Emergent	UnregisterExplorationDriversArea	Emergent.UnregisterExplorationDriversArea(entityId)	389900	648334	member
+Emergent	UnregisterHideSpot	Emergent.UnregisterHideSpot(entityId)	36740c	648334	member
+Emergent	UnregisterKnowledgebaseArea	Emergent.UnregisterKnowledgebaseArea(entityId)	389988	648334	member
+Emergent	UnregisterMapRegionArea	Emergent.UnregisterMapRegionArea(entityId)	389878	648334	member
+Emergent	UnregisterPacingArea	Emergent.UnregisterPacingArea(entityId)	389a10	648334	member
+Emergent	UnregisterReinforcementArea	Emergent.UnregisterReinforcementArea(entityId)	3898bc	648334	member
+Emergent	UnregisterSafeHouse	Emergent.UnregisterSafeHouse(entityId)	3673b4	648334	member
+Emergent	UnregisterUprisingArea	Emergent.UnregisterUprisingArea(entityId)	389834	648334	member
+Emergent	UnregisterUprisingEventArea	Emergent.UnregisterUprisingEventArea(entityId)	389768	648334	member
+Emergent	UnregisterUprisingEventPoint	Emergent.UnregisterUprisingEventPoint(entityId)	367318	648334	member
+Emergent	UnregisterWithEmergentSpawnManager	Emergent.UnregisterWithEmergentSpawnManager()	36e044	0	handler
+Emergent	UpdateActivity	Emergent.UpdateActivity(entityId)	3a51ac	648334	member
+Emergent	UpdatePopulationAreaProperties	Emergent.UpdatePopulationAreaProperties()	3a9650	0	handler
+Emergent	UpdateSpawnActivity	Emergent.UpdateSpawnActivity()	36e0bc	0	handler
+Entity	Activate	Entity.Activate(bActive)	792d0	14cc6f0	member
+Entity	ActivateOutput	Entity.ActivateOutput()	bd540	79420	functor
+Entity	ActivatePlayerPhysics	Entity.ActivatePlayerPhysics(bEnable)	79ff0	14cc8b0	member
+Entity	AddConstraint	Entity.AddConstraint()	94410	78410	functor
+Entity	AddImpulse	Entity.AddImpulse()	78500	78410	functor
+Entity	AnglesToGlobal	Entity.AnglesToGlobal(slot, dir)	97570	b1b40	member
+Entity	AnglesToLocal	Entity.AnglesToLocal(slot, dir)	96c50	b1b40	member
+Entity	AttachChild	Entity.AttachChild(childEntityId, flags)	76cd0	a4380	member
+Entity	AttachSurfaceEffect	Entity.AttachSurfaceEffect(nSlot, effect, countPerUnit, form, type, countScale, sizeScale)	9acd0	a46a0	member
+Entity	AwakeCharacterPhysics	Entity.AwakeCharacterPhysics(nSlot,sRootBoneName,nAwake)	78280	a4220	member
+Entity	AwakeEnvironment	Entity.AwakeEnvironment()	7d4e0	79420	functor
+Entity	AwakePhysics	Entity.AwakePhysics(nAwake)	781b0	14cc6f0	member
+Entity	BreakToPieces	Entity.BreakToPieces(nSlot, nPiecesSlot, fExplodeImp, vHitPt, vHitImp, fLifeTime, fSpeed)	7e6d0	a4680	member
+Entity	CalcWorldAnglesFromRelativeDir	Entity.CalcWorldAnglesFromRelativeDir(vDir)	8c090	a4300	member
+Entity	ChangeAttachmentMaterial	Entity.ChangeAttachmentMaterial(attachmentName, materialName)	7a770	a45c0	member
+Entity	CharacterUpdateAlways	Entity.CharacterUpdateAlways(characterSlot, alwaysUpdate)	7d0f0	a4400	member
+Entity	CharacterUpdateOnRender	Entity.CharacterUpdateOnRender(characterSlot, bUpdateOnRender)	7d170	a4400	member
+Entity	CheckCollisions	Entity.CheckCollisions()	98340	79420	functor
+Entity	CheckShaderParamCallbacks	Entity.CheckShaderParamCallbacks()	74530	0	handler
+Entity	CloneMaterial	Entity.CloneMaterial(nSlot)	7ad10	14cc6f0	member
+Entity	CopySlotTM	Entity.CopySlotTM(srcSlot,destSlot,includeTranslation)	759e0	a42e0	member
+Entity	CountLinks	Entity.CountLinks()	7c920	dd4550	member
+Entity	CreateBoneAttachment	Entity.CreateBoneAttachment(characterSlot, boneName, attachmentName, bCallProjectAndSetDefaultPose)	762e0	a4240	member
+Entity	CreateCameraProxy	Entity.CreateCameraProxy()	7e630	79420	functor
+Entity	CreateEntityGroup	Entity.CreateEntityGroup()	7ea50	79420	functor
+Entity	CreateLink	Entity.CreateLink(name)	7c0c0	14c6aa0	member
+Entity	CreateRenderProxy	Entity.CreateRenderProxy()	8d1a0	0	handler
+Entity	CreateSkinAttachment	Entity.CreateSkinAttachment(characterSlot, attachmentName)	76420	a4200	member
+Entity	Damage	Entity.Damage()	14ae590	79420	functor
+Entity	DeleteParticleEmitter	Entity.DeleteParticleEmitter(slot)	7e960	14cc6f0	member
+Entity	DeleteThis	Entity.DeleteThis()	73a90	0	handler
+Entity	DestroyAttachment	Entity.DestroyAttachment(characterSlot, attachmentName)	764b0	a4200	member
+Entity	DestroyEntityGroup	Entity.DestroyEntityGroup()	7eae0	79420	functor
+Entity	DestroyPhysics	Entity.DestroyPhysics()	76040	0	handler
+Entity	DetachAll	Entity.DetachAll()	76e40	76cd0	functor
+Entity	DetachThis	Entity.DetachThis()	76d70	76cd0	functor
+Entity	DisableAnimationEvent	Entity.DisableAnimationEvent(nSlot,sAnimation)	1274050	a4200	member
+Entity	DrawSlot	Entity.DrawSlot(nSlot,nEnable)	75de0	84cd0	member
+Entity	EnableBoneAnimation	Entity.EnableBoneAnimation(characterSlot, layer, boneName, enable)	77990	a4440	member
+Entity	EnableBoneAnimationAll	Entity.EnableBoneAnimationAll(characterSlot, layer, enable)	77990	a42e0	member
+Entity	EnableBubbleManagement	Entity.EnableBubbleManagement(enable)	14ae590	14cc6f0	member
+Entity	EnableDecals	Entity.EnableDecals(slot, enable)	7cfc0	a4400	member
+Entity	EnableInheritXForm	Entity.EnableInheritXForm(bEnable)	77110	14cc8b0	member
+Entity	EnablePhysics	Entity.EnablePhysics(bEnable)	b2b60	14cc8b0	member
+Entity	EnableProceduralFacialAnimation	Entity.EnableProceduralFacialAnimation(enable)	779e0	14cc8b0	member
+Entity	FadeGlobalDensity	Entity.FadeGlobalDensity(nSlot,fFadeTime,fNewGlobalDensity)	75040	a4280	member
+Entity	ForceCharacterUpdate	Entity.ForceCharacterUpdate(characterSlot, alwaysUpdate)	7d030	a4400	member
+Entity	ForwardTriggerEventsTo	Entity.ForwardTriggerEventsTo(entityId)	79080	14cc810	member
+Entity	FreeAllSlots	Entity.FreeAllSlots()	75f70	dd4550	member
+Entity	FreeSlot	Entity.FreeSlot(nSlot)	75f20	14cc6f0	member
+Entity	GetAIName	Entity.GetAIName()	73e70	0	handler
+Entity	GetAngles	Entity.GetAngles()	8bdb0	0	handler
+Entity	GetAnimationLength	Entity.GetAnimationLength(characterSlot, animation)	7a190	a4200	member
+Entity	GetAnimationTime	Entity.GetAnimationTime(nSlot,nLayer)	79520	84cd0	member
+Entity	GetArchetype	Entity.GetArchetype()	74420	0	handler
+Entity	GetAttachmentBone	Entity.GetAttachmentBone(characterSlot, attachmentName)	76560	a4200	member
+Entity	GetAttachmentCGF	Entity.GetAttachmentCGF(characterSlot, attachmentName)	76690	a4200	member
+Entity	GetBoneAngularVelocity	Entity.GetBoneAngularVelocity(characterSlot, boneName)	96030	a4200	member
+Entity	GetBoneDir	Entity.GetBoneDir()	95b70	79420	functor
+Entity	GetBoneLocal	Entity.GetBoneLocal()	a8320	a4340	member
+Entity	GetBoneNameFromTable	Entity.GetBoneNameFromTable()	79c40	79420	functor
+Entity	GetBonePos	Entity.GetBonePos()	95930	79420	functor
+Entity	GetBoneVelocity	Entity.GetBoneVelocity(characterSlot, boneName)	95e80	a4200	member
+Entity	GetCenterOfMassPos	Entity.GetCenterOfMassPos()	8af80	0	handler
+Entity	GetCharacter	Entity.GetCharacter(nSlot)	75c80	14cc6f0	member
+Entity	GetChild	Entity.GetChild(nIndex)	77070	14cc6f0	member
+Entity	GetChildCount	Entity.GetChildCount()	76fd0	76cd0	functor
+Entity	GetCurAnimation	Entity.GetCurAnimation()	79890	79420	functor
+Entity	GetDirectionVector	Entity.GetDirectionVector()	8e540	90220	functor
+Entity	GetDistance	Entity.GetDistance()	7dd60	0	handler
+Entity	GetEntitiesInsideArea	Entity.GetEntitiesInsideArea(areaId, entityId)	c3f40	a4660	member
+Entity	GetEntityMaterial	Entity.GetEntityMaterial()	7a420	79420	functor
+Entity	GetExplosionImpulse	Entity.GetExplosionImpulse()	79ed0	79420	functor
+Entity	GetExplosionObstruction	Entity.GetExplosionObstruction()	79dc0	79420	functor
+Entity	GetFlags	Entity.GetFlags()	74010	dd4550	member
+Entity	GetFlagsExtended	Entity.GetFlagsExtended()	741e0	dd4550	member
+Entity	GetFullName	Entity.GetFullName()	b2990	0	handler
+Entity	GetGeomCachePrecachedTime	Entity.GetGeomCachePrecachedTime()	77370	dd4550	member
+Entity	GetGravity	Entity.GetGravity()	980a0	dd4550	member
+Entity	GetHelperAngles	Entity.GetHelperAngles()	8fad0	779e0	functor
+Entity	GetHelperDir	Entity.GetHelperDir()	77a40	779e0	functor
+Entity	GetHelperPos	Entity.GetHelperPos()	8f590	779e0	functor
+Entity	GetLink	Entity.GetLink(idx)	7c720	14cc6f0	member
+Entity	GetLinkEntityId	Entity.GetLinkEntityId(idx)	7c830	14cc6f0	member
+Entity	GetLinkName	Entity.GetLinkName(targetId)	7c200	14cc810	member
+Entity	GetLinkTarget	Entity.GetLinkTarget(name)	7c420	14c6aa0	member
+Entity	GetLocalAngles	Entity.GetLocalAngles()	8ce70	0	handler
+Entity	GetLocalBBox	Entity.GetLocalBBox()	94c20	78ee0	functor
+Entity	GetLocalPos	Entity.GetLocalPos()	8c8c0	0	handler
+Entity	GetLocalScale	Entity.GetLocalScale()	73c70	0	handler
+Entity	GetLodRatio	Entity.GetLodRatio()	7ce90	79420	functor
+Entity	GetMass	Entity.GetMass()	7bb40	79420	functor
+Entity	GetMaterial	Entity.GetMaterial()	7a4f0	79420	functor
+Entity	GetMaterialFloat	Entity.GetMaterialFloat(nSlot,nSubMtlId,sParamName)	7aec0	a4600	member
+Entity	GetMaterialVec3	Entity.GetMaterialVec3(nSlot,nSubMtlId,sParamName)	7b0c0	a4600	member
+Entity	GetName	Entity.GetName()	74330	0	handler
+Entity	GetObjectModelName	Entity.GetObjectModelName(slot)	76220	14cc6f0	member
+Entity	GetParent	Entity.GetParent()	76f00	76cd0	functor
+Entity	GetPhysicalStats	Entity.GetPhysicalStats()	7d880	79420	functor
+Entity	GetPos	Entity.GetPos()	8aea0	0	handler
+Entity	GetProjectedWorldBBox	Entity.GetProjectedWorldBBox()	950c0	78ee0	functor
+Entity	GetScale	Entity.GetScale()	73c70	0	handler
+Entity	GetSlotAngles	Entity.GetSlotAngles(nSlot)	8d9d0	14cc6f0	member
+Entity	GetSlotCount	Entity.GetSlotCount()	75740	dd4550	member
+Entity	GetSlotHelperPos	Entity.GetSlotHelperPos(slot, helperName, objectSpace)	90220	a4460	member
+Entity	GetSlotPos	Entity.GetSlotPos(nSlot)	8d6d0	14cc6f0	member
+Entity	GetSlotScale	Entity.GetSlotScale(nSlot)	75900	14cc6f0	member
+Entity	GetSlotWorldDir	Entity.GetSlotWorldDir(slot)	8e4a0	14cc6f0	member
+Entity	GetSlotWorldPos	Entity.GetSlotWorldPos(slot)	8e400	14cc6f0	member
+Entity	GetSpeed	Entity.GetSpeed()	7b940	79420	functor
+Entity	GetState	Entity.GetState()	797d0	79420	functor
+Entity	GetSubmergedVolume	Entity.GetSubmergedVolume(slot, planeNormal, planeOrigin)	7bdf0	a42c0	member
+Entity	GetTimeSinceLastSeen	Entity.GetTimeSinceLastSeen()	7ca30	79420	functor
+Entity	GetTouchedPoint	Entity.GetTouchedPoint()	962e0	79420	functor
+Entity	GetTouchedSurfaceID	Entity.GetTouchedSurfaceID()	961d0	79420	functor
+Entity	GetTriggerBBox	Entity.GetTriggerBBox()	78f70	b3380	functor
+Entity	GetUpdateRadius	Entity.GetUpdateRadius()	791e0	79080	functor
+Entity	GetVelocity	Entity.GetVelocity()	97da0	79420	functor
+Entity	GetVelocityEx	Entity.GetVelocityEx()	97ef0	79420	functor
+Entity	GetViewDistRatio	Entity.GetViewDistRatio()	7cb10	79420	functor
+Entity	GetVolume	Entity.GetVolume(slot)	7bcd0	14cc6f0	member
+Entity	GetWind	Entity.GetWind(wind)	98240	dd4550	member
+Entity	GetWorldAngles	Entity.GetWorldAngles()	8bff0	0	handler
+Entity	GetWorldBBox	Entity.GetWorldBBox()	94fb0	78ee0	functor
+Entity	GetWorldBoundsCenter	Entity.GetWorldBoundsCenter()	8b0c0	0	handler
+Entity	GetWorldDir	Entity.GetWorldDir()	8af10	0	handler
+Entity	GetWorldPos	Entity.GetWorldPos()	8aea0	0	handler
+Entity	GetWorldScale	Entity.GetWorldScale()	73c70	0	handler
+Entity	GotoState	Entity.GotoState(sState)	79610	14c6aa0	member
+Entity	HasFlags	Entity.HasFlags(flags)	740b0	14cc6f0	member
+Entity	HasFlagsExtended	Entity.HasFlagsExtended(flags)	74280	14cc6f0	member
+Entity	Hide	Entity.Hide()	7d2c0	79420	functor
+Entity	HideAllAttachments	Entity.HideAllAttachments(characterSlot, hide, hideShadow)	76ab0	a45a0	member
+Entity	HideAttachment	Entity.HideAttachment(characterSlot, attachmentName, hide, hideShadow)	76a00	a4580	member
+Entity	HideAttachmentMaster	Entity.HideAttachmentMaster(characterSlot, hide)	76bc0	a4400	member
+Entity	IgnorePhysicsUpdatesOnSlot	Entity.IgnorePhysicsUpdatesOnSlot(nSlot)	75ea0	14cc6f0	member
+Entity	IntersectRay	Entity.IntersectRay(slot, rayOrigin, rayDir, maxDistance)	99ed0	a43a0	member
+Entity	InvalidateTrigger	Entity.InvalidateTrigger()	79030	b3380	functor
+Entity	Invisible	Entity.Invisible()	7d3d0	79420	functor
+Entity	IsActive	Entity.IsActive()	79330	dd4550	member
+Entity	IsAnimationRunning	Entity.IsAnimationRunning(characterSlot, layer)	78410	84cd0	member
+Entity	IsColliding	Entity.IsColliding()	78330	90220	functor
+Entity	IsEntityInside	Entity.IsEntityInside(EntityId)	8c490	14cc810	member
+Entity	IsEntityInsideArea	Entity.IsEntityInsideArea(areaId, entityId)	ba2f0	a4660	member
+Entity	IsGeomCacheStreaming	Entity.IsGeomCacheStreaming()	77300	dd4550	member
+Entity	IsHidden	Entity.IsHidden()	79ba0	79420	functor
+Entity	IsInState	Entity.IsInState(sState)	796f0	14c6aa0	member
+Entity	IsPointInsideArea	Entity.IsPointInsideArea(areaId, point)	ba140	b1b40	member
+Entity	IsSlotCharacter	Entity.IsSlotCharacter(slot)	75650	14cc6f0	member
+Entity	IsSlotGeometry	Entity.IsSlotGeometry(slot)	75560	14cc6f0	member
+Entity	IsSlotLight	Entity.IsSlotLight(slot)	75470	14cc6f0	member
+Entity	IsSlotParticleEmitter	Entity.IsSlotParticleEmitter(slot)	75380	14cc6f0	member
+Entity	IsSlotValid	Entity.IsSlotValid(nSlot)	75d30	14cc6f0	member
+Entity	KillTimer	Entity.KillTimer()	79a80	79420	functor
+Entity	LoadCharacter	Entity.LoadCharacter(nSlot,sFilename)	745a0	a4200	member
+Entity	LoadCloud	Entity.LoadCloud(nSlot,sCloudFilename)	74ea0	a4200	member
+Entity	LoadFogVolume	Entity.LoadFogVolume(nSlot,tFogVolumeDescription)	a8a50	84cb0	member
+Entity	LoadGeomCache	Entity.LoadGeomCache(nSlot,sFilename)	14ae590	a4200	member
+Entity	LoadLight	Entity.LoadLight(nSlot,tLightDescription)	d4df0	84cb0	member
+Entity	LoadLightShape	Entity.LoadLightShape(nSlot,sLightShapeFile,nLSFlags)	74f70	b1b20	member
+Entity	LoadObject	Entity.LoadObject(nSlot,sFilename)	74690	a4200	member
+Entity	LoadObjectLattice	Entity.LoadObjectLattice(nSlot)	74a30	14cc6f0	member
+Entity	LoadObjectWithFlags	Entity.LoadObjectWithFlags(nSlot,sFilename, nFlags)	74890	a4220	member
+Entity	LoadParticleEffect	Entity.LoadParticleEffect(nSlot,sEffectName,bPrime,fPulsePeriod,fScale,fCountScale,sAttachType,sAttachForm)	8d220	a42a0	member
+Entity	LoadPrismObject	Entity.LoadPrismObject(nSlot)	751f0	14cc6f0	member
+Entity	LoadRainVolumeBox	Entity.LoadRainVolumeBox(nSlot,tRainVolumeDescription)	bd430	84cb0	member
+Entity	LoadSubObject	Entity.LoadSubObject(nSlot,sFilename,sGeomName)	74b60	a4240	member
+Entity	LoadVolumeObject	Entity.LoadVolumeObject(nSlot,sFilename)	75120	a4200	member
+Entity	MaterialFlashInvoke	Entity.MaterialFlashInvoke()	7b230	79420	functor
+Entity	MultiplyWithSlotTM	Entity.MultiplyWithSlotTM(slot, pos)	75b20	b1b40	member
+Entity	NetPresent	Entity.NetPresent()	77160	77370	functor
+Entity	NoBulletForce	Entity.NoBulletForce(state)	7d790	14cc8b0	member
+Entity	NoExplosionCollision	Entity.NoExplosionCollision(noExplosions)	7d6c0	14cc8b0	member
+Entity	PauseSound	Entity.PauseSound(nSoundId,bPause)	78cf0	a44c0	member
+Entity	Physicalize	Entity.Physicalize(nSlot,nPhysicsType,tPhysicsParams)	ca6c0	a4360	member
+Entity	PhysicalizeAttachment	Entity.PhysicalizeAttachment(characterSlot, attachmentName, physicalize)	76c30	a4460	member
+Entity	PhysicalizeSlot	Entity.PhysicalizeSlot(slot, physicsParams)	ca880	84cb0	member
+Entity	PlaySound	Entity.PlaySound()	b2c60	79420	functor
+Entity	PlaySoundEvent	Entity.PlaySoundEvent(sSoundOrEventName, vOffset, vDirection, nFlags, nSemantic)	b2e40	b1b60	member
+Entity	PlaySoundEventEx	Entity.PlaySoundEventEx(sSoundOrEventName,nSoundFlags,nVolume,vOffset,fMinRadius,fMaxRadius, nSemantic)	b3030	b1b80	member
+Entity	PreLoadParticleEffect	Entity.PreLoadParticleEffect(sEffectName)	752a0	14c6aa0	member
+Entity	ProcessBroadcastEvent	Entity.ProcessBroadcastEvent()	9abc0	79420	functor
+Entity	RagDollize	Entity.RagDollize(slot)	9aef0	14cc6f0	member
+Entity	ReattachSoftEntityVtx	Entity.ReattachSoftEntityVtx(EntityId, nPart)	76120	a4380	member
+Entity	RedirectAnimationToLayer0	Entity.RedirectAnimationToLayer0(characterSlot, redirect)	77990	a4400	member
+Entity	RegisterForAreaEvents	Entity.RegisterForAreaEvents(enable)	7ea00	14cc6f0	member
+Entity	RelinkBoneAttachments	Entity.RelinkBoneAttachments()	7c9f0	dd4550	member
+Entity	RemoveAllLinks	Entity.RemoveAllLinks()	7c6e0	dd4550	member
+Entity	RemoveDecals	Entity.RemoveDecals()	7cf60	79420	functor
+Entity	RemoveLink	Entity.RemoveLink(name)	7c5e0	14c6aa0	member
+Entity	RenderShadow	Entity.RenderShadow()	77f60	90220	functor
+Entity	ReplaceMaterial	Entity.ReplaceMaterial(slot, name, replacement)	7a8d0	a4240	member
+Entity	ResetAnimation	Entity.ResetAnimation(characterSlot, layer)	77980	84cd0	member
+Entity	ResetAttachment	Entity.ResetAttachment(characterSlot, attachmentName)	767c0	a4200	member
+Entity	ResetMaterial	Entity.ResetMaterial(slot)	7aba0	14cc6f0	member
+Entity	ResetPhysics	Entity.ResetPhysics()	78220	0	handler
+Entity	SetAIName	Entity.SetAIName()	8d0b0	0	handler
+Entity	SetAngles	Entity.SetAngles(vAngles)	8b1e0	a4300	member
+Entity	SetAnimDrivenMotionMode	Entity.SetAnimDrivenMotionMode(characterSlot, mode)	7d250	84cd0	member
+Entity	SetAnimateOffScreenShadow	Entity.SetAnimateOffScreenShadow(bAnimateOffScreenShadow)	7d1f0	14cc8b0	member
+Entity	SetAnimationBlendOut	Entity.SetAnimationBlendOut(characterSlot, layer)	77990	a4420	member
+Entity	SetAnimationEvent	Entity.SetAnimationEvent(nSlot,sAnimation)	1274050	a4200	member
+Entity	SetAnimationFlip	Entity.SetAnimationFlip(characterSlot, flip)	77990	b1b40	member
+Entity	SetAnimationKeyEvent	Entity.SetAnimationKeyEvent()	1274050	79520	functor
+Entity	SetAnimationSpeed	Entity.SetAnimationSpeed(characterSlot, layer, speed)	79420	a4420	member
+Entity	SetAnimationTime	Entity.SetAnimationTime(nSlot,nLayer,fTime)	794b0	a4420	member
+Entity	SetAttachmentAngles	Entity.SetAttachmentAngles(characterSlot, attachmentName, angles)	8efa0	a4540	member
+Entity	SetAttachmentCGF	Entity.SetAttachmentCGF(characterSlot, attachmentName, filePath)	768e0	a4240	member
+Entity	SetAttachmentDir	Entity.SetAttachmentDir(characterSlot, attachmentName, dir, worldSpace)	a9320	a4560	member
+Entity	SetAttachmentEffect	Entity.SetAttachmentEffect(characterSlot, attachmentName, effectName, offset, dir, scale, flags)	8eb60	a44e0	member
+Entity	SetAttachmentLight	Entity.SetAttachmentLight(characterSlot, attachmentName, lightTable, flags)	d4f70	a4520	member
+Entity	SetAttachmentObject	Entity.SetAttachmentObject(characterSlot, attachmentName, entityId, slot, flags)	8ec50	a4500	member
+Entity	SetAttachmentPos	Entity.SetAttachmentPos(characterSlot, attachmentName, pos)	8eed0	a4540	member
+Entity	SetCharacterPhysicParams	Entity.SetCharacterPhysicParams()	a99a0	0	handler
+Entity	SetCloudMovementProperties	Entity.SetCloudMovementProperties(nSlot,tCloudMovementProperties)	a8940	84cb0	member
+Entity	SetColliderMode	Entity.SetColliderMode(SetColliderMode)	7e7e0	14cc6f0	member
+Entity	SetDefaultIdleAnimations	Entity.SetDefaultIdleAnimations()	7a090	79420	functor
+Entity	SetDirectionVector	Entity.SetDirectionVector(direction, [up])	8e770	a4300	member
+Entity	SetFlags	Entity.SetFlags(flags, mode)	73f90	84cd0	member
+Entity	SetFlagsExtended	Entity.SetFlagsExtended(flags, mode)	74160	84cd0	member
+Entity	SetGeomCacheDrawing	Entity.SetGeomCacheDrawing(active)	14ae590	14cc8b0	member
+Entity	SetGeomCacheParams	Entity.SetGeomCacheParams(looping, standIn, standInMaterial, firstFrameStandIn, firstFrameStandInMaterial, lastFrameStandIn, lastFrameStandInMaterial, standInDistance, streamInDistance)	14ae590	a43c0	member
+Entity	SetGeomCachePlaybackTime	Entity.SetGeomCachePlaybackTime(time)	14ae590	a4320	member
+Entity	SetGeomCacheStreaming	Entity.SetGeomCacheStreaming(active, time)	14ae590	a43e0	member
+Entity	SetLightColorParams	Entity.SetLightColorParams(nSlot,vDir,nSpecularMultiplier,nHDRDynamic)	74cf0	a4260	member
+Entity	SetLinkTarget	Entity.SetLinkTarget(name, targetId)	7c320	a4640	member
+Entity	SetLocalAngles	Entity.SetLocalAngles(vAngles)	8c930	a4300	member
+Entity	SetLocalBBox	Entity.SetLocalBBox(min,max)	78ee0	a4480	member
+Entity	SetLocalPos	Entity.SetLocalPos(vPos)	73d10	a4300	member
+Entity	SetLodRatio	Entity.SetLodRatio()	7cd70	79420	functor
+Entity	SetMaterial	Entity.SetMaterial()	7a2c0	79420	functor
+Entity	SetMaterialFloat	Entity.SetMaterialFloat(nSlot,nSubMtlId,sParamName,fValue)	7ae00	a45e0	member
+Entity	SetMaterialVec3	Entity.SetMaterialVec3(nSlot,nSubMtlId,sParamName,vVector)	7b000	a4620	member
+Entity	SetName	Entity.SetName()	73d70	0	handler
+Entity	SetPhysicParams	Entity.SetPhysicParams()	a9d50	0	handler
+Entity	SetPos	Entity.SetPos(vPos)	73b00	a4300	member
+Entity	SetPublicParam	Entity.SetPublicParam()	a9f40	793d0	functor
+Entity	SetRegisterInSectors	Entity.SetRegisterInSectors()	780e0	90220	functor
+Entity	SetScale	Entity.SetScale(fScale)	73c10	a4320	member
+Entity	SetScriptUpdateRate	Entity.SetScriptUpdateRate(nMilliseconds)	79b40	14cc6f0	member
+Entity	SetSelfAsLightCasterException	Entity.SetSelfAsLightCasterException(nLightSlot)	74de0	14cc6f0	member
+Entity	SetSlotAngles	Entity.SetSlotAngles(nSlot,vAngles)	a8c80	b1b40	member
+Entity	SetSlotPos	Entity.SetSlotPos(nSlot,vPos)	757e0	b1b40	member
+Entity	SetSlotPosAndDir	Entity.SetSlotPosAndDir(nSlot,vPos,vDir)	8d780	a42c0	member
+Entity	SetSlotWorldTM	Entity.SetSlotWorldTM(slot, pos, dir)	8dc90	a42c0	member
+Entity	SetSoundEffectRadius	Entity.SetSoundEffectRadius(fEffectRadius)	b3260	a4320	member
+Entity	SetSoundSphereSpec	Entity.SetSoundSphereSpec(soundId, radius)	78b80	a44a0	member
+Entity	SetStateClientside	Entity.SetStateClientside()	77230	79420	functor
+Entity	SetStaticSound	Entity.SetStaticSound(soundId,static)	78bf0	a44c0	member
+Entity	SetTimer	Entity.SetTimer()	79980	79420	functor
+Entity	SetTriggerBBox	Entity.SetTriggerBBox(min,max)	b3380	a4480	member
+Entity	SetUpdatePolicy	Entity.SetUpdatePolicy(nUpdatePolicy)	793d0	14cc6f0	member
+Entity	SetUpdateRadius	Entity.SetUpdateRadius()	790d0	79080	functor
+Entity	SetVelocity	Entity.SetVelocity(velocity)	7b800	a4300	member
+Entity	SetVelocityEx	Entity.SetVelocityEx(velocity, angularVelocity)	7b890	a4480	member
+Entity	SetViewDistRatio	Entity.SetViewDistRatio()	7cbf0	79420	functor
+Entity	SetViewDistUnlimited	Entity.SetViewDistUnlimited()	7cd10	79420	functor
+Entity	SetVolumeObjectMovementProperties	Entity.SetVolumeObjectMovementProperties(nSlot,tVolumeObjectMovementProperties)	a8b70	84cb0	member
+Entity	SetWorldAngles	Entity.SetWorldAngles(vAngles)	8b720	a4300	member
+Entity	SetWorldPos	Entity.SetWorldPos(vPos)	73b00	a4300	member
+Entity	StartAnimation	Entity.StartAnimation()	773e0	77370	functor
+Entity	StopAllDialog	Entity.StopAllDialog()	78ca0	79420	functor
+Entity	StopAllSounds	Entity.StopAllSounds()	78c50	79420	functor
+Entity	StopAnimation	Entity.StopAnimation(characterSlot, layer)	77900	84cd0	member
+Entity	StopSound	Entity.StopSound()	94b60	79420	functor
+Entity	ToGlobal	Entity.ToGlobal(slot, pos)	96710	b1b40	member
+Entity	ToLocal	Entity.ToLocal(slot, pos)	96490	b1b40	member
+Entity	TriggerEvent	Entity.TriggerEvent()	78d50	78410	functor
+Entity	UnSeenFrames	Entity.UnSeenFrames()	7e870	79420	functor
+Entity	UpdateAreas	Entity.UpdateAreas()	7db90	dd4550	member
+Entity	UpdateLightClipBounds	Entity.UpdateLightClipBounds(nSlot)	74c60	14cc6f0	member
+Entity	UpdateSlotPhysics	Entity.UpdateSlotPhysics(slot)	761d0	14cc6f0	member
+Entity	VectorToGlobal	Entity.VectorToGlobal(slot, dir)	96ab0	b1b40	member
+Entity	VectorToLocal	Entity.VectorToLocal(slot, dir)	96910	b1b40	member
+ExplorationDrivers	Completed	ExplorationDrivers.Completed(entityId)	81db40	648334	member
+ExplorationDrivers	Register	ExplorationDrivers.Register(entityId, pType bComplete)	81e5bc	7fd0d0	member
+ExplorationDrivers	Unregister	ExplorationDrivers.Unregister(entityId)	81db14	648334	member
+Game	CacheResource	Game.CacheResource(whoIsRequesting, resourceName, resourceType, resourceFlags)	8be5fc	8965bc	member
+Game	CollectBlueprint	Game.CollectBlueprint(blueprintName)	89a250	1b391bc	member
+Game	DoRayCastFromPlayerToTarget	Game.DoRayCastFromPlayerToTarget(targetId)	8c7fb4	648334	member
+Game	DrawLadder	Game.DrawLadder(entityId)	87f79c	648334	member
+Game	FastTravelFlowNodeCreated	Game.FastTravelFlowNodeCreated(entityId)	87f744	648334	member
+Game	FastTravelTo	Game.FastTravelTo(entityId)	888c48	648334	member
+Game	GetEntitiesInsideArea	Game.GetEntitiesInsideArea(areaId, entityId)	8c338c	1881a4	member
+Game	GetNumModelVariations	Game.GetNumModelVariations(modelName)	8d3280	1b391bc	member
+Game	GetSeekerHeightOffGround	Game.GetSeekerHeightOffGround(entityId)	888964	648334	member
+Game	GiveReward	Game.GiveReward(rewardType)	87f7b0	1b391bc	member
+Game	HackLinkedDroneFromConsole	Game.HackLinkedDroneFromConsole(consoleId, playerId)	8bec20	5804d0	member
+Game	IsCheckpointLoad	Game.IsCheckpointLoad()	888644	1b2ebfc	member
+Game	IsMountedWeaponUsableWithTarget	Game.IsMountedWeaponUsableWithTarget()	887ec0	0	handler
+Game	IsPlayer	Game.IsPlayer(entityId)	887df8	648334	member
+Game	IsPlayerLookingAt	Game.IsPlayerLookingAt(targetPos, minDistance, distanceRange, minDistanceAngle, maxDistanceAngle )	88f05c	893c68	member
+Game	LoadCheckpoint	Game.LoadCheckpoint(checkpointId)	8885b4	1b391bc	member
+Game	OnAmmoCrateSpawned	Game.OnAmmoCrateSpawned(providesFragGrenades)	87f470	4d1344	member
+Game	PauseGame	Game.PauseGame(pause)	887d7c	4d1344	member
+Game	QueueDeferredKill	Game.QueueDeferredKill(entityId)	8bebf8	648334	member
+Game	QuickLoad	Game.QuickLoad()	87f67c	1b2ebfc	member
+Game	RegisterDetectableByTransponder	Game.RegisterDetectableByTransponder(entityId)	87f418	648334	member
+Game	RegisterRevivePosition	Game.RegisterRevivePosition(entityId, bool)	87f76c	53f18c	member
+Game	RegisterWithAutoAimManager	Game.RegisterWithAutoAimManager(entityId, innerRadiusFactor, outerRadiusFactor, snapRadiusFactor)	887c44	893c2c	member
+Game	ResetEntity	Game.ResetEntity(entityId)	87f534	648334	member
+Game	SaveCheckpoint	Game.SaveCheckpoint(checkpointId, fileName)	88851c	53f128	member
+Game	ScheduleEntityRespawn	Game.ScheduleEntityRespawn(entityId)	87f4d8	648334	member
+Game	SeekerAmbientScan	Game.SeekerAmbientScan(entityId, enable)	888b50	53f18c	member
+Game	SeekerStartScan	Game.SeekerStartScan(entityId, targetId)	888a50	3323b4	member
+Game	SeekerUpdateAlarmStim	Game.SeekerUpdateAlarmStim(entityId)	888adc	648334	member
+Game	SendEventToGameObject	Game.SendEventToGameObject(entityId, event)	87f5f4	8965d0	member
+Game	SetDangerousRigidBodyDangerStatus	Game.SetDangerousRigidBodyDangerStatus(entityId, isDangerous, triggerPlayerId)	87f5a0	893c54	member
+Game	SetHackable	Game.SetHackable(entityId, bEnable)	8886d4	53f18c	member
+Game	SetSeekerHeightOffGround	Game.SetSeekerHeightOffGround(entityId, height)	8889f4	893c40	member
+Game	ShowMainMenu	Game.ShowMainMenu()	87f4cc	1b2ebfc	member
+Game	UnregisterDetectableByTransponder	Game.UnregisterDetectableByTransponder(entityId)	87f444	648334	member
+Game	UnregisterFromAutoAimManager	Game.UnregisterFromAutoAimManager(entityId)	87f3e8	648334	member
+Game	VehicleHackInteractionAllowed	Game.VehicleHackInteractionAllowed(playerId, vehicleId)	88880c	5804d0	member
+GameAI	AIPatrolPointContinue	GameAI.AIPatrolPointContinue(entityId)	435514	648334	member
+GameAI	CreateStimOnEntity	GameAI.CreateStimOnEntity(stimTypeName, entityId, creatorId, overrideRad, withinPlayerRange)	43b588	43d3ac	member
+GameAI	GetLocalPlayerEntity	GameAI.GetLocalPlayerEntity()	435478	25df250	functor
+GameAI	RegisterPatrolWithPatrolModule	GameAI.RegisterPatrolWithPatrolModule(entityId)	4338a8	648334	member
+GameAI	UnregisterPatrolWithPatrolModule	GameAI.UnregisterPatrolWithPatrolModule(entityId)	433950	648334	member
+GameAudio	Announce	GameAudio.Announce(announcement)	57e364	1b391bc	member
+GameAudio	GetSignal	GameAudio.GetSignal(name)	5821dc	1b391bc	member
+GameAudio	IsPlayingEntitySignal	GameAudio.IsPlayingEntitySignal(audioSignalID, entityId)	582d58	5804d0	member
+GameAudio	JustPlayEntitySignal	GameAudio.JustPlayEntitySignal(audioSignalID, entityId)	5816c8	5804d0	member
+GameAudio	JustPlayPosSignal	GameAudio.JustPlayPosSignal(audioSignalID, vPos)	57f5fc	5804e4	member
+GameAudio	JustPlaySignal	GameAudio.JustPlaySignal(audioSignalID)	5816f8	648334	member
+GameAudio	PlayEntitySignal	GameAudio.PlayEntitySignal(audioSignalID, entityId)	5887a0	5804d0	member
+GameAudio	PlaySignal	GameAudio.PlaySignal(audioSignalID)	5887c8	648334	member
+GameAudio	SetEntitySignalParam	GameAudio.SetEntitySignalParam(audioSignalID, entityId, param, fValue)	582df4	5804f8	member
+GameAudio	StopEntitySignal	GameAudio.StopEntitySignal(audioSignalID, entityId)	582dcc	5804d0	member
+GameAudio	StopSignal	GameAudio.StopSignal(audioSignalID)	582e30	648334	member
+GameObjectNetManager	ClRequestSetState	GameObjectNetManager.ClRequestSetState(entityId, numStates, newState)	353a50	3323a0	member
+GameObjectNetManager	ClRequestUse	GameObjectNetManager.ClRequestUse(entityId, numStates)	353aa8	3323b4	member
+GameObjectNetManager	RegisterNetObject	GameObjectNetManager.RegisterNetObject(entityId, numStates, defaultState)	360fac	3323a0	member
+GameObjectNetManager	SvInformClientsOfStateChange	GameObjectNetManager.SvInformClientsOfStateChange(entityId, numStates, newState, userId)	35fce4	3323c8	member
+GameObjectNetManager	SvInformClientsOfStateChange_NoUser	GameObjectNetManager.SvInformClientsOfStateChange_NoUser(entityId, numStates, newState)	35fd44	3323a0	member
+GameObjectNetManager	UnregisterNetObject	GameObjectNetManager.UnregisterNetObject(entityId, numStates)	33fe38	3323b4	member
+GameToken	DumpAllTokens	GameToken.DumpAllTokens()	1b758d0	c6f904	functor
+GameToken	GetToken	GameToken.GetToken(sTokenName)	1b6c470	1b391bc	member
+GameToken	SetToken	GameToken.SetToken()	1b754fc	c6f904	functor
+HUD	AddContextNotification	HUD.AddContextNotification(message, iconName)	3d1e74	3de538	member
+HUD	AddEntityToRadar	HUD.AddEntityToRadar(entityId)	3e0f9c	648334	member
+HUD	AddMapIcon	HUD.AddMapIcon(entityId, iconType, subState, caption)	3fac08	3de524	member
+HUD	AddMapIconAutoType	HUD.AddMapIconAutoType(entityId)	3faca0	648334	member
+HUD	HideHintMessage	HUD.HideHintMessage(immediate, all, pcMessage, padMessage)	3d1e44	3de510	member
+HUD	OnGameStatusUpdate	HUD.OnGameStatusUpdate(goodBad, msg)	3d1dd4	3de4e8	member
+HUD	OpenWeaponConversionScreen	HUD.OpenWeaponConversionScreen()	3da730	1b2ebfc	member
+HUD	ReloadLevel	HUD.ReloadLevel()	3f1ba8	25df250	functor
+HUD	ReloadLevelSavegame	HUD.ReloadLevelSavegame()	3f1c68	25df250	functor
+HUD	RemoveEntityFromRadar	HUD.RemoveEntityFromRadar(entityId)	3e10a0	648334	member
+HUD	RemoveMapIcon	HUD.RemoveMapIcon(entityId, iconType)	3e11a4	53f128	member
+HUD	SetIconPulse	HUD.SetIconPulse(entityId, bShouldPulse)	3e11f8	53f18c	member
+HUD	ShowHintMessage	HUD.ShowHintMessage(pcMessage, padMessage, time)	3d1e18	3de4fc	member
+ItemSystem	GetPackItemByIndex	ItemSystem.GetPackItemByIndex(packName, index)	19e8cd8	19e9144	member
+ItemSystem	GetPackNumItems	ItemSystem.GetPackNumItems(packName)	19e8c7c	1b391bc	member
+ItemSystem	GetPackPrimaryItem	ItemSystem.GetPackPrimaryItem(packName)	19e8bec	1b391bc	member
+ItemSystem	GiveItem	ItemSystem.GiveItem(itemName, [actorName])	19e6a3c	1b391bc	member
+ItemSystem	GiveItemPack	ItemSystem.GiveItemPack(actorId, packName, [keepOld])	19e6c40	53f128	member
+ItemSystem	Reset	ItemSystem.Reset()	87f4cc	1b2ebfc	member
+ItemSystem	SerializePlayerLTLInfo	ItemSystem.SerializePlayerLTLInfo(reading)	19e6dbc	4d1344	member
+ItemSystem	SetActorItem	ItemSystem.SetActorItem(actorId, itemId, keepHistory)	19e5370	19e78ec	member
+ItemSystem	SetActorItemByName	ItemSystem.SetActorItemByName(actorId, name, keepHistory)	19e53e0	7fd0d0	member
+JobBoardMgr	EnableJobBoard	JobBoardMgr.EnableJobBoard(jobBoard, enabled)	68e1e4	53f18c	member
+JobBoardMgr	OnUpdateProperties	JobBoardMgr.OnUpdateProperties(jobBoard)	68e1bc	648334	member
+JobBoardMgr	OnUsedJob	JobBoardMgr.OnUsedJob(user item jobBoard, slotId)	689734	685530	member
+JobBoardMgr	RegisterJobBoard	JobBoardMgr.RegisterJobBoard(jobBoard)	697870	648334	member
+JobBoardMgr	UnregisterJobBoard	JobBoardMgr.UnregisterJobBoard(jobBoard)	692678	648334	member
+Journal	CanPickUpJournalEntry	Journal.CanPickUpJournalEntry()	4711dc	0	handler
+Journal	PickUpJournalEntry	Journal.PickUpJournalEntry(category)	489434	477098	member
+MaterialEffects	ExecuteEffect	MaterialEffects.ExecuteEffect(effectId, paramsTable)	1b5a72c	1a1ea20	member
+MaterialEffects	GetEffectId	MaterialEffects.GetEffectId(customName, surfaceIndex2)	1b5a658	19e9144	member
+MaterialEffects	GetEffectIdByLibName	MaterialEffects.GetEffectIdByLibName(LibName, FGFXName)	1b5a68c	3de538	member
+MaterialEffects	PrintEffectIdByMatIndex	MaterialEffects.PrintEffectIdByMatIndex(MatName1, MatName2)	1b5a6c0	1881b8	member
+MissionSystem	ActivateObjective	MissionSystem.ActivateObjective(entityId, objectiveFullPath)	68cd38	53f128	member
+MissionSystem	CompleteObjective	MissionSystem.CompleteObjective(entityId, objectiveFullPath)	68cc90	53f128	member
+MissionSystem	CompleteObjectiveSilent	MissionSystem.CompleteObjectiveSilent(entityId, objectiveFullPath)	68ce7c	53f128	member
+MissionSystem	DoSkipTo	MissionSystem.DoSkipTo(objectiveFullPath)	68d4f4	1b391bc	member
+MissionSystem	FailObjective	MissionSystem.FailObjective(entityId, objectiveFullPath, failReason)	68cf24	6854e0	member
+MissionSystem	GiveMission	MissionSystem.GiveMission(missionPath)	68cfd4	1b391bc	member
+MissionSystem	IncrementObjectiveCounter	MissionSystem.IncrementObjectiveCounter(entityId, objectiveFullPath)	68cde0	53f128	member
+MissionSystem	RemoveObjectiveEntity	MissionSystem.RemoveObjectiveEntity(objectiveFullPath)	6a56c8	6854f4	member
+MissionSystem	ResetMissionEntity	MissionSystem.ResetMissionEntity(missionPath)	6a8b10	1b391bc	member
+MissionSystem	ResetTrackedEntity	MissionSystem.ResetTrackedEntity(fullPath, entityid)	6925ec	6854f4	member
+MissionSystem	SetInitialObjectiveMarkerVisibility	MissionSystem.SetInitialObjectiveMarkerVisibility(objectiveFullPath, entityid, visible)	68d1d0	68551c	member
+MissionSystem	SetMissionEntity	MissionSystem.SetMissionEntity(missionPath, entityid)	6ab3ec	6854f4	member
+MissionSystem	SetObjectiveEntity	MissionSystem.SetObjectiveEntity(objectiveFullPath, entityid)	6a5698	6854f4	member
+MissionSystem	SetObjectiveMarkerVisibility	MissionSystem.SetObjectiveMarkerVisibility(objectiveFullPath, entityid, visible)	68d0c4	68551c	member
+MissionSystem	SetStartPosForLocalPlayer	MissionSystem.SetStartPosForLocalPlayer(entityId)	680978	648334	member
+MissionSystem	SetTrackedEntity	MissionSystem.SetTrackedEntity(fullPath, entityName, entityid)	6942d8	685508	member
+MissionSystem	ShowReminder	MissionSystem.ShowReminder(objectiveFullPath)	68d2e0	1b391bc	member
+MissionSystem	StartMission	MissionSystem.StartMission(missionPath)	68d04c	1b391bc	member
+Movie	AbortSequence	Movie.AbortSequence(sSequenceName)	14b24b0	14c6aa0	member
+Movie	PauseSequences	Movie.PauseSequences()	14ada60	14b24b0	functor
+Movie	PlaySequence	Movie.PlaySequence(sSequenceName)	14b23c0	14c6aa0	member
+Movie	ResumeSequences	Movie.ResumeSequences()	14ada90	14b24b0	functor
+Movie	StopAllCutScenes	Movie.StopAllCutScenes()	14ada10	14b24b0	functor
+Movie	StopAllSequences	Movie.StopAllSequences()	14ad9e0	14b24b0	functor
+Movie	StopSequence	Movie.StopSequence(sSequenceName)	14ad9b0	14c6aa0	member
+MusicLogic	SendEvent	MusicLogic.SendEvent(pEventName)	14adbb0	14c6aa0	member
+MusicLogic	SetEvent	MusicLogic.SetEvent(eMusicLogicEvent, fValue)	14adac0	14cc6f0	member
+MusicLogic	StartLogic	MusicLogic.StartLogic(sNamePreset)	14c8e50	dd4550	member
+MusicLogic	StopLogic	MusicLogic.StopLogic()	14adb80	dd4550	member
+Net	DelegateAuthority	Net.DelegateAuthority(entity, channel)	1b52210	3323b4	member
+Net	Expose	Net.Expose()	1b43dc0	0	handler
+Particle	Attach	Particle.Attach()	14ae590	14b3570	functor
+Particle	CreateDecal	Particle.CreateDecal(pos, normal, size, lifeTime, textureName, [angle], [hitDirection], [entityId], [partid])	14b3520	14cc790	member
+Particle	CreateEffect	Particle.CreateEffect(name, params)	14d5c90	14cc710	member
+Particle	CreateMatDecal	Particle.CreateMatDecal(pos, normal, size, lifeTime, materialName, [angle], [hitDirection], [entityId], [partid])	14b3570	14cc790	member
+Particle	DeleteEffect	Particle.DeleteEffect(name)	14adc10	14c6aa0	member
+Particle	Detach	Particle.Detach()	14ae590	14b3570	functor
+Particle	IsEffectAvailable	Particle.IsEffectAvailable(name)	14b2ee0	14c6aa0	member
+Particle	SpawnEffect	Particle.SpawnEffect(effectName, pos, dir, [scale], [entityId], [partId])	14cd700	14cc730	member
+Particle	SpawnEffectLine	Particle.SpawnEffectLine(effectName, startPos, endPos, dir, scale, slices)	14cd980	14cc750	member
+Particle	SpawnParticles	Particle.SpawnParticles(params, pos, dir)	14d5d40	14cc770	member
+PersistentMapIcons	Disable	PersistentMapIcons.Disable(entityId)	3fb950	648334	member
+PersistentMapIcons	Discover	PersistentMapIcons.Discover(entityId)	3fb984	648334	member
+PersistentMapIcons	Enable	PersistentMapIcons.Enable(entityId)	3fb91c	648334	member
+Personalities	GetPersonalityTags	Personalities.GetPersonalityTags(entityId)	849f2c	648334	member
+Personalities	GivePersonality	Personalities.GivePersonality(entityId, personalityName)	849fc0	53f128	member
+Physics	RayTraceCheck	Physics.RayTraceCheck(vSrc,vTrg,hSkipEntityId1,hSkipEntityId2)	14b35c0	14cc7f0	member
+Physics	RayWorldIntersection	Physics.RayWorldIntersection()	14c94c0	14adc60	functor
+Physics	RegisterExplosionCrack	Physics.RegisterExplosionCrack(sGeometryFile,nIdMaterial)	14adc60	14cc7d0	member
+Physics	RegisterExplosionShape	Physics.RegisterExplosionShape(sGeometryFile,fSize,nIdMaterial,fProbability,sSplintersFile,fSplintersOffset,sSplintersCloudEffect)	14cece0	14cc7b0	member
+Physics	SamplePhysEnvironment	Physics.SamplePhysEnvironment(vPoint,fRadius)	14c9e00	dd4550	member
+Physics	SimulateExplosion	Physics.SimulateExplosion(tableExplosion)	14c9050	14cc930	member
+Script	Debug	Script.Debug()	14ae590	14adf70	functor
+Script	DebugFull	Script.DebugFull()	14ae590	14adf70	functor
+Script	DumpLoadedScripts	Script.DumpLoadedScripts()	14adfc0	14adf70	functor
+Script	KillTimer	Script.KillTimer(nTimerId)	14d5e10	14cc810	member
+Script	LoadScript	Script.LoadScript()	14b3900	14adf70	functor
+Script	ReloadEntityScript	Script.ReloadEntityScript(className)	14adf70	14c6aa0	member
+Script	ReloadScript	Script.ReloadScript()	14b3810	14b24b0	functor
+Script	ReloadScripts	Script.ReloadScripts()	14adf00	14b24b0	functor
+Script	SetTimer	Script.SetTimer(nMilliseconds,Function)	14dc410	14ce7e0	member
+Script	SetTimerForFunction	Script.SetTimerForFunction(nMilliseconds,Function)	14dc5c0	a4200	member
+Script	UnloadScript	Script.UnloadScript()	14b3b00	14adf70	functor
+SectorMgr	AddSectorGateway	SectorMgr.AddSectorGateway(entityId)	1cac3c	648334	member
+SectorMgr	OnPropertyChange	SectorMgr.OnPropertyChange(entityId)	1be84c	648334	member
+SectorMgr	RemoveSectorGateway	SectorMgr.RemoveSectorGateway(entityId)	1cac64	648334	member
+SectorMgr	ToggleGatewayActive	SectorMgr.ToggleGatewayActive(entityId, isEnabled)	1d6278	53f18c	member
+Sound	ActivateAudioDevice	Sound.ActivateAudioDevice()	14b4100	14ca7e0	functor
+Sound	AddMusicMoodEvent	Sound.AddMusicMoodEvent()	14b7ad0	14adff0	functor
+Sound	CreateListener	Sound.CreateListener()	14b8b20	dd4550	member
+Sound	DeactivateAudioDevice	Sound.DeactivateAudioDevice()	14b4070	14ca7e0	functor
+Sound	EndMusicTheme	Sound.EndMusicTheme()	14b6f00	14adff0	functor
+Sound	FXEnable	Sound.FXEnable()	14b62c0	14adff0	functor
+Sound	GetDirectionalAttenuationMaxScale	Sound.GetDirectionalAttenuationMaxScale()	14b6840	14adff0	functor
+Sound	GetMusicMoods	Sound.GetMusicMoods()	14b7890	14adff0	functor
+Sound	GetMusicStatus	Sound.GetMusicStatus()	14cdc70	14adff0	functor
+Sound	GetMusicThemes	Sound.GetMusicThemes()	14b76c0	14adff0	functor
+Sound	GetSoundLength	Sound.GetSoundLength()	14b7fc0	14adff0	functor
+Sound	GetSoundMoodFade	Sound.GetSoundMoodFade(sSoundMoodName)	14b6930	14c6aa0	member
+Sound	GetSoundVolume	Sound.GetSoundVolume()	14b5360	14b44d0	functor
+Sound	IsEvent	Sound.IsEvent(SoundID)	14b4410	14cc810	member
+Sound	IsInMusicMood	Sound.IsInMusicMood()	14b7e40	14adff0	functor
+Sound	IsInMusicTheme	Sound.IsInMusicTheme()	14b7cc0	14adff0	functor
+Sound	IsPlaying	Sound.IsPlaying()	14b4350	14ca7e0	functor
+Sound	IsSoundLooped	Sound.IsSoundLooped()	14b55c0	14b44d0	functor
+Sound	IsVoice	Sound.IsVoice(SoundID)	14b44d0	14cc810	member
+Sound	Load3DSound	Sound.Load3DSound()	14cacd0	14b44d0	functor
+Sound	LoadMusic	Sound.LoadMusic()	14b6a00	14adff0	functor
+Sound	LoadSound	Sound.LoadSound()	14ca960	14b44d0	functor
+Sound	LoadStreamSound	Sound.LoadStreamSound()	14b4e60	14b44d0	functor
+Sound	Play	Sound.Play(sGroupAndSoundName,vPos,nSoundFlags)	14b3cd0	14cc850	member
+Sound	PlayEx	Sound.PlayEx(sGroupAndSoundName)	14b3e20	14cc870	member
+Sound	PlayPattern	Sound.PlayPattern()	14b8370	14adff0	functor
+Sound	PlaySound	Sound.PlaySound()	14b5100	14b44d0	functor
+Sound	PlayStinger	Sound.PlayStinger()	14ae1f0	14adff0	functor
+Sound	Precache	Sound.Precache(sGroupAndSoundName,nPrecacheFlags)	14b3c40	14cc830	member
+Sound	RegisterSoundMood	Sound.RegisterSoundMood(sSoundMoodName)	14ae030	14c6aa0	member
+Sound	RegisterWeightedEaxEnvironment	Sound.RegisterWeightedEaxEnvironment()	14b4590	14adff0	functor
+Sound	RemoveListener	Sound.RemoveListener(nListenerID)	14b8bb0	14cc6f0	member
+Sound	RotateVectorAroundR	Sound.RotateVectorAroundR(vP, vR, fAngle)	14b8f20	14cc910	member
+Sound	SerializeMusicInternal	Sound.SerializeMusicInternal()	14b7130	14adff0	functor
+Sound	SetDefaultMusicMood	Sound.SetDefaultMusicMood()	14b7520	14adff0	functor
+Sound	SetDirectionalAttenuation	Sound.SetDirectionalAttenuation()	14b6610	14adff0	functor
+Sound	SetFXSetParamEQ	Sound.SetFXSetParamEQ()	14b63f0	14adff0	functor
+Sound	SetFadeTime	Sound.SetFadeTime()	14b5db0	14b44d0	functor
+Sound	SetListener	Sound.SetListener(nListenerID, vPos, vVel, vForward, vTop, bActive, fRecord)	14b8c40	14cc8f0	member
+Sound	SetMasterMusicEffectsVolume	Sound.SetMasterMusicEffectsVolume()	14b61d0	14b44d0	functor
+Sound	SetMasterVolumeScale	Sound.SetMasterVolumeScale()	14b60e0	14b44d0	functor
+Sound	SetMenuMusic	Sound.SetMenuMusic()	14b8100	14adff0	functor
+Sound	SetMinMaxDistance	Sound.SetMinMaxDistance()	14b5bf0	14b44d0	functor
+Sound	SetMusicMood	Sound.SetMusicMood()	14b7280	14adff0	functor
+Sound	SetMusicTheme	Sound.SetMusicTheme()	14b6b80	14adff0	functor
+Sound	SetObstructionOffset	Sound.SetObstructionOffset()	14b89f0	14adff0	functor
+Sound	SetParameterValue	Sound.SetParameterValue(SoundID,sParameterName,fParameterValue)	14ca7e0	14cc890	member
+Sound	SetPauseAllPlaying	Sound.SetPauseAllPlaying(bPause)	14adff0	14cc8b0	member
+Sound	SetSoundFrequency	Sound.SetSoundFrequency()	14b56d0	14b44d0	functor
+Sound	SetSoundLoop	Sound.SetSoundLoop()	14b5480	14b44d0	functor
+Sound	SetSoundPaused	Sound.SetSoundPaused()	14b5950	14b44d0	functor
+Sound	SetSoundPitching	Sound.SetSoundPitching()	14b5810	14b44d0	functor
+Sound	SetSoundPosition	Sound.SetSoundPosition()	14b5ae0	14b44d0	functor
+Sound	SetSoundRatio	Sound.SetSoundRatio()	14b8690	14adff0	functor
+Sound	SetSoundRelative	Sound.SetSoundRelative()	14b5f80	14b44d0	functor
+Sound	SetSoundVolume	Sound.SetSoundVolume()	14b5220	14b44d0	functor
+Sound	SetWeatherCondition	Sound.SetWeatherCondition()	14b87d0	14adff0	functor
+Sound	Silence	Sound.Silence()	14b3fe0	14ca7e0	functor
+Sound	StopSound	Sound.StopSound()	14b5a80	14b44d0	functor
+Sound	UnloadMusic	Sound.UnloadMusic()	14ae170	14adff0	functor
+Sound	UnloadProjects	Sound.UnloadProjects()	14b4190	14ca7e0	functor
+Sound	UnregisterSoundMood	Sound.UnregisterSoundMood(sSoundMoodName)	14ae110	14c6aa0	member
+Sound	UnregisterWeightedEaxEnvironment	Sound.UnregisterWeightedEaxEnvironment()	14b4c10	14adff0	functor
+Sound	UpdateSoundMood	Sound.UpdateSoundMood(sSoundMoodName, fFade)	14ae090	14cc8d0	member
+Sound	UpdateWeightedEaxEnvironment	Sound.UpdateWeightedEaxEnvironment()	14b4930	14adff0	functor
+System	ActivateLight	System.ActivateLight()	14be6f0	0	handler
+System	ActivatePortal	System.ActivatePortal()	14bf770	14d1ad0	functor
+System	AddCCommand	System.AddCCommand()	14be260	0	handler
+System	ApplicationTest	System.ApplicationTest()	14b9410	14cb340	functor
+System	ApplyForceToEnvironment	System.ApplyForceToEnvironment()	14bf250	0	handler
+System	BookmarkEntity	System.BookmarkEntity()	14bacf0	0	handler
+System	Break	System.Break()	14ae590	14cb340	functor
+System	BrowseURL	System.BrowseURL()	14c2130	14cb400	functor
+System	CheckHeapValid	System.CheckHeapValid()	14ba6f0	0	handler
+System	ClearKeyState	System.ClearKeyState()	14ae6c0	14cb400	functor
+System	CreateDownload	System.CreateDownload()	14ae590	0	handler
+System	DebugStats	System.DebugStats()	14be9a0	0	handler
+System	DeformTerrain	System.DeformTerrain()	14bc9f0	0	handler
+System	DeformTerrainUsingMat	System.DeformTerrainUsingMat()	14bca00	0	handler
+System	Draw2DLine	System.Draw2DLine()	14bcdd0	0	handler
+System	DrawLabel	System.DrawLabel()	14bb880	0	handler
+System	DrawLine	System.DrawLine()	14bca10	0	handler
+System	DrawText	System.DrawText()	14bd2a0	0	handler
+System	DumpMMStats	System.DumpMMStats()	14ae480	14d1ad0	functor
+System	DumpMemStats	System.DumpMemStats()	14b9350	14cb340	functor
+System	DumpMemoryCoverage	System.DumpMemoryCoverage()	14ae2f0	14cb340	functor
+System	DumpWinHeaps	System.DumpWinHeaps()	14ae320	14cb340	functor
+System	EnableHeatVision	System.EnableHeatVision()	14c0780	14cb340	functor
+System	EnableMainView	System.EnableMainView()	14ae3c0	0	handler
+System	EnableOceanRendering	System.EnableOceanRendering()	14c0850	0	handler
+System	EnumAAFormats	System.EnumAAFormats()	14c0420	14d1ad0	functor
+System	EnumDisplayFormats	System.EnumDisplayFormats()	14bf990	14d1ad0	functor
+System	Error	System.Error()	14b9940	0	handler
+System	ExecuteCommand	System.ExecuteCommand()	14b9600	0	handler
+System	GetCPUQuality	System.GetCPUQuality()	14c1550	0	handler
+System	GetCRCLowercase	System.GetCRCLowercase(pString)	14c27a0	14c6aa0	member
+System	GetCVar	System.GetCVar()	14be050	0	handler
+System	GetConfigSpec	System.GetConfigSpec()	14ba7a0	0	handler
+System	GetCurrAsyncTime	System.GetCurrAsyncTime()	14b9ef0	0	handler
+System	GetCurrTime	System.GetCurrTime()	14b9e10	0	handler
+System	GetDefaultHandle	System.GetDefaultHandle()	14c2730	14ae740	functor
+System	GetEntities	System.GetEntities()	14bae60	0	handler
+System	GetEntitiesByClass	System.GetEntitiesByClass(EntityClass)	14bb1b0	14c6aa0	member
+System	GetEntitiesInSphere	System.GetEntitiesInSphere(center, radius)	14bb3b0	14c6a60	member
+System	GetEntitiesInSphereByClass	System.GetEntitiesInSphereByClass(center, radius, className)	14bb600	14c6a80	member
+System	GetEntity	System.GetEntity()	14ba8f0	0	handler
+System	GetEntityByName	System.GetEntityByName(sEntityName)	14bc6b0	14c6aa0	member
+System	GetEntityClass	System.GetEntityClass()	14baa50	0	handler
+System	GetEntityIdByGUID	System.GetEntityIdByGUID(sGUIDStr)	14bc4a0	14c6aa0	member
+System	GetEntityIdByGUID64	System.GetEntityIdByGUID64(entityGUID)	14bc620	14cc810	member
+System	GetEntityIdByName	System.GetEntityIdByName(sEntityName)	14bc780	14c6aa0	member
+System	GetFrameID	System.GetFrameID()	14c2650	14ae740	functor
+System	GetFrameTime	System.GetFrameTime()	14b9fd0	0	handler
+System	GetGPUQuality	System.GetGPUQuality()	77370	0	handler
+System	GetLocalOSTime	System.GetLocalOSTime()	14ba0b0	0	handler
+System	GetNearestEntityByClass	System.GetNearestEntityByClass(center, radius, className)	14bc150	14c6a80	member
+System	GetOutdoorAmbientColor	System.GetOutdoorAmbientColor()	14bf440	0	handler
+System	GetPhysicalEntitiesInBox	System.GetPhysicalEntitiesInBox(center, radius)	14bbc90	14c6a60	member
+System	GetPhysicalEntitiesInBoxByClass	System.GetPhysicalEntitiesInBoxByClass(center, radius, className)	14bbef0	14c6a80	member
+System	GetPostProcessFxParam	System.GetPostProcessFxParam()	14bdb70	0	handler
+System	GetScreenFx	System.GetScreenFx()	14bde10	0	handler
+System	GetSkyColor	System.GetSkyColor()	14bed30	dd4550	member
+System	GetSkyHighlight	System.GetSkyHighlight()	14bf030	14cc930	member
+System	GetSunColor	System.GetSunColor()	14bec80	dd4550	member
+System	GetSurfaceTypeIdByName	System.GetSurfaceTypeIdByName(surfaceName)	14c1ea0	14c6aa0	member
+System	GetSurfaceTypeNameById	System.GetSurfaceTypeNameById(surfaceId)	14c1f80	14cc6f0	member
+System	GetSystemMem	System.GetSystemMem()	14c2280	0	handler
+System	GetTerrainElevation	System.GetTerrainElevation()	14bf610	14d1ad0	functor
+System	GetUserName	System.GetUserName()	14ba530	0	handler
+System	GetVideoMem	System.GetVideoMem()	14ae590	0	handler
+System	GetViewCameraAngles	System.GetViewCameraAngles()	14cb5a0	14cb400	functor
+System	GetViewCameraDir	System.GetViewCameraDir()	14cb520	14cb400	functor
+System	GetViewCameraFov	System.GetViewCameraFov()	14c0900	dd4550	member
+System	GetViewCameraPos	System.GetViewCameraPos()	14cb4a0	14cb400	functor
+System	GetWind	System.GetWind()	14c1e10	0	handler
+System	IsDevModeEnable	System.IsDevModeEnable()	14c2050	14cb400	functor
+System	IsEditing	System.IsEditing()	14b9af0	dd4550	member
+System	IsEditor	System.IsEditor()	14b9a70	dd4550	member
+System	IsHDRSupported	System.IsHDRSupported()	14c1730	0	handler
+System	IsMultiplayer	System.IsMultiplayer()	14ba870	0	handler
+System	IsPS20Supported	System.IsPS20Supported()	14c1670	0	handler
+System	IsPointIndoors	System.IsPointIndoors()	14c0520	14d1ad0	functor
+System	IsPointVisible	System.IsPointVisible(point)	14cb400	a4300	member
+System	IsValidMapPos	System.IsValidMapPos()	14be810	0	handler
+System	LoadFont	System.LoadFont()	14d5e40	0	handler
+System	LoadLocalizationXml	System.LoadLocalizationXml(filename)	14ae740	14c6aa0	member
+System	Log	System.Log()	14cb2d0	0	handler
+System	LogAlways	System.LogAlways()	14b9710	0	handler
+System	LogToConsole	System.LogToConsole()	14cb260	0	handler
+System	ProjectToScreen	System.ProjectToScreen(point)	14cb340	a4300	member
+System	Quit	System.Quit()	14ae650	14cb400	functor
+System	QuitInNSeconds	System.QuitInNSeconds()	14b94f0	14cb340	functor
+System	RayTraceCheck	System.RayTraceCheck()	14c1140	14cb400	functor
+System	RayWorldIntersection	System.RayWorldIntersection()	14c0990	14cb400	functor
+System	RegisterVisRegSamplePoint	System.RegisterVisRegSamplePoint()	14ae790	14c27a0	functor
+System	RemoveEntity	System.RemoveEntity(entityId)	14ae5a0	14cc810	member
+System	SaveConfiguration	System.SaveConfiguration()	14ae5e0	14cb400	functor
+System	ScanDirectory	System.ScanDirectory()	14d6340	0	handler
+System	ScreenToTexture	System.ScreenToTexture()	14ae350	0	handler
+System	SetBudget	System.SetBudget()	14c1810	0	handler
+System	SetCVar	System.SetCVar()	14bde20	0	handler
+System	SetConsoleImage	System.SetConsoleImage()	14b9ca0	14d1ad0	functor
+System	SetGammaDelta	System.SetGammaDelta()	14c06a0	0	handler
+System	SetOutdoorAmbientColor	System.SetOutdoorAmbientColor()	14bf540	0	handler
+System	SetPostProcessFxParam	System.SetPostProcessFxParam()	14bd8b0	0	handler
+System	SetScissor	System.SetScissor()	14be450	0	handler
+System	SetScreenFx	System.SetScreenFx()	14bde00	0	handler
+System	SetSkyColor	System.SetSkyColor(vSkyColor)	14ae450	a4300	member
+System	SetSkyHighlight	System.SetSkyHighlight(tableSkyHighlightParams)	14bede0	14cc930	member
+System	SetSunColor	System.SetSunColor(vSunColor)	14ae420	a4300	member
+System	SetViewCameraFov	System.SetViewCameraFov(fov)	14d1a60	a4320	member
+System	SetVolumetricFogModifiers	System.SetVolumetricFogModifiers()	14c1be0	0	handler
+System	SetWaterVolumeOffset	System.SetWaterVolumeOffset()	14ae530	0	handler
+System	SetWind	System.SetWind()	14c1d00	0	handler
+System	ShowConsole	System.ShowConsole()	14ba600	0	handler
+System	ShowDebugger	System.ShowDebugger()	14ae260	14cb340	functor
+System	SpawnEntity	System.SpawnEntity(params)	14d1ad0	14cc930	member
+System	UnbookmarkEntity	System.UnbookmarkEntity()	14bab80	0	handler
+System	ViewDistanceGet	System.ViewDistanceGet()	14beba0	0	handler
+System	ViewDistanceSet	System.ViewDistanceSet()	14bea80	0	handler
+System	Warning	System.Warning()	14b9800	0	handler
+Vehicle	GetOptionalScript	Vehicle.GetOptionalScript(vehicleName)	1bfa07c	1acbed4	member
+Vehicle	GetVehicleImplementations	Vehicle.GetVehicleImplementations()	1c01e0c	0	handler
+Vehicle	ReloadSystem	Vehicle.ReloadSystem()	1bfe528	1b2ebfc	member
+actor	ActivateTemporaryPerk	.ActivateTemporaryPerk(perkName, duration)	16a454	17be48	member
+actor	CameraShake	.CameraShake(amount,duration,frequency,pos)	172d20	17be20	member
+actor	ClRefillAmmoResult	.ClRefillAmmoResult(ammoRefilled)	18c968	4d1344	member
+actor	CreateCodeEvent	.CreateCodeEvent(params)	169fd4	1b31e40	member
+actor	CreateIKLimb	.CreateIKLimb(slot,limbName,rootBone,midBone,endBone,flags)	19e258	1881e0	member
+actor	DamageInfo	.DamageInfo(shooterID, targetID, weaponID, projectileID, damage, damageType, hitDirection)	169df0	188190	member
+actor	DropItem	.DropItem(itemId)	173550	648334	member
+actor	DumpActorInfo	.DumpActorInfo()	169984	3ca1e30	functor
+actor	EnableIronSights	.EnableIronSights(enable)	16a560	4d1344	member
+actor	EnablePickingUpItems	.EnablePickingUpItems(enable)	173afc	4d1344	member
+actor	EnableSwitchingItems	.EnableSwitchingItems(enable)	16a528	4d1344	member
+actor	Fall	.Fall(hitPosX, hitPosY, hitPosZ)	1731fc	188100	member
+actor	ForcePlayerExitPickAndThrow	.ForcePlayerExitPickAndThrow()	16a624	1b2ebfc	member
+actor	FullyUpdateActorModel	.FullyUpdateActorModel()	16a5d4	1b2ebfc	member
+actor	GetAngles	.GetAngles()	178fcc	3ca1e30	functor
+actor	GetChannel	.GetChannel()	172b1c	3ca1e30	functor
+actor	GetExtraHitLocationInfo	.GetExtraHitLocationInfo(slot, partId)	179100	1881b8	member
+actor	GetHeadDir	.GetHeadDir()	178f20	3ca1e30	functor
+actor	GetHealth	.GetHealth()	172f34	3ca1e30	functor
+actor	GetLinkedVehicleId	.GetLinkedVehicleId()	172c08	1b2ebfc	member
+actor	GetLowHealthThreshold	.GetLowHealthThreshold()	172ebc	1b2ebfc	member
+actor	GetMaxHealth	.GetMaxHealth()	173048	3ca1e30	functor
+actor	GetPhysicalizationProfile	.GetPhysicalizationProfile()	173480	1b2ebfc	member
+actor	GetSpectatorMode	.GetSpectatorMode()	1730d8	1b2ebfc	member
+actor	GetSpectatorState	.GetSpectatorState()	173120	1b2ebfc	member
+actor	GetSpectatorTarget	.GetSpectatorTarget()	173168	1b2ebfc	member
+actor	GetSwitchingToItemID	.GetSwitchingToItemID()	173b44	1b2ebfc	member
+actor	HideLeftHandObject	.HideLeftHandObject(hide)	16a598	4d1344	member
+actor	HolsterItem	.HolsterItem(holster)	16a264	4d1344	member
+actor	IncreaseAmmoCount	.IncreaseAmmoCount(ammoClassName, amount)	169d50	19e9144	member
+actor	IsCurrentItemHeavy	.IsCurrentItemHeavy()	1736d8	1b2ebfc	member
+actor	IsFlying	.IsFlying()	173934	3ca1e30	functor
+actor	IsImmuneToForbiddenArea	.IsImmuneToForbiddenArea()	172fc4	3ca1e30	functor
+actor	IsLocalClient	.IsLocalClient()	172bb8	3ca1e30	functor
+actor	IsPerkActive	.IsPerkActive(perkIndex)	17389c	1af9bec	member
+actor	IsPlayer	.IsPlayer()	172b68	3ca1e30	functor
+actor	IsScavengable	.IsScavengable()	173db0	1b2ebfc	member
+actor	IsSliding	.IsSliding()	1739ec	3ca1e30	functor
+actor	IsSwimming	.IsSwimming()	173a74	3ca1e30	functor
+actor	Kill	.Kill()	169a0c	3ca1e30	functor
+actor	LinkToEntity	.LinkToEntity()	172ca0	3ca1e30	functor
+actor	LooseHelmet	.LooseHelmet(hitDir, hitPos)	1733a8	17be34	member
+actor	OnSpawnComplete	.OnSpawnComplete()	16a604	1b2ebfc	member
+actor	PickUpItem	.PickUpItem(itemId)	173650	648334	member
+actor	PickUpPickableAmmo	.PickUpPickableAmmo(ammoName, count, arrowFromAI, arrowFromPinnedAI)	16a2c4	1881cc	member
+actor	PlayAction	.PlayAction(action)	16a4d4	1b391bc	member
+actor	PlayerRemoveAllEntityAttachments	.PlayerRemoveAllEntityAttachments()	1728d4	1b2ebfc	member
+actor	PlayerSetViewAngles	.PlayerSetViewAngles(vAngles)	1789f4	188100	member
+actor	PostPhysicalize	.PostPhysicalize()	169ab0	3ca1e30	functor
+actor	RagDollize	.RagDollize()	169a4c	3ca1e30	functor
+actor	RefreshPickAndThrowObjectPhysics	.RefreshPickAndThrowObjectPhysics()	16a66c	1b2ebfc	member
+actor	RegisterInAutoAimManager	.RegisterInAutoAimManager(RegisterInAutoAimManager)	1798f0	1b2ebfc	member
+actor	Revive	.Revive()	1699c4	3ca1e30	functor
+actor	SelectItem	.SelectItem(itemId, forceSelect)	16a400	53f18c	member
+actor	SelectItemByName	.SelectItemByName(name, [forceFastSelect])	173760	1b391bc	member
+actor	SelectLastItem	.SelectLastItem()	16a3b8	1b2ebfc	member
+actor	SetAngles	.SetAngles(vAngles)	169af0	188100	member
+actor	SetExtensionParams	.SetExtensionParams(extension,params)	169cac	33238c	member
+actor	SetHealth	.SetHealth(health)	172e08	4d12ec	member
+actor	SetMaxHealth	.SetMaxHealth(health)	169f88	4d12ec	member
+actor	SetMovementTarget	.SetMovementTarget(pos,target,up,speed)	169b3c	17be0c	member
+actor	SetParams	.SetParams()	172a9c	3ca1e30	functor
+actor	SetPhysicalizationProfile	.SetPhysicalizationProfile(profile)	16a16c	1b391bc	member
+actor	SetPushPriority	.SetPushPriority(SetPushPriority)	16a0c0	1b391bc	member
+actor	SetSpectatorMode	.SetSpectatorMode(mode, target)	16a028	1881a4	member
+actor	SetStats	.SetStats()	172a1c	3ca1e30	functor
+actor	SetViewShake	.SetViewShake(shakeAngle, shakeShift, duration, frequency, randomness)	169ba8	188168	member
+actor	ShutDown	.ShutDown()	169a90	3ca1e30	functor
+actor	SimpleFindItemIdInCategory	.SimpleFindItemIdInCategory(category)	173808	1b391bc	member
+actor	StandUp	.StandUp()	16a080	1b2ebfc	member
+actor	SvRefillAllAmmo	.SvRefillAllAmmo(refillAmmo, fragGrenadeCount, owner, crate)	1869bc	18817c	member
+actor	UpdateActorModel	.UpdateActorModel()	1a5778	1b2ebfc	member
+actor	VectorToLocal	.VectorToLocal()	179070	3ca1e30	functor
+inventory	Clear	.Clear()	19e5340	1b2ebfc	member
+inventory	Destroy	.Destroy()	19e5310	1b2ebfc	member
+inventory	Dump	.Dump()	87f4cc	1b2ebfc	member
+inventory	GetAmmoCapacity	.GetAmmoCapacity(ammoName)	19e695c	1b391bc	member
+inventory	GetAmmoCount	.GetAmmoCount(ammoName)	19e69cc	1b391bc	member
+inventory	GetCurrentItem	.GetCurrentItem()	19e68c4	1b2ebfc	member
+inventory	GetCurrentItemId	.GetCurrentItemId()	19e6830	1b2ebfc	member
+inventory	GetGrenadeWeaponByClass	.GetGrenadeWeaponByClass(className)	19e66a0	1b391bc	member
+inventory	GetItemByClass	.GetItemByClass(className)	19e66a0	1b391bc	member
+inventory	HasAccessory	.HasAccessory(accessoryName)	19e676c	1b391bc	member
+inventory	SetAmmoCount	.SetAmmoCount(ammoName, count)	19f5064	19e9144	member
+item	CanPickUp	.CanPickUp(userId)	8289d4	648334	member
+item	CanUse	.CanUse(userId)	828a64	648334	member
+item	CanUseVehicle	.CanUseVehicle(userId)	828af4	648334	member
+item	GetHealth	.GetHealth()	828f98	1b2ebfc	member
+item	GetMaxHealth	.GetMaxHealth()	82902c	1b2ebfc	member
+item	GetMountedDir	.GetMountedDir()	82b4c4	1b2ebfc	member
+item	GetOwnerId	.GetOwnerId()	828d1c	1b2ebfc	member
+item	HasAccessory	.HasAccessory(accessoryClass)	84056c	1b391bc	member
+item	IsDestroyed	.IsDestroyed()	828f00	1b2ebfc	member
+item	IsMounted	.IsMounted()	828c90	1b2ebfc	member
+item	IsPickable	.IsPickable()	828c04	1b2ebfc	member
+item	IsUsed	.IsUsed()	828db0	1b2ebfc	member
+item	OnHit	.OnHit(hit)	828e3c	1b31e40	member
+item	OnUsed	.OnUsed(userId)	83d994	648334	member
+item	Reset	.Reset()	8263e8	1b2ebfc	member
+item	SetMountedAngleLimits	.SetMountedAngleLimits(min_pitch, max_pitch, yaw_range)	8264f4	83003c	member
+item	StartUse	.StartUse(userId)	826428	648334	member
+item	StopUse	.StopUse(userId)	82646c	648334	member
+item	Use	.Use(userId)	8264b0	648334	member
+kb	AddObject	kb.AddObject(typeid, obname)	45422c	453ce8	member
+kb	AddType	kb.AddType(typename)	4541fc	1b391bc	member
+kb	DelObject	kb.DelObject(obid)	4679d8	453cfc	member
+weapon	AttachAccessory	.AttachAccessory(accessoryName, attach, force)	922bb4	8fe388	member
+weapon	GetAccessory	.GetAccessory(accessoryName)	922af0	1b391bc	member
+weapon	GetAmmoCount	.GetAmmoCount()	8f2d9c	1b2ebfc	member
+weapon	GetAmmoType	.GetAmmoType()	8f2fbc	1b2ebfc	member
+weapon	GetClipSize	.GetClipSize()	8f2e10	1b2ebfc	member
+weapon	GetDamage	.GetDamage()	8f2f44	1b2ebfc	member
+weapon	GetShooter	.GetShooter()	8f32fc	1b2ebfc	member
+weapon	IsFiring	.IsFiring()	8f31fc	1b2ebfc	member
+weapon	IsZoomed	.IsZoomed()	8f2e84	1b2ebfc	member
+weapon	Reload	.Reload()	8f3368	1b2ebfc	member
+weapon	SetAmmoCount	.SetAmmoCount()	8f2c8c	1b2ebfc	member
+weapon	SetCurrentFireMode	.SetCurrentFireMode(name)	8f3090	1b391bc	member
+weapon	SetCurrentZoomMode	.SetCurrentZoomMode(name)	8f30e0	1b391bc	member
+weapon	SupportsAccessory	.SupportsAccessory(accessoryName)	8f3130	1b391bc	member
+weapon	SwitchAccessory	.SwitchAccessory(accessoryName)	922c50	1b391bc	member

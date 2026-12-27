@@ -1,0 +1,18 @@
+# table=item natives=19 helper=exe+82639C (used first by 18)
+GetOwnerId	29	+0xE8	82555c	mov eax, dword ptr [rcx + 0x290]; mov dword ptr [rdx], eax; mov rax, rdx
+OnHit	38	+0x130	827cb0	mov rax, rsp; mov qword ptr [rax + 8], rbx; mov qword ptr [rax + 0x10], rsi
+StartUse	60	+0x1E0	8eba64	push rbx; sub rsp, 0x20; mov rbx, rcx
+StopUse	61	+0x1E8	8eba90	mov qword ptr [rsp + 8], rbx; mov dword ptr [rsp + 0x10], edx; push rdi
+CanUse	63	+0x1F8	827234	mov rax, rsp; mov qword ptr [rax + 8], rbx; mov qword ptr [rax + 0x18], rdi
+CanUseVehicle	63	+0x1F8	827234	mov rax, rsp; mov qword ptr [rax + 8], rbx; mov qword ptr [rax + 0x18], rdi
+OnUsed	63	+0x1F8	827234	mov rax, rsp; mov qword ptr [rax + 8], rbx; mov qword ptr [rax + 0x18], rdi
+IsUsed	64	+0x200	825818	mov al, byte ptr [rcx + 0xa9]; shr al, 2; and al, 1
+Use	65	+0x208	827128	sub rsp, 0x28; mov rax, qword ptr [rcx + 0x58]; cmp byte ptr [rax + 0x36], 0
+Reset	70	+0x230	90caa8	mov qword ptr [rsp + 8], rbx; mov qword ptr [rsp + 0x10], rbp; mov qword ptr [rs
+CanPickUp	95	+0x2F8	8308c8	mov qword ptr [rsp + 0x18], rbx; mov dword ptr [rsp + 0x10], edx; push rdi
+IsMounted	97	+0x308	82580c	mov al, byte ptr [rcx + 0xa8]; shr al, 1; and al, 1
+IsPickable	101	+0x328	1bf24c	mov qword ptr [rsp + 8], rbx; push rdi; sub rsp, 0x20
+SetMountedAngleLimits	116	+0x3A0	8274b8	comiss xmm2, xmm1; jae 0x1408274c2; movaps xmm0, xmm2
+GetHealth	144	+0x480	1bf2c0	lea rax, [rcx + 0x88]; ret ; lea rax, [rcx + 0x2b0]
+GetMountedDir	144	+0x480	1bf2c0	lea rax, [rcx + 0x88]; ret ; lea rax, [rcx + 0x2b0]
+GetMaxHealth	147	+0x498	1bf2c8	lea rax, [rcx + 0x2b0]; ret ; mov edx, dword ptr [rcx + 0xac]

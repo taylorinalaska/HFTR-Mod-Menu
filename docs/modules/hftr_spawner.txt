@@ -1,0 +1,18 @@
+HFTR Mod Menu module: Spawner
+=============================
+
+REQUIRES
+  HFTR Mod Menu (the main mod) installed first.
+
+INSTALL
+  Extract this archive into the game folder, e.g. ...\steamapps\common\Homefront_The_Revolution
+
+WHAT IT DOES
+  Adds a Spawn page to the mod menu: vehicles, drones, KPA soldiers, Resistance fighters, bandits and
+  civilians appear in front of you. "Remove everything spawned" clears them.
+  Characters carry the weapons their type is designed with (KPA shotgun trooper: shotgun, pistol,
+  baton, flashbangs, and so on); "Characters spawn: armed / unarmed" on the Spawn page switches this.
+  Civilians have no weapons either way. Spawn large vehicles in the open.
+
+UNINSTALL
+  Delete Bin64\hfmod\plugins\hftr_spawner.dll.

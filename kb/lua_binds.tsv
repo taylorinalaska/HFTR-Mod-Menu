@@ -1,0 +1,346 @@
+registrar_rva	table_guess	lua_name	params	native_rva	invoker_rva
+d5a40	Entity	DeleteThis		73a90	
+d5a40	Entity	CreateRenderProxy		8d1a0	
+d5a40	Entity	CheckShaderParamCallbacks		74530	
+d5a40	Entity	LoadObject	nSlot,sFilename	74690	
+d5a40	Entity	LoadObjectWithFlags	nSlot,sFilename, nFlags	74890	
+d5a40	Entity	LoadObjectLattice	nSlot	74a30	
+d5a40	Entity	LoadSubObject	nSlot,sFilename,sGeomName	74b60	
+d5a40	Entity	LoadCharacter	nSlot,sFilename	745a0	
+d5a40	Entity	LoadGeomCache	nSlot,sFilename	14ae590	
+d5a40	Entity	LoadLight	nSlot,tLightDescription	d4df0	
+d5a40	Entity	SetLightColorParams	nSlot,vDir,nSpecularMultiplier,nHDRDynamic	74cf0	
+d5a40	Entity	UpdateLightClipBounds	nSlot	74c60	
+d5a40	Entity	SetSelfAsLightCasterException	nLightSlot	74de0	
+d5a40	Entity	LoadCloud	nSlot,sCloudFilename	74ea0	
+d5a40	Entity	SetCloudMovementProperties	nSlot,tCloudMovementProperties	a8940	
+d5a40	Entity	LoadFogVolume	nSlot,tFogVolumeDescription	a8a50	
+d5a40	Entity	LoadRainVolumeBox	nSlot,tRainVolumeDescription	bd430	
+d5a40	Entity	LoadLightShape	nSlot,sLightShapeFile,nLSFlags	74f70	
+d5a40	Entity	FadeGlobalDensity	nSlot,fFadeTime,fNewGlobalDensity	75040	
+d5a40	Entity	LoadPrismObject	nSlot	751f0	
+d5a40	Entity	LoadVolumeObject	nSlot,sFilename	75120	
+d5a40	Entity	SetVolumeObjectMovementProperties	nSlot,tVolumeObjectMovementProperties	a8b70	
+d5a40	Entity	LoadParticleEffect	nSlot,sEffectName,bPrime,fPulsePeriod,fScale,fCountScale,sAttachType,sAttachForm	8d220	
+d5a40	Entity	PreLoadParticleEffect	sEffectName	752a0	
+d5a40	Entity	IsSlotParticleEmitter	slot	75380	
+d5a40	Entity	IsSlotLight	slot	75470	
+d5a40	Entity	IsSlotGeometry	slot	75560	
+d5a40	Entity	IsSlotCharacter	slot	75650	
+d5a40	Entity	DeleteParticleEmitter	slot	7e960	
+d5a40	Entity	RegisterForAreaEvents	enable	7ea00	
+d5a40	Entity	EnableBubbleManagement	enable	14ae590	
+d5a40	Entity	GetSlotCount		75740	
+d5a40	Entity	SetSlotPos	nSlot,vPos	757e0	
+d5a40	Entity	SetSlotPosAndDir	nSlot,vPos,vDir	8d780	
+d5a40	Entity	GetSlotPos	nSlot	8d6d0	
+d5a40	Entity	SetSlotAngles	nSlot,vAngles	a8c80	
+d5a40	Entity	GetSlotAngles	nSlot	8d9d0	
+d5a40	Entity	GetSlotScale	nSlot	75900	
+d5a40	Entity	IsSlotValid	nSlot	75d30	
+d5a40	Entity	CopySlotTM	srcSlot,destSlot,includeTranslation	759e0	
+d5a40	Entity	MultiplyWithSlotTM	slot, pos	75b20	
+d5a40	Entity	SetSlotWorldTM	slot, pos, dir	8dc90	
+d5a40	Entity	GetSlotWorldPos	slot	8e400	
+d5a40	Entity	GetSlotWorldDir	slot	8e4a0	
+d5a40	Entity	GetCharacter	nSlot	75c80	
+d5a40	Entity	SetPos	vPos	73b00	
+d5a40	Entity	SetAngles	vAngles	8b1e0	
+d5a40	Entity	SetScale	fScale	73c10	
+d5a40	Entity	CalcWorldAnglesFromRelativeDir	vDir	8c090	
+d5a40	Entity	GetPos		8aea0	
+d5a40	Entity	GetAngles		8bdb0	
+d5a40	Entity	GetScale		73c70	
+d5a40	Entity	GetCenterOfMassPos		8af80	
+d5a40	Entity	GetWorldBoundsCenter		8b0c0	
+d5a40	Entity	GetDistance		7dd60	
+d5a40	Entity	UpdateAreas		7db90	
+d5a40	Entity	SetLocalPos	vPos	73d10	
+d5a40	Entity	SetLocalAngles	vAngles	8c930	
+d5a40	Entity	GetLocalPos		8c8c0	
+d5a40	Entity	GetLocalAngles		8ce70	
+d5a40	Entity	GetLocalScale		73c70	
+d5a40	Entity	SetWorldPos	vPos	73b00	
+d5a40	Entity	SetWorldAngles	vAngles	8b720	
+d5a40	Entity	GetWorldPos		8aea0	
+d5a40	Entity	GetWorldDir		8af10	
+d5a40	Entity	GetWorldAngles		8bff0	
+d5a40	Entity	GetWorldScale		73c70	
+d5a40	Entity	GetBoneLocal		a8320	
+d5a40	Entity	IsEntityInside	EntityId	8c490	
+d5a40	Entity	DrawSlot	nSlot,nEnable	75de0	
+d5a40	Entity	IgnorePhysicsUpdatesOnSlot	nSlot	75ea0	
+d5a40	Entity	FreeSlot	nSlot	75f20	
+d5a40	Entity	FreeAllSlots		75f70	
+d5a40	Entity	Physicalize	nSlot,nPhysicsType,tPhysicsParams	ca6c0	
+d5a40	Entity	DestroyPhysics		76040	
+d5a40	Entity	ResetPhysics		78220	
+d5a40	Entity	AwakeCharacterPhysics	nSlot,sRootBoneName,nAwake	78280	
+d5a40	Entity	AwakePhysics	nAwake	781b0	
+d5a40	Entity	EnablePhysics	bEnable	b2b60	
+d5a40	Entity	ActivatePlayerPhysics	bEnable	79ff0	
+d5a40	Entity	SetPhysicParams		a9d50	
+d5a40	Entity	SetCharacterPhysicParams		a99a0	
+d5a40	Entity	RagDollize	slot	9aef0	
+d5a40	Entity	PhysicalizeSlot	slot, physicsParams	ca880	
+d5a40	Entity	UpdateSlotPhysics	slot	761d0	
+d5a40	Entity	ReattachSoftEntityVtx	EntityId, nPart	76120	
+d5a40	Entity	SetColliderMode	SetColliderMode	7e7e0	
+d5a40	Entity	SetName		73d70	
+d5a40	Entity	GetName		74330	
+d5a40	Entity	GetFullName		b2990	
+d5a40	Entity	GetArchetype		74420	
+d5a40	Entity	SetAIName		8d0b0	
+d5a40	Entity	GetAIName		73e70	
+d5a40	Entity	SetFlags	flags, mode	73f90	
+d5a40	Entity	GetFlags		74010	
+d5a40	Entity	HasFlags	flags	740b0	
+d5a40	Entity	SetFlagsExtended	flags, mode	74160	
+d5a40	Entity	GetFlagsExtended		741e0	
+d5a40	Entity	HasFlagsExtended	flags	74280	
+d5a40	Entity	IntersectRay	slot, rayOrigin, rayDir, maxDistance	99ed0	
+d5a40	Entity	AttachChild	childEntityId, flags	76cd0	
+d5a40	Entity	GetChild	nIndex	77070	
+d5a40	Entity	EnableInheritXForm	bEnable	77110	
+d5a40	Entity	SetGeomCachePlaybackTime	time	14ae590	
+d5a40	Entity	SetGeomCacheParams	looping, standIn, standInMaterial, firstFrameStandIn, firstFrameStandInMaterial, lastFrameStandIn, lastFrameStandInMater	14ae590	
+d5a40	Entity	SetGeomCacheStreaming	active, time	14ae590	
+d5a40	Entity	IsGeomCacheStreaming		77300	
+d5a40	Entity	SetGeomCacheDrawing	active	14ae590	
+d5a40	Entity	GetGeomCachePrecachedTime		77370	
+d5a40	Entity	StopAnimation	characterSlot, layer	77900	
+d5a40	Entity	ResetAnimation	characterSlot, layer	77980	
+d5a40	Entity	RedirectAnimationToLayer0	characterSlot, redirect	77990	
+d5a40	Entity	SetAnimationBlendOut	characterSlot, layer	77990	
+d5a40	Entity	EnableBoneAnimation	characterSlot, layer, boneName, enable	77990	
+d5a40	Entity	EnableBoneAnimationAll	characterSlot, layer, enable	77990	
+d5a40	Entity	EnableProceduralFacialAnimation	enable	779e0	
+d5a40	Entity	GetSlotHelperPos	slot, helperName, objectSpace	90220	
+d5a40	Entity	SetDirectionVector	direction, [up]	8e770	
+d5a40	Entity	IsAnimationRunning	characterSlot, layer	78410	
+d5a40	Entity	SetLocalBBox	min,max	78ee0	
+d5a40	Entity	SetTriggerBBox	min,max	b3380	
+d5a40	Entity	ForwardTriggerEventsTo	entityId	79080	
+d5a40	Entity	Activate	bActive	792d0	
+d5a40	Entity	IsActive		79330	
+d5a40	Entity	SetUpdatePolicy	nUpdatePolicy	793d0	
+d5a40	Entity	SetAnimationEvent	nSlot,sAnimation	1274050	
+d5a40	Entity	SetAnimationTime	nSlot,nLayer,fTime	794b0	
+d5a40	Entity	GetAnimationTime	nSlot,nLayer	79520	
+d5a40	Entity	DisableAnimationEvent	nSlot,sAnimation	1274050	
+d5a40	Entity	SetAnimationSpeed	characterSlot, layer, speed	79420	
+8e23dc	multiplayer_pc	datapatch		0	
+de35c0	AI	ResetParameters		de29e0	
+de35c0	AI	ChangeParameter		dd9e00	
+de35c0	AI	IsEnabled		dd36b0	
+de35c0	AI	BreakEvent	entityID, pos, radius	dd1260	
+de35c0	AI	AddCoverEntity	entityID	dd12a0	
+de35c0	AI	RemoveCoverEntity	entityID	dd12d0	
+de35c0	AI	Hostile		dd2e70	
+de35c0	AI	GetFactionOf	entityID	dd2d80	
+de35c0	AI	SetRefPointPosition		dd3100	
+de35c0	AI	SetRefPointDirection		dd3290	
+de35c0	AI	SetStance		dd3520	
+de35c0	AI	SetPostures	entityId, templateName, postures	ddfc50	
+de35c0	AI	ProcessBalancedDamage		dd3830	
+de35c0	AI	PlayCommunication	entityId, commName, channelName, contextExpirity, [skipSound], [skipAnimation], [targetId], [target]	dd3990	
+de35c0	AI	PlayDeathCommunication	entityId, commName, channelName, contextExpirity	dd3c10	
+de35c0	AI	SetBehaviorVariable	entityId, variableName, value	dd4050	
+de35c0	AI	GetBehaviorVariable	entityId, variableName	dd4110	
+de35c0	AI	UpdateGlobalPerceptionScale	visualScale, audioScale, [filterType], [faction]	de2ec0	
+de35c0	AI	AutoDisable		dd3df0	
+de35c0	AI	EditNavMarkup	markupGUID, setFlags, unsetFlags	dd41f0	
+de35c0	AI	EnableWeaponAccessory		dda180	
+14cd3b0	Movie	PlaySequence	sSequenceName	14b23c0	
+14cd3b0	Movie	StopSequence	sSequenceName	14ad9b0	
+14cd3b0	Movie	AbortSequence	sSequenceName	14b24b0	
+14cd3b0	Movie	StopAllSequences		14ad9e0	
+14cd3b0	Movie	StopAllCutScenes		14ada10	
+14cd3b0	Movie	PauseSequences		14ada60	
+14cd3b0	Movie	ResumeSequences		14ada90	
+14ce840		SetEvent	eMusicLogicEvent, fValue	14adac0	
+14ce840		SendEvent	pEventName	14adbb0	
+14ce840		StartLogic	sNamePreset	14c8e50	
+14ce840		StopLogic		14adb80	
+14cefd0	Sound	Precache	sGroupAndSoundName,nPrecacheFlags	14b3c40	
+14cefd0	Sound	Play	sGroupAndSoundName,vPos,nSoundFlags	14b3cd0	
+14cefd0	Sound	PlayEx	sGroupAndSoundName	14b3e20	
+14cefd0	Sound	SetParameterValue	SoundID,sParameterName,fParameterValue	14ca7e0	
+14cefd0	Sound	Silence		14b3fe0	
+14cefd0	Sound	DeactivateAudioDevice		14b4070	
+14cefd0	Sound	ActivateAudioDevice		14b4100	
+14cefd0	Sound	UnloadProjects		14b4190	
+14cefd0	Sound	IsPlaying		14b4350	
+14cefd0	Sound	IsEvent	SoundID	14b4410	
+14cefd0	Sound	IsVoice	SoundID	14b44d0	
+14cefd0	Sound	LoadSound		14ca960	
+14cefd0	Sound	Load3DSound		14cacd0	
+14cefd0	Sound	LoadStreamSound		14b4e60	
+14cefd0	Sound	PlaySound		14b5100	
+14cefd0	Sound	SetSoundVolume		14b5220	
+14cefd0	Sound	GetSoundVolume		14b5360	
+14cefd0	Sound	SetSoundLoop		14b5480	
+14cefd0	Sound	IsSoundLooped		14b55c0	
+14cefd0	Sound	SetSoundFrequency		14b56d0	
+14cefd0	Sound	SetSoundPitching		14b5810	
+14cefd0	Sound	SetSoundRelative		14b5f80	
+14cefd0	Sound	SetSoundPaused		14b5950	
+14cefd0	Sound	StopSound		14b5a80	
+14cefd0	Sound	SetSoundPosition		14b5ae0	
+14cefd0	Sound	SetMinMaxDistance		14b5bf0	
+14cefd0	Sound	SetFadeTime		14b5db0	
+14cefd0	Sound	SetMasterVolumeScale		14b60e0	
+14cefd0	Sound	SetMasterMusicEffectsVolume		14b61d0	
+14cefd0	Sound	SetPauseAllPlaying	bPause	14adff0	
+14cefd0	Sound	RegisterWeightedEaxEnvironment		14b4590	
+14cefd0	Sound	UpdateWeightedEaxEnvironment		14b4930	
+14cefd0	Sound	UnregisterWeightedEaxEnvironment		14b4c10	
+14cefd0	Sound	FXEnable		14b62c0	
+14cefd0	Sound	SetFXSetParamEQ		14b63f0	
+14cefd0	Sound	SetDirectionalAttenuation		14b6610	
+14cefd0	Sound	GetDirectionalAttenuationMaxScale		14b6840	
+14cefd0	Sound	LoadMusic		14b6a00	
+14cefd0	Sound	UnloadMusic		14ae170	
+14cefd0	Sound	SerializeMusicInternal		14b7130	
+14cefd0	Sound	SetMusicTheme		14b6b80	
+14cefd0	Sound	EndMusicTheme		14b6f00	
+14cefd0	Sound	SetMusicMood		14b7280	
+14cefd0	Sound	SetDefaultMusicMood		14b7520	
+14cefd0	Sound	GetMusicThemes		14b76c0	
+14cefd0	Sound	GetMusicMoods		14b7890	
+14cefd0	Sound	AddMusicMoodEvent		14b7ad0	
+14cefd0	Sound	IsInMusicTheme		14b7cc0	
+14cefd0	Sound	IsInMusicMood		14b7e40	
+14cefd0	Sound	GetSoundLength		14b7fc0	
+14cefd0	Sound	GetMusicStatus		14cdc70	
+14cefd0	Sound	SetMenuMusic		14b8100	
+14cefd0	Sound	PlayStinger		14ae1f0	
+14cefd0	Sound	PlayPattern		14b8370	
+14cefd0	Sound	SetSoundRatio		14b8690	
+14cefd0	Sound	SetWeatherCondition		14b87d0	
+14cefd0	Sound	SetObstructionOffset		14b89f0	
+14cefd0	Sound	RegisterSoundMood	sSoundMoodName	14ae030	
+14cefd0	Sound	UpdateSoundMood	sSoundMoodName, fFade	14ae090	
+14cefd0	Sound	GetSoundMoodFade	sSoundMoodName	14b6930	
+14cefd0	Sound	UnregisterSoundMood	sSoundMoodName	14ae110	
+14cefd0	Sound	CreateListener		14b8b20	
+14cefd0	Sound	RemoveListener	nListenerID	14b8bb0	
+14cefd0	Sound	SetListener	nListenerID, vPos, vVel, vForward, vTop, bActive, fRecord	14b8c40	
+14cefd0	Sound	RotateVectorAroundR	vP, vR, fAngle	14b8f20	
+14d3150	Physics	SimulateExplosion	tableExplosion	14c9050	
+14d3150	Physics	RegisterExplosionShape	sGeometryFile,fSize,nIdMaterial,fProbability,sSplintersFile,fSplintersOffset,sSplintersCloudEffect	14cece0	
+14d3150	Physics	RegisterExplosionCrack	sGeometryFile,nIdMaterial	14adc60	
+14d3150	Physics	RayWorldIntersection		14c94c0	
+14d3150	Physics	RayTraceCheck	vSrc,vTrg,hSkipEntityId1,hSkipEntityId2	14b35c0	
+14d3150	Physics	SamplePhysEnvironment	vPoint,fRadius	14c9e00	
+14d6f10	Particle	CreateEffect	name, params	14d5c90	
+14d6f10	Particle	DeleteEffect	name	14adc10	
+14d6f10	Particle	IsEffectAvailable	name	14b2ee0	
+14d6f10	Particle	SpawnEffect	effectName, pos, dir, [scale], [entityId], [partId]	14cd700	
+14d6f10	Particle	SpawnEffectLine	effectName, startPos, endPos, dir, scale, slices	14cd980	
+14d6f10	Particle	SpawnParticles	params, pos, dir	14d5d40	
+14d6f10	Particle	CreateDecal	pos, normal, size, lifeTime, textureName, [angle], [hitDirection], [entityId], [partid]	14b3520	
+14d6f10	Particle	CreateMatDecal	pos, normal, size, lifeTime, materialName, [angle], [hitDirection], [entityId], [partid]	14b3570	
+14d6f10	Particle	Attach		14ae590	
+14d6f10	Particle	Detach		14ae590	
+14d7620	System	CreateDownload		14ae590	
+14d7620	System	LoadFont		14d5e40	
+14d7620	System	ExecuteCommand		14b9600	
+14d7620	System	LogToConsole		14cb260	
+14d7620	System	LogAlways		14b9710	
+14d7620	System	Log		14cb2d0	
+14d7620	System	Warning		14b9800	
+14d7620	System	Error		14b9940	
+14d7620	System	IsEditor		14b9a70	
+14d7620	System	IsEditing		14b9af0	
+14d7620	System	GetCurrTime		14b9e10	
+14d7620	System	GetCurrAsyncTime		14b9ef0	
+14d7620	System	GetFrameTime		14b9fd0	
+14d7620	System	GetLocalOSTime		14ba0b0	
+14d7620	System	GetUserName		14ba530	
+14d7620	System	DrawLabel		14bb880	
+14d7620	System	GetEntity		14ba8f0	
+14d7620	System	GetEntityClass		14baa50	
+14d7620	System	UnbookmarkEntity		14bab80	
+14d7620	System	BookmarkEntity		14bacf0	
+14d7620	System	GetEntities		14bae60	
+14d7620	System	GetEntitiesInSphere	center, radius	14bb3b0	
+14d7620	System	GetEntitiesInSphereByClass	center, radius, className	14bb600	
+14d7620	System	GetPhysicalEntitiesInBox	center, radius	14bbc90	
+14d7620	System	GetPhysicalEntitiesInBoxByClass	center, radius, className	14bbef0	
+14d7620	System	GetEntitiesByClass	EntityClass	14bb1b0	
+14d7620	System	GetNearestEntityByClass	center, radius, className	14bc150	
+14d7620	System	GetEntityIdByGUID	sGUIDStr	14bc4a0	
+14d7620	System	GetEntityIdByGUID64	entityGUID	14bc620	
+14d7620	System	GetEntityByName	sEntityName	14bc6b0	
+14d7620	System	GetEntityIdByName	sEntityName	14bc780	
+14d7620	System	DeformTerrain		14bc9f0	
+14d7620	System	DeformTerrainUsingMat		14bca00	
+14d7620	System	ScreenToTexture		14ae350	
+14d7620	System	DrawLine		14bca10	
+14d7620	System	Draw2DLine		14bcdd0	
+14d7620	System	DrawText		14bd2a0	
+14d7620	System	SetGammaDelta		14c06a0	
+14d7620	System	ShowConsole		14ba600	
+14d7620	System	CheckHeapValid		14ba6f0	
+14d7620	System	GetConfigSpec		14ba7a0	
+14d7620	System	IsMultiplayer		14ba870	
+14d7620	System	SetPostProcessFxParam		14bd8b0	
+14d7620	System	GetPostProcessFxParam		14bdb70	
+14d7620	System	SetScreenFx		14bde00	
+14d7620	System	GetScreenFx		14bde10	
+14d7620	System	SetCVar		14bde20	
+14d7620	System	GetCVar		14be050	
+14d7620	System	AddCCommand		14be260	
+14d7620	System	SetScissor		14be450	
+14d7620	System	GetCPUQuality		14c1550	
+14d7620	System	GetGPUQuality		77370	
+14d7620	System	GetSystemMem		14c2280	
+14d7620	System	GetVideoMem		14ae590	
+14d7620	System	IsPS20Supported		14c1670	
+14d7620	System	IsHDRSupported		14c1730	
+14d7620	System	SetBudget		14c1810	
+14d7620	System	SetVolumetricFogModifiers		14c1be0	
+14d7620	System	SetWind		14c1d00	
+14d7620	System	GetWind		14c1e10	
+14d7620	System	GetSurfaceTypeIdByName	surfaceName	14c1ea0	
+14d7620	System	GetSurfaceTypeNameById	surfaceId	14c1f80	
+14d7620	System	RemoveEntity	entityId	14ae5a0	
+14d7620	System	SpawnEntity	params	14d1ad0	
+14d7620	System	ActivateLight		14be6f0	
+14d7620	System	SetWaterVolumeOffset		14ae530	
+14d7620	System	IsValidMapPos		14be810	
+14d7620	System	EnableMainView		14ae3c0	
+14d7620	System	EnableOceanRendering		14c0850	
+14d7620	System	ScanDirectory		14d6340	
+14d7620	System	DebugStats		14be9a0	
+14d7620	System	ViewDistanceSet		14bea80	
+14d7620	System	ViewDistanceGet		14beba0	
+14d7620	System	ApplyForceToEnvironment		14bf250	
+14d7620	System	GetOutdoorAmbientColor		14bf440	
+14d7620	System	SetOutdoorAmbientColor		14bf540	
+14d7620	System	ProjectToScreen	point	14cb340	
+14d7620	System	SetViewCameraFov	fov	14d1a60	
+14d7620	System	GetViewCameraFov		14c0900	
+14d7620	System	IsPointVisible	point	14cb400	
+14d7620	System	SetSunColor	vSunColor	14ae420	
+14d7620	System	GetSunColor		14bec80	
+14d7620	System	SetSkyColor	vSkyColor	14ae450	
+14d7620	System	GetSkyColor		14bed30	
+14d7620	System	SetSkyHighlight	tableSkyHighlightParams	14bede0	
+14d7620	System	GetSkyHighlight		14bf030	
+14d7620	System	LoadLocalizationXml	filename	14ae740	
+14d7620	System	GetCRCLowercase	pString	14c27a0	
+14dcdc0	Script	ReloadScripts		14adf00	
+14dcdc0	Script	ReloadScript		14b3810	
+14dcdc0	Script	ReloadEntityScript	className	14adf70	
+14dcdc0	Script	LoadScript		14b3900	
+14dcdc0	Script	UnloadScript		14b3b00	
+14dcdc0	Script	DumpLoadedScripts		14adfc0	
+14dcdc0	Script	Debug		14ae590	
+14dcdc0	Script	DebugFull		14ae590	
+14dcdc0	Script	SetTimer	nMilliseconds,Function	14dc410	
+14dcdc0	Script	SetTimerForFunction	nMilliseconds,Function	14dc5c0	
+14dcdc0	Script	KillTimer	nTimerId	14d5e10	
+1b54150		__newindex	(...)	1b441c0	
+1b54150		__serialize	(...)	1b52330	

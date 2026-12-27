@@ -1,0 +1,18 @@
+HFTR Mod Menu module: TimeSplitters 2
+=====================================
+
+REQUIRES
+  HFTR Mod Menu (the main mod) installed first.
+
+INSTALL
+  Extract this archive into the game folder, e.g. ...\steamapps\common\Homefront_The_Revolution
+
+WHAT IT DOES
+  Adds a TIMESPLITTERS 2 entry to Homefront's main menu and "Play TimeSplitters 2" to the mod menu (F2).
+  Starts the TimeSplitters 2 port hidden in the game from anywhere, with Story, Arcade and Challenge
+  unlocked ("TimeSplitters 2: unlock everything" in the mod menu turns that off).
+  Escape on its main menu returns to Homefront. Supersampling is set to 1 while it starts, because the
+  port is cropped at supersampling 2. Choose your resolution before starting it.
+
+UNINSTALL
+  Delete Bin64\hfmod\plugins\hftr_timesplitters2.dll and the Mods\hftr_timesplitters2 folder.

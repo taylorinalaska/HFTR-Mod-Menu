@@ -1,0 +1,7 @@
+build/
+backups/
+dist/
+__pycache__/
+*.log
+# editable copies of game files made by tools/assets/modtool.py
+mods-src/**/*.xml

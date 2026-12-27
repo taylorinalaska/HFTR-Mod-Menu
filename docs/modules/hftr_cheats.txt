@@ -1,0 +1,35 @@
+HFTR Mod Menu module: Extended Cheats
+=====================================
+
+REQUIRES
+  HFTR Mod Menu (the main mod) installed first.
+
+INSTALL
+  Extract this archive into the game folder, e.g. ...\steamapps\common\Homefront_The_Revolution
+
+WHAT IT DOES
+  The main mod already has the basic cheats (AI ignores player, walk / sprint speed, revive, kill).
+  This module adds:
+
+  God mode
+    The game's own god-mode setting does nothing in the release build. This one works: while it is
+    on, nothing can lower your health (gunfire, falls, the "kill" command).
+
+  Give weapon (new menu page)
+    17 hand-held weapons: M9, M4, M500, R700, RPG, Resistance SMG, the six KPA weapons, the three
+    Survivor weapons, molotovs and pipe bombs. Each one is put into the correct weapon slot and
+    equipped, with throwables filled up. "Main weapons go to" picks slot 1 or slot 2 (choosing
+    slot 2 unlocks your second main-weapon slot). Mounted turrets and debug items that freeze or
+    glitch the player are deliberately left out.
+
+  Money and tech points
+    "Give $413" and "Give 100 tech points" (the second also adds $10, ration cards and batteries).
+
+  Capture nearest strike point
+    Claims the closest unclaimed strike point and moves you there. The game autosaves when this
+    happens, so it is permanent - keep a backup save.
+
+  All entries appear on the mod menu's Cheats page (F2), plus the Give weapon page.
+
+UNINSTALL
+  Delete Bin64\hfmod\plugins\hftr_cheats.dll.

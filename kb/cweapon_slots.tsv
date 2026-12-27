@@ -1,0 +1,5 @@
+# table=weapon natives=15 helper=exe+8EA9C0 (used first by 15)
+AttachAccessory	154	+0x4D0	8eabf4	jmp 0x140825dec; int3 ; int3 
+GetAccessory	157	+0x4E8	831474	mov qword ptr [rsp + 8], rbx; push rdi; sub rsp, 0x20
+SupportsAccessory	159	+0x4F8	827c44	mov r9, qword ptr [rcx + 0x58]; mov r11, rdx; movabs rax, 0x2aaaaaaaaaaaaaab
+SwitchAccessory	167	+0x538	837e14	mov qword ptr [rsp + 8], rbx; mov qword ptr [rsp + 0x18], rbp; push rsi

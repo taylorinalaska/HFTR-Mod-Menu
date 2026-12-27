@@ -1,0 +1,133 @@
+# Hand-verified knowledge base entries. Columns: rva	kind	name	status	subsystem	note
+# status: confirmed = exercised live through hfbridge; static = read from disassembly only.
+# Signatures use this-first Win64 calling convention; "slot N" = vtable index.
+24790C0	data	gEnv	confirmed	system	SSystemGlobalEnvironment: +0x20 pScriptSystem, +0x60 pCryPak, +0x98 timer, +0xA8 game, +0xB8 pEntitySystem, +0xC0 pConsole, +0xD8 pSystem, +0xF8 pLog, +0x128 pRenderer, +0x285 bEditor
+262EAF8	data	g_pGame	confirmed	game	CGame*; slot 16 GetIGameFramework
+2E8BDA4	data	cvar_con_restricted	static	system	int; only filters typed console input (ExecuteString flag 4)
+2169F80	vtable	CXConsole_vtbl	confirmed	system	69 slots: 7 Register(int*), 12/13 Add/RemoveOutputPrintSink, 14 ShowConsole, 22 GetCVar, 25 PrintLine, 34 ExecuteString, 36 IsOpened, 37 GetNumVars, 38 GetSortedVars, 39 AutoComplete
+216E650	vtable	CSystem_vtbl	confirmed	system	slot 102 IsDevMode (+0x330), slot 134 GetFileVersion (+0x430)
+2151E40	vtable	CCryPak_vtbl	confirmed	stream	99 slots: 1 AdjustFileName, 34 FOpen, 36 FReadRaw, 37 FReadRawAll, 43 FGetSize(name), 44 FGetSize(FILE*), 51 FSeek, 52 FTell, 53 FClose, 61-63 FindFirst/Next/Close
+1FBC4C0	vtable	CEntitySystem_vtbl	confirmed	entity	123 slots: 11 GetClassRegistry, 12 SpawnEntity, 13 InitEntity, 15 GetEntity, 16 FindEntityByName; entity array +0xD0/+0xD8
+1FBA8C0	vtable	CEntity_vtbl	confirmed	entity	1 GetId(out), 3 GetClass, 8 GetFlags, 22 GetName, 31 SetWorldTM, 33 GetWorldTM, 37 SetPos, 38 GetPos; fields pos +0x10 rot +0x1C worldTM +0x38 id +0x7C flags +0x88 class +0x90 name +0x208
+20FCFD0	vtable	CGame_vtbl	confirmed	game	slot 16 GetIGameFramework
+21F0BA0	vtable	CRenderer_vtbl	confirmed	render	422 slots; slot 51 GetCamera
+2151540	vtable	CLog_vtbl	static	system	slot 1 LogV(type, fmt, va_list), slot 3 Log(fmt, ...)
+222A300	vtable	CScriptSystem_vtbl	confirmed	script	65 slots: 3/4 Set/GetEnvironment, 5 ExecuteFile, 6 ExecuteBuffer, 13-16 BeginCall; lua_State* at +0x10, error handler ref +0x60
+21677C0	vtable	CXConsoleVariableIntRef_vtbl	confirmed	system	ICVar; int* at +0x30. Slots: 2 GetIVal, 4 GetFVal, 5 GetString, 7 Set(int), 8 Set(float), 9 Set(char*), 10 ForceSet, 12 GetFlags, 14 GetType, 15 GetName, 16 GetHelp
+2167880	vtable	CXConsoleVariableFloatRef_vtbl	confirmed	system	ICVar; float* at +0x30
+21676F0	vtable	CXConsoleVariableStringRef_vtbl	static	system	ICVar; by-reference string
+2167560	vtable	CXConsoleVariableInt_vtbl	static	system	ICVar with inline value
+21674A0	vtable	CXConsoleVariableFloat_vtbl	static	system	ICVar with inline value
+D5F760	func	CXConsole::Init	static	system	void(ISystem*); non-virtual in this build
+D92F70	func	CXConsole::ExecuteStringInternal	static	system	void(const char* cmd, bool fromConsole, bool silent)
+D964C0	func	CXConsole::ExecuteString	confirmed	system	void(const char* cmd, uint32 flags) flags: 1 silent, 2 defer, 4 fromConsole
+D8F3B0	func	CXConsole::ExecuteCommand	static	system	void(CConsoleCommand&, string& args, bool ignoreDevMode); drops VF_CHEAT (0x3000002) unless IsDevMode
+D75610	func	CXConsole::GetCVar	confirmed	system	ICVar*(const char* name)
+D7D0F0	func	CXConsole::AddLine	static	system	calls every IOutputPrintSink::Print (slot 1)
+D8DD10	func	CXConsole::Register_IntRef	static	system	ICVar*(name, int* src, int def, int flags, help, cb, bool)
+DA3F50	func	CSystem::IsDevMode	confirmed	system	bool(); = byte[this+0x5CA] && !byte[this+0x5C8]
+DA4770	func	CSystem::Init	static	system	engine start-up; logs "... initialization" per subsystem
+1260DE0	func	CRenderer::GetCamera	confirmed	render	const CCamera&(); Matrix34 at +0
+12671D0	func	CRenderer::LimitFramerate	static	render	busy-waits (1000-iteration spin) to sys_MaxFPS; only when sys_MaxFPS && r_VSync
+88E410	func	ConCmd_goto	static	game	teleports the view entity via IEntity::SetWorldTM
+8861E0	func	ConCmd_kill	static	actor	uses framework slot 83 GetClientActor / actor system GetActor
+E8D60	func	CEntitySystem::GetEntity	confirmed	entity	IEntity*(EntityId); array index = id & 0xFFFFFF
+F5470	func	CEntitySystem::FindEntityByName	confirmed	entity	IEntity*(const char*)
+118A20	func	CEntitySystem::SpawnEntity	static	entity	IEntity*(SEntitySpawnParams&, bool autoInit)
+E6380	func	CEntity::SetWorldTM	confirmed	entity	void(const Matrix34&, int why)
+E1130	func	CEntity::SetPos	static	entity	void(const Vec3&, int why, bool, bool)
+CC3360	func	CCryPak::FOpen	confirmed	stream	FILE*(const char* name, const char* mode, unsigned flags)
+CA1490	func	CCryPak::FReadRaw	confirmed	stream	size_t(void* data, size_t len, size_t elems, FILE*)
+CB59C0	func	CCryPak::FGetSize_name	static	stream	size_t(const char* name, bool)
+C9D2F0	func	CCryPak::FGetSize	confirmed	stream	size_t(FILE*)
+C9D8F0	func	CCryPak::FClose	confirmed	stream	int(FILE*)
+CBF900	func	CCryPak::FindFirst	confirmed	stream	intptr_t(const char* pattern, _finddata_t*, unsigned flags, bool)
+CBFE30	func	CCryPak::FindNext	confirmed	stream	int(intptr_t, _finddata_t*)
+14CB9E0	func	CScriptSystem::ExecuteBuffer	static	script	bool(const char* buf, size_t n, const char* desc, IScriptTable* env)
+14DD610	func	CScriptSystem::ExecuteFile	static	script	bool(const char* file, bool raiseError, bool forceReload, IScriptTable* env)
+148FAC0	func	index2adr	static	script	Lua 5.1 internal: TValue*(lua_State*, int idx)
+148FCD0	func	lua_gettop	confirmed	script	int(lua_State*)
+148FCE0	func	lua_settop	confirmed	script	void(lua_State*, int)
+148FD40	func	lua_remove	static	script	void(lua_State*, int)
+148FD90	func	lua_insert	static	script	void(lua_State*, int)
+148FDF0	func	lua_replace	static	script	lapi.c order
+148FEC0	func	lua_pushvalue	confirmed	script	void(lua_State*, int)
+148FEF0	func	lua_type	confirmed	script	int(lua_State*, int)
+148FF20	func	lua_typename	static	script	lapi.c order
+1490120	func	lua_tolstring	confirmed	script	const char*(lua_State*, int, size_t*)
+14901C0	func	lua_objlen	confirmed	script	size_t(lua_State*, int)
+1490270	func	lua_touserdata	confirmed	script	void*(lua_State*, int); Udata payload at header+0x28
+1490340	func	lua_pushnil	confirmed	script	void(lua_State*)
+1490360	func	lua_pushnumber	static	script	lua_Number is float in this build
+1490380	func	lua_pushinteger	static	script	lapi.c order
+14903A0	func	lua_pushlstring	static	script	lapi.c order
+1490410	func	lua_pushstring	confirmed	script	void(lua_State*, const char*)
+14904B0	func	lua_pushfstring	static	script	lapi.c order
+1490500	func	lua_pushcclosure	confirmed	script	void(lua_State*, lua_CFunction, int n)
+14905C0	func	lua_pushboolean	static	script	lapi.c order
+14905E0	func	lua_pushlightuserdata	static	script	lapi.c order
+1490630	func	lua_gettable	static	script	lapi.c order
+1490660	func	lua_getfield	confirmed	script	void(lua_State*, int, const char*)
+14906D0	func	lua_rawget	static	script	lapi.c order
+1490710	func	lua_rawgeti	static	script	void(lua_State*, int, int); seen with LUA_REGISTRYINDEX in ExecuteBuffer
+1490750	func	lua_createtable	static	script	lapi.c order
+14907C0	func	lua_getmetatable	static	script	lapi.c order
+14908A0	func	lua_settable	static	script	lapi.c order
+14908D0	func	lua_setfield	confirmed	script	void(lua_State*, int, const char*)
+1490950	func	lua_rawset	static	script	lapi.c order
+14909D0	func	lua_rawseti	static	script	lapi.c order
+1490A50	func	lua_setmetatable	static	script	lapi.c order
+1490B10	func	lua_setfenv	static	script	int(lua_State*, int)
+1490BA0	func	lua_call	static	script	lapi.c order
+1490C00	func	lua_pcall	confirmed	script	int(lua_State*, int nargs, int nresults, int errfunc)
+1490C90	func	lua_load	static	script	int(lua_State*, lua_Reader, void*, const char*)
+1490D40	func	lua_gc	static	script	lapi.c order
+1490ED0	func	lua_error	static	script	lapi.c order
+1490EE0	func	lua_next	static	script	int(lua_State*, int)
+1490F20	func	lua_concat	static	script	lapi.c order
+1490FB0	func	lua_newuserdata	static	script	lapi.c order
+1491020	func	lua_getupvalue	confirmed	script	const char*(lua_State*, int funcindex, int n); CClosure isC +0xA, nupvalues +0xB, upvalues +0x28
+1491D40	func	luaL_loadbuffer	confirmed	script	int(lua_State*, const char*, size_t, const char* name)
+70010	func	ScriptBind_invoker_noargs	static	script	shared SCRIPT_REG_FUNC thunk: calls member fn stored in the closure buffer
+14C6AA0	func	ScriptBind_invoker_string	static	script	shared thunk for (const char*) binds -> exe+14B1FA0
+FBA440	func	stub_ret0	confirmed	system	`ret 0`; compiled-out commands/virtuals point here (e.g. es_dump_entities)
+20937D0	vtable	CPlayer_actor_vtbl	confirmed	actor	IActor of the player. Slots (kb/iactor_slots.tsv): 29 SetHealth(float), 30 GetHealth, 32 SetMaxHealth, 33 GetMaxHealth, 71 IsPlayer, 72 IsClient, 104 RagDollize, 133 Revive, 171/172 Set/GetAngles, 178 Kill. Fields: isClient +0x29C, isPlayer +0x29D, health masked +0x2A0 ^ key +0x2A4, maxHealth +0x2A8, entity id +0x20, IEntity* +0x38
+1A4890	func	CActor::GetHealth	confirmed	actor	float(); returns bits([+0x2A0] ^ [+0x2A4]), 0 when key is 0 (XOR-masked health)
+70E560	func	CPlayer::SetHealth	confirmed	actor	void(float); IActor slot 29
+1A47D8	func	CActor::GetMaxHealth	confirmed	actor	float(); plain float at +0x2A8
+169938	func	ScriptBind_Actor_GetActor	static	actor	IActor*(IFunctionHandler*); resolves the actor for every actor Lua bind
+8EA9C0	func	ScriptBind_Weapon_GetWeapon	static	weapon	CWeapon*(IFunctionHandler*): framework slot 25 GetIItemSystem -> slot 19 GetItem(id) -> IItem slot 79 GetIWeapon -> minus 0x3C0
+82639C	func	ScriptBind_Item_GetItem	static	weapon	CItem*(IFunctionHandler*)
+2103CF0	vtable	CWeapon_vtbl	confirmed	weapon	primary (CItem/IItem) vtable of weapon objects; IWeapon sub-object at +0x3C0 with vtable exe+21039C0. Slots: kb/cweapon_slots.tsv, kb/citem_slots.tsv
+21039C0	vtable	CWeapon_IWeapon_vtbl	confirmed	weapon	IWeapon: slot 31 GetFireMode(int), slot 33 GetCurrentFireMode; IFireMode: 8 GetAmmoCount, 9 GetClipSize, 47 GetDamage
+20C4560	vtable	CThrowable_vtbl?	hypothesis	weapon	vtable of the 'molotov' item object (IWeapon sub-vtable exe+20C4260)
+CD8700	func	WatchdogThread::Run	confirmed	system	loop: if flag [this+8] still set after sys_watchdogThreadNumMinutes (default 3) -> printf 'Watchdog timer fired after %is!' + int3. Fired on this machine when loadLastSave was issued from the main menu
+8C767C	func	CGame::LoadLastSave	static	game	target of the loadLastSave command and Game.QuickLoad(); unsafe outside a level (wedges the load, watchdog kills the process)
+21A4380	vtable	CBaseInput_vtbl	confirmed	system	IInput (gEnv+0x38): 1/2 Add/RemoveEventListener, 3/4 Add/RemoveConsoleEventListener, 5/6 Set/GetExclusiveListener, 10 PostInputEvent(ev, force), 24 LookupSymbol(dev, idx, keyId), 25 GetSymbolByName(name). Console listeners list +0x48, listeners +0x30, exclusive +0x60, devices vector +0xA0
+F9F5E0	func	CBaseInput::PostInputEvent	confirmed	system	void(const SInputEvent&, bool force). SInputEvent: deviceId +0, state +4 (1 pressed, 2 released, 8 changed, 0x10 UI), keyName char* +0x10, keyId +0x18, value +0x24, pSymbol +0x28, deviceIndex +0x30
+F9C000	func	CBaseInput::SendEventToListeners	static	system	console listeners, then exclusive listener, then regular listeners; first to return true stops the event. Listener slot 1 OnInputEvent, slot 2 OnInputEventUI
+208DFF0	vtable	CFireMode_vtbl	confirmed	weapon	IFireMode of the M9 (CryEngine order): 8 GetAmmoCount, 9 GetClipSize, 47 GetDamage. Object: CWeapon* +0x08, SFireModeParams* +0x10 (pointer table: [0] SFireParams, [6] SRecoilParams)
+920188	func	SFireParams::Reset	confirmed	weapon	XML reader; layout in kb/param_structs.tsv: damage int +0x34, ai_damage +0x50, rate int16 +0x98, clip_size +0x9C, max_clips +0x9E; live values match m9.xml
+8F1DC0	func	SRecoilParams::Reset	confirmed	weapon	XML reader; max_recoil +0, attack +4, decay +0x10, maxx +0x1C, maxy +0x20, randomness +0x24
+8F2428	func	SSpreadParams::Reset	static	weapon	XML reader; min +0, max +4, attack +8, decay +0xC
+6B8FF4	func	CFireMode::GetDamage	confirmed	weapon	int(); SFireParams.damage scaled by a player modifier (actor slot 193 with arg 0xF)
+CC2F00	func	CCryPak::AddMod	confirmed	stream	void(const char* path relative to the game root); ICryPak slot 15. Registered folders are searched before the paks
+CBA0F0	func	CCryPak::RemoveMod	confirmed	stream	void(const char* path); ICryPak slot 16
+C9A0D0	func	CCryPak::GetMod	confirmed	stream	const char*(int index); vector at +0x248; index 0 is 'engine'
+DA4030	func	CSystem::IsMODValid	static	system	bool(const char* name): true only when name is null or equals the game folder (gamehf2); the stock -MOD switch is effectively disabled
+19FE148	func	CItemSystem::Scan	static	weapon	loads item XML; with a valid -MOD argument also scans Mods/<mod>/<gamefolder>/<folder>
+1460	func	CryConditionVariable::TimedWait	static	system	SignalObjectAndWait pattern
+13B0	func	CryConditionVariable::Wait	static	system	
+2650	func	CrySemaphore::Acquire	static	system	WaitForSingleObject wrapper
+2690	func	CrySemaphore::Release	static	system	ReleaseSemaphore wrapper
+260C690	data	g_pHeadquartersManager	confirmed	ai	CHeadquartersManager* (vtbl exe+2048900); +0x60 investigations, +0xC2C enabled, +0xC30 active (0 in safe areas)
+2048900	vtable	CHeadquartersManager	confirmed	ai	live instance at *(exe+260C690)
+519D08	func	CHeadquartersManager::AlertHQToPlayer	confirmed	ai	void(this, EntityId player, const char* reason); opens an investigation
+51005C	func	CHeadquartersManager::DeleteAllInvestigations	confirmed	ai	void(this, bool); Update passes false
+4E0C94	func	CHeadquartersManager::UpdateActiveFlag	hypothesis	ai	writes +0xC30 each Update from the safe-area player set at +0xBB8
+261CD10	data	g_pMissionSystem	confirmed	game	CMissionSystem* (vtbl exe+20851A0)
+68C2C8	func	CMissionSystem::FindObjective	confirmed	game	CMissionObjective*(this, const char* "mission.objective"); obj +0x10 path, +0x6C eMOS status
+24B2B78	data	g_eMOSNames	confirmed	game	const char*[6] objective status names
+2507890	data	g_radicalButtonCodes	confirmed	game	8 x 0x38: u16 mask[20], u32 count @+0x28, callback @+0x30 (TimeSplitters 2 unlock codes)
+1109DB0	func	Radical_ToggleUnlock	confirmed	game	void(int index 0..5): toggles byte exe+2F2C360[index], plays a sound
+2F2C360	data	g_radicalUnlockFlags	confirmed	game	byte[6]: 0 story, 1 arcade, 2..4 further unlocks (menu shows Challenge), 5 unknown

@@ -1,0 +1,20 @@
+HFTR Mod Menu module: Fly Cam (fly mode, free camera, hide UI)
+==============================================================
+
+REQUIRES
+  HFTR Mod Menu (the main mod) installed first.
+
+INSTALL
+  Extract this archive into the game folder, e.g. ...\steamapps\common\Homefront_The_Revolution
+
+WHAT IT DOES
+  F4  fly mode (noclip): W/S along the view, A/D strafe, Space up, Ctrl down, Shift fast. No damage while
+      flying or for 15 seconds after. It will not switch off with nothing solid within 40 m below you.
+  F5  free camera: the view leaves your character behind so you can fly around and look at them.
+      WASD / Space / Ctrl / Shift move it, the mouse turns it; your character stands still meanwhile.
+      F5 again returns to normal.
+  F3  hide all UI (game HUD, mod menu, messages) for screenshots.
+  Both are also on the mod menu's main page.
+
+UNINSTALL
+  Delete Bin64\hfmod\plugins\hftr_flycam.dll.

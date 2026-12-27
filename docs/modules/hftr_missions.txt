@@ -1,0 +1,16 @@
+HFTR Mod Menu module: Missions
+==============================
+
+REQUIRES
+  HFTR Mod Menu (the main mod) installed first.
+
+INSTALL
+  Extract this archive into the game folder, e.g. ...\steamapps\common\Homefront_The_Revolution
+
+WHAT IT DOES
+  Adds to the mod menu: Missions (active objectives with Go to / Complete), Skip to story mission (all 39
+  main-story missions in order) and, on the World page, alert the KPA / call off investigations.
+  Completing and skipping are real story progress once the game saves - keep a backup save.
+
+UNINSTALL
+  Delete Bin64\hfmod\plugins\hftr_missions.dll.

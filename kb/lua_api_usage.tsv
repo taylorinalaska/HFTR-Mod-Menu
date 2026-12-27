@@ -1,0 +1,1201 @@
+table_field	script_count	scripts
+Script.ReloadScript	107	scripts/common.lua scripts/main.lua scripts/tweaks.lua scripts/tweaksconfig.lua scripts/tweaksystem.lua scripts/entities/actor/player.lua scripts/entities/ai/aiterritory.lua scripts/entities/ai/damagetestent.lua scripts/entities/ai/dummyplayer.lua scripts/entities/ai/humans/civilian.lua scripts/entities/ai/humans/humanbase.lua scripts/entities/ai/humans/humandumb.lua
+g_gameRules.game	39	scripts/entities/actor/basicactor.lua scripts/entities/ai/damagetestent.lua scripts/entities/contextualnavigation/grabableledge.lua scripts/entities/items/adrenalinepackdropped.lua scripts/entities/items/ammocrate.lua scripts/entities/items/ammopackdropped.lua scripts/entities/items/healthpackdropped.lua scripts/entities/items/item.lua scripts/entities/items/salvagepackdropped.lua scripts/entities/items/scavengablestash.lua scripts/entities/items/scavengeabletypeitem.lua scripts/entities/lights/destroyablelight.lua
+CryAction.IsServer	30	scripts/entities/actor/basicactor.lua scripts/entities/ai/aipatrolpoint.lua scripts/entities/ai/aiwave.lua scripts/entities/ai/shared/basicai.lua scripts/entities/ai/shared/basicaievent.lua scripts/entities/contextualnavigation/grabableledge.lua scripts/entities/doors/door.lua scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/emergence/activitygrouppoint.lua scripts/entities/emergence/activitypoint.lua scripts/entities/items/ammocrate.lua
+System.IsEditor	29	scripts/entities/actor/basicactor.lua scripts/entities/ai/aipatrolpoint.lua scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua scripts/entities/ai/streetnode.lua scripts/entities/ai/shared/basicai.lua scripts/entities/contextualnavigation/grabableledge.lua scripts/entities/emergence/explorationdriver.lua scripts/entities/emergence/journalentry.lua scripts/entities/emergence/safehouse.lua scripts/entities/hud/hud_mapicon.lua scripts/entities/hud/hud_messageplane.lua
+System.GetEntity	25	scripts/common.lua scripts/entities/actor/basicactor.lua scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua scripts/entities/ai/shared/basicai.lua scripts/entities/items/adrenalinepackdropped.lua scripts/entities/items/ammocrate.lua scripts/entities/items/ammopackdropped.lua scripts/entities/items/healthpackdropped.lua scripts/entities/items/item.lua scripts/entities/multiplayer/ammocratemp.lua scripts/entities/others/hazard.lua
+g_Vectors.v000	22	scripts/entities/actor/basicactor.lua scripts/entities/actor/player.lua scripts/entities/doors/advanceddoor.lua scripts/entities/doors/animdoor.lua scripts/entities/doors/automaticdoor1piece.lua scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/lights/destroyablelight.lua scripts/entities/others/battery.lua scripts/entities/others/mine.lua scripts/entities/others/switch.lua scripts/entities/physics/destroyableobject.lua
+Net.Expose	21	scripts/entities/actor/player.lua scripts/entities/ai/shared/basicai.lua scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/items/ammocrate.lua scripts/entities/items/ammopackdropped.lua scripts/entities/items/scavengablestash.lua scripts/entities/multiplayer/ammocratemp.lua scripts/entities/multiplayer/assaultintel.lua scripts/entities/others/battery.lua scripts/entities/others/droneconsole.lua scripts/entities/others/hazard.lua
+g_Vectors.temp_v1	20	scripts/entities/actor/basicactor.lua scripts/entities/actor/player.lua scripts/entities/doors/animdoor.lua scripts/entities/doors/door.lua scripts/entities/elevators/elevator.lua scripts/entities/items/itemsystemmath.lua scripts/entities/lights/destroyablelight.lua scripts/entities/lights/rigidbodylight.lua scripts/entities/others/battery.lua scripts/entities/others/decalplacer.lua scripts/entities/others/fan.lua scripts/entities/others/interactiveentity.lua
+EntityCommon.PhysicalizeRigid	17	scripts/entities/doors/advanceddoor.lua scripts/entities/doors/animdoor.lua scripts/entities/items/pickableammo.lua scripts/entities/lights/destroyablelight.lua scripts/entities/lights/rigidbodylight.lua scripts/entities/others/battery.lua scripts/entities/others/deflectorshield.lua scripts/entities/others/fan.lua scripts/entities/others/interactiveentity.lua scripts/entities/others/mine.lua scripts/entities/others/shootingtarget.lua scripts/entities/others/switch.lua
+table.insert	16	scripts/common.lua scripts/entities/ai/shared/basicai.lua scripts/entities/multiplayer/assaultintel.lua scripts/entities/multiplayer/btbbombsite.lua scripts/entities/others/clonefactory.lua scripts/entities/others/hazard.lua scripts/entities/others/mine.lua scripts/entities/others/switch.lua scripts/entities/physics/animobject.lua scripts/entities/physics/gravityvalve.lua scripts/entities/physics/pressurizedobject.lua scripts/entities/vehicles/vehiclebaseai.lua
+System.IsMultiplayer	14	scripts/entities/actor/basicactor.lua scripts/entities/actor/player.lua scripts/entities/ai/aipatrolpoint.lua scripts/entities/doors/door.lua scripts/entities/items/scavengablestash.lua scripts/entities/items/scavengeabletypeitem.lua scripts/entities/others/battery.lua scripts/entities/others/ladder.lua scripts/entities/others/switch.lua scripts/entities/physics/animobject.lua scripts/entities/physics/basicentity.lua scripts/entities/physics/destroyableobject.lua
+g_Vectors.v010	14	scripts/entities/actor/basicactor.lua scripts/entities/doors/advanceddoor.lua scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/lights/destroyablelight.lua scripts/entities/lights/rigidbodylight.lua scripts/entities/others/interactiveentity.lua scripts/entities/others/mine.lua scripts/entities/others/switch.lua scripts/entities/render/flash.lua scripts/entities/render/lightning.lua scripts/entities/sound/dialog.lua
+Sound.IsPlaying	12	scripts/entities/actor/basicactor.lua scripts/entities/doors/advanceddoor.lua scripts/entities/doors/animdoor.lua scripts/entities/others/breakableobject.lua scripts/entities/physics/rope.lua scripts/entities/sound/missionhint.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundeventspot.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua scripts/entities/sound/soundspot.lua
+Sound.StopSound	12	scripts/entities/doors/door.lua scripts/entities/lights/destroyablelight.lua scripts/entities/lights/rigidbodylight.lua scripts/entities/multiplayer/assaultintel.lua scripts/entities/others/breakableobject.lua scripts/entities/others/interactiveentity.lua scripts/entities/sound/missionhint.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/randomsoundvolume.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+g_gameRules.CreateExplosion	12	scripts/entities/doors/advanceddoor.lua scripts/entities/lights/destroyablelight.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/btbbombsite.lua scripts/entities/others/battery.lua scripts/entities/others/fan.lua scripts/entities/others/interactiveentity.lua scripts/entities/others/mine.lua scripts/entities/others/switch.lua scripts/entities/physics/destroyableobject.lua scripts/entities/physics/explosion.lua scripts/entities/vehicles/vehiclebaseai.lua
+CryAction.ForceGameObjectUpdate	11	scripts/entities/ai/aipatrolpoint.lua scripts/entities/ai/streetnode.lua scripts/entities/doors/door.lua scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/items/pickableammo.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/ctfflag.lua scripts/entities/physics/animobject.lua scripts/entities/playerinteractive/radical.lua scripts/entities/render/lightning.lua
+CryAction.IsClient	11	scripts/entities/contextualnavigation/grabableledge.lua scripts/entities/doors/door.lua scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/others/battery.lua scripts/entities/others/resistancenetworkaccesspoint.lua scripts/entities/physics/destroyableobject.lua scripts/entities/triggers/areatrigger.lua scripts/entities/triggers/cinematictrigger.lua scripts/entities/triggers/proximitytrigger.lua scripts/entities/vehicles/vehiclebase.lua
+g_Vectors.temp_v2	11	scripts/entities/actor/basicactor.lua scripts/entities/doors/door.lua scripts/entities/items/itemsystemmath.lua scripts/entities/lights/destroyablelight.lua scripts/entities/others/battery.lua scripts/entities/others/decalplacer.lua scripts/entities/others/interactiveentity.lua scripts/entities/particle/particleeffect.lua scripts/entities/physics/breakableobject.lua scripts/entities/physics/destroyableobject.lua scripts/entities/triggers/cinematictrigger.lua
+math.sqrt	10	scripts/entities/items/itemsystemmath.lua scripts/entities/lights/destroyablelight.lua scripts/entities/lights/rigidbodylight.lua scripts/entities/others/mine.lua scripts/entities/others/wind.lua scripts/entities/render/lightning.lua scripts/entities/render/viewdist.lua scripts/entities/sound/reverbvolume.lua scripts/entities/sound/soundmoodvolume.lua scripts/utils/math.lua
+Sound.SetSoundVolume	9	scripts/entities/others/breakableobject.lua scripts/entities/sound/ambientvolume.lua scripts/entities/sound/missionhint.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/randomsoundvolume.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua scripts/entities/sound/soundspot.lua
+System.Log	9	scripts/common.lua scripts/saveutils.lua scripts/tweaksconfig.lua scripts/entities/sound/ambientvolume.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/matchmaking/matchmaking.lua scripts/utils/containers.lua scripts/utils/entityutils.lua scripts/utils/zerog.lua
+math.random	9	scripts/entities/actor/basicactor.lua scripts/entities/items/scavengablestash.lua scripts/entities/others/clonefactory.lua scripts/entities/others/mine.lua scripts/entities/playerinteractive/scavengablestashex.lua scripts/entities/render/lightning.lua scripts/entities/sound/randomsoundvolume.lua scripts/gamerules/singleplayer.lua scripts/utils/math.lua
+string.sub	9	scripts/saveutils.lua scripts/tweaks.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/ctfflag.lua scripts/entities/others/shootingtarget.lua scripts/entities/physics/gravitystream.lua scripts/entities/physics/pressurizedobject.lua scripts/entities/triggers/areatrigger.lua scripts/entities/triggers/proximitytrigger.lua
+string.len	8	scripts/common.lua scripts/saveutils.lua scripts/tweaks.lua scripts/entities/emergence/claimlocation.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/ctfflag.lua scripts/entities/others/playermodelchanger.lua scripts/entities/physics/pressurizedobject.lua
+table.remove	8	scripts/common.lua scripts/entities/multiplayer/assaultintel.lua scripts/entities/multiplayer/btbbombsite.lua scripts/entities/others/hazard.lua scripts/entities/others/mine.lua scripts/entities/physics/animobject.lua scripts/entities/physics/gravityvalve.lua scripts/matchmaking/matchmaking.lua
+CryAction.BindGameObjectToNetwork	7	scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/items/collectableitem.lua scripts/entities/items/scavengablestash.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/ctfflag.lua scripts/entities/physics/rigidbodyex.lua
+CryAction.CreateGameObjectForEntity	7	scripts/entities/doors/door.lua scripts/entities/elevators/elevator.lua scripts/entities/elevators/elevatorswitch.lua scripts/entities/items/scavengablestash.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/ctfflag.lua scripts/entities/physics/animobject.lua
+CryAction.IsImmersivenessEnabled	7	scripts/entities/lights/rigidbodylight.lua scripts/entities/others/battery.lua scripts/entities/others/interactiveentity.lua scripts/entities/physics/basicentity.lua scripts/entities/physics/destroyableobject.lua scripts/entities/physics/pressurizedobject.lua scripts/entities/physics/rigidbodyex.lua
+Game.CacheResource	7	scripts/entities/actor/basicactor.lua scripts/entities/lights/destroyablelight.lua scripts/entities/lights/light.lua scripts/entities/lights/rigidbodylight.lua scripts/entities/others/droneconsole.lua scripts/entities/others/interactiveentity.lua scripts/entities/physics/animobject.lua
+Script.SetTimerForFunction	7	scripts/entities/actor/basicactor.lua scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua scripts/entities/doors/advanceddoor.lua scripts/entities/others/interactiveentity.lua scripts/entities/triggers/delaytrigger.lua scripts/entities/vehicles/vehiclebaseai.lua
+Sound.PlaySound	7	scripts/entities/doors/automaticdoor1piece.lua scripts/entities/others/breakableobject.lua scripts/entities/physics/rope.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+Sound.SetSoundPosition	7	scripts/entities/doors/automaticdoor1piece.lua scripts/entities/others/breakableobject.lua scripts/entities/physics/rope.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+System.GetEntityByName	7	scripts/common.lua scripts/entities/actor/basicactor.lua scripts/entities/ai/aiwave.lua scripts/entities/others/clonefactory.lua scripts/entities/physics/gravitystream.lua scripts/entities/physics/gravityvalve.lua scripts/entities/physics/rope.lua
+g_Vectors.v001	7	scripts/entities/actor/basicactor.lua scripts/entities/boids/frogs.lua scripts/entities/items/itemsystemmath.lua scripts/entities/others/battery.lua scripts/entities/physics/destroyableobject.lua scripts/entities/sound/soundeventspot.lua scripts/utils/zerog.lua
+g_localActor.actor	7	scripts/entities/items/ammocrate.lua scripts/entities/items/ammopackdropped.lua scripts/entities/multiplayer/ammocratemp.lua scripts/entities/others/spawnpoint.lua scripts/entities/physics/animobject.lua scripts/entities/triggers/proximitytrigger.lua scripts/gamerules/singleplayer.lua
+math.abs	7	scripts/entities/doors/advanceddoor.lua scripts/entities/doors/door.lua scripts/entities/items/itemsystemmath.lua scripts/entities/others/raisingwater.lua scripts/entities/sound/reverbvolume.lua scripts/utils/math.lua scripts/utils/zerog.lua
+math.max	7	scripts/entities/doors/door.lua scripts/entities/items/ammocrate.lua scripts/entities/others/battery.lua scripts/entities/others/spotterscannable.lua scripts/entities/physics/breakableobject.lua scripts/entities/physics/destroyableobject.lua scripts/entities/sound/reverbvolume.lua
+string.find	7	scripts/saveutils.lua scripts/entities/doors/door.lua scripts/entities/others/decalplacer.lua scripts/entities/others/shootingtarget.lua scripts/entities/physics/gravitystream.lua scripts/entities/triggers/areatrigger.lua scripts/entities/triggers/proximitytrigger.lua
+table.getn	7	scripts/entities/actor/basicactor.lua scripts/entities/items/itemsystemmath.lua scripts/entities/others/clonefactory.lua scripts/entities/others/hazard.lua scripts/entities/others/mine.lua scripts/entities/physics/gravityvalve.lua scripts/utils/zerog.lua
+CryAction.DontSyncPhysics	6	scripts/entities/doors/door.lua scripts/entities/lights/destroyablelight.lua scripts/entities/others/battery.lua scripts/entities/others/interactiveentity.lua scripts/entities/physics/destroyableobject.lua scripts/entities/vehicles/vehiclebase.lua
+Sound.Load3DSound	6	scripts/entities/doors/automaticdoor1piece.lua scripts/entities/others/breakableobject.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+Sound.Precache	6	scripts/entities/actor/basicactor.lua scripts/entities/sound/ambientvolume.lua scripts/entities/sound/dialog.lua scripts/entities/sound/randomsoundvolume.lua scripts/entities/sound/soundeventspot.lua scripts/entities/sound/soundspot.lua
+Sound.SetMinMaxDistance	6	scripts/entities/others/breakableobject.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua scripts/entities/sound/soundspot.lua
+Sound.SetSoundLoop	6	scripts/entities/others/breakableobject.lua scripts/entities/sound/missionhint.lua scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+System.GetCVar	6	scripts/tweaksconfig.lua scripts/tweaksystem.lua scripts/entities/actor/basicactor.lua scripts/entities/ai/shared/aibase.lua scripts/entities/triggers/cinematictrigger.lua scripts/gamerules/singleplayer.lua
+System.SpawnEntity	6	scripts/entities/others/clonefactory.lua scripts/entities/others/interactiveentity.lua scripts/entities/others/switch.lua scripts/entities/physics/gravityvalve.lua scripts/entities/vehicles/vehiclebaseai.lua scripts/utils/entityutils.lua
+g_Vectors.temp_v3	6	scripts/entities/actor/basicactor.lua scripts/entities/doors/door.lua scripts/entities/others/battery.lua scripts/entities/others/decalplacer.lua scripts/entities/physics/destroyableobject.lua scripts/entities/triggers/cinematictrigger.lua
+math.cos	6	scripts/entities/items/itemsystemmath.lua scripts/entities/others/clonefactory.lua scripts/entities/render/lightning.lua scripts/entities/sound/randomsoundvolume.lua scripts/utils/entityutils.lua scripts/utils/math.lua
+math.min	6	scripts/entities/doors/door.lua scripts/entities/items/ammocrate.lua scripts/entities/others/spotterscannable.lua scripts/entities/physics/animobject.lua scripts/gamerules/singleplayer.lua scripts/utils/entityutils.lua
+math.pi	6	scripts/entities/doors/door.lua scripts/entities/others/clonefactory.lua scripts/entities/others/shootingtarget.lua scripts/entities/sound/randomsoundvolume.lua scripts/entities/triggers/cinematictrigger.lua scripts/utils/math.lua
+string.lower	6	scripts/entities/doors/door.lua scripts/entities/items/scavengablestash.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/ctfflag.lua scripts/entities/others/decalplacer.lua scripts/entities/physics/pressurizedobject.lua
+AI.GetFactionOf	5	scripts/entities/triggers/aicheckinbox.lua scripts/entities/triggers/areatrigger.lua scripts/entities/triggers/proximitytrigger.lua scripts/entities/vehicles/vehiclebase.lua scripts/entities/vehicles/vehiclebaseai.lua
+BasicActor.Reset	5	scripts/entities/actor/basicactor.lua scripts/entities/actor/player.lua scripts/entities/ai/damagetestent.lua scripts/entities/ai/humans/humandumb.lua scripts/entities/ai/shared/basicai.lua
+Boids.CreateFlock	5	scripts/entities/boids/birds.lua scripts/entities/boids/bugs.lua scripts/entities/boids/chickens.lua scripts/entities/boids/fish.lua scripts/entities/boids/frogs.lua
+Boids.EnableFlock	5	scripts/entities/boids/birds.lua scripts/entities/boids/bugs.lua scripts/entities/boids/chickens.lua scripts/entities/boids/fish.lua scripts/entities/boids/frogs.lua
+Boids.SetFlockParams	5	scripts/entities/boids/birds.lua scripts/entities/boids/bugs.lua scripts/entities/boids/chickens.lua scripts/entities/boids/fish.lua scripts/entities/boids/frogs.lua
+Boids.SetFlockPercentEnabled	5	scripts/entities/boids/birds.lua scripts/entities/boids/bugs.lua scripts/entities/boids/chickens.lua scripts/entities/boids/fish.lua scripts/entities/boids/frogs.lua
+Game.ScheduleEntityRespawn	5	scripts/entities/items/ammocrate.lua scripts/entities/items/scavengablestash.lua scripts/entities/items/scavengeabletypeitem.lua scripts/entities/multiplayer/ammocratemp.lua scripts/entities/physics/rigidbodyex.lua
+Movie.PlaySequence	5	scripts/entities/triggers/areatrigger.lua scripts/entities/triggers/cinematictrigger.lua scripts/entities/triggers/delaytrigger.lua scripts/entities/triggers/multipletrigger.lua scripts/entities/triggers/proximitytrigger.lua
+Script.KillTimer	5	scripts/common.lua scripts/entities/ai/shared/aibase.lua scripts/entities/doors/advanceddoor.lua scripts/entities/others/interactiveentity.lua scripts/entities/triggers/delaytrigger.lua
+Sound.SetSoundPaused	5	scripts/entities/sound/ambientvolume.lua scripts/entities/sound/dialog.lua scripts/entities/sound/randomsoundvolume.lua scripts/entities/sound/soundeventspot.lua scripts/entities/sound/soundspot.lua
+System.GetViewCameraPos	5	scripts/entities/render/lightning.lua scripts/entities/sound/musicendtheme.lua scripts/entities/sound/musiclogictrigger.lua scripts/entities/sound/musicstinger.lua scripts/entities/sound/musicthemeselector.lua
+System.RemoveEntity	5	scripts/entities/actor/basicactor.lua scripts/entities/items/pickableammo.lua scripts/entities/others/switch.lua scripts/entities/physics/gravityvalve.lua scripts/utils/entityutils.lua
+g_Vectors.temp_v4	5	scripts/entities/doors/door.lua scripts/entities/others/battery.lua scripts/entities/others/interactiveentity.lua scripts/entities/physics/destroyableobject.lua scripts/entities/triggers/cinematictrigger.lua
+math.sin	5	scripts/entities/items/itemsystemmath.lua scripts/entities/others/clonefactory.lua scripts/entities/render/lightning.lua scripts/entities/sound/randomsoundvolume.lua scripts/utils/math.lua
+AI.ResetParameters	4	scripts/entities/actor/player.lua scripts/entities/ai/damagetestent.lua scripts/entities/ai/shared/basicai.lua scripts/entities/vehicles/vehiclebaseai.lua
+Game.SendEventToGameObject	4	scripts/entities/contextualnavigation/contextualnavigationdisablingvolume.lua scripts/entities/contextualnavigation/ledgeobject.lua scripts/entities/environment/waterripplesgenerator.lua scripts/entities/environment/watervolume.lua
+GameAudio.GetSignal	4	scripts/entities/actor/player.lua scripts/entities/ai/humans/humanbase.lua scripts/entities/items/pickableammo.lua scripts/entities/others/resistancenetworkaccesspoint.lua
+HUD.AddMapIcon	4	scripts/entities/hud/hud_mapicon.lua scripts/entities/items/ammocrate.lua scripts/entities/items/ammostash.lua scripts/entities/multiplayer/ammocratemp.lua
+HUD.RemoveMapIcon	4	scripts/entities/hud/hud_mapicon.lua scripts/entities/items/ammocrate.lua scripts/entities/items/ammostash.lua scripts/entities/multiplayer/ammocratemp.lua
+Particle.SpawnEffect	4	scripts/entities/actor/basicactor.lua scripts/entities/boids/fish.lua scripts/entities/boids/frogs.lua scripts/entities/particle/particleeffect.lua
+Set.Add	4	scripts/saveutils.lua scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua scripts/utils/containers.lua
+Set.New	4	scripts/saveutils.lua scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua scripts/utils/containers.lua
+Sound.LoadSound	4	scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+Sound.SetWeatherAndPerceptionFlags	4	scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+System.ActivatePortal	4	scripts/entities/doors/advanceddoor.lua scripts/entities/doors/animdoor.lua scripts/entities/doors/automaticdoor1piece.lua scripts/entities/doors/door.lua
+System.IsPointIndoors	4	scripts/entities/sound/musicendtheme.lua scripts/entities/sound/musiclogictrigger.lua scripts/entities/sound/musicstinger.lua scripts/entities/sound/musicthemeselector.lua
+g_gameRules.Server	4	scripts/entities/items/item.lua scripts/entities/multiplayer/assaultintel.lua scripts/entities/multiplayer/btbbomb.lua scripts/entities/multiplayer/btbbombsite.lua
+g_localActor.GetPos	4	scripts/entities/sound/randomambientsound.lua scripts/entities/sound/randomambientsoundpreset.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+player.id	4	scripts/entities/sound/musicendtheme.lua scripts/entities/sound/musicmoodselector.lua scripts/entities/sound/musicstinger.lua scripts/gamerules/singleplayer.lua
+string.format	4	scripts/common.lua scripts/tweaksystem.lua scripts/entities/actor/basicactor.lua scripts/entities/ai/shared/aibase.lua
+table.sort	4	scripts/saveutils.lua scripts/entities/actor/basicactor.lua scripts/entities/others/switch.lua scripts/utils/containers.lua
+AI.BreakEvent	3	scripts/entities/others/battery.lua scripts/entities/physics/breakableobject.lua scripts/entities/physics/destroyableobject.lua
+AI.PlayDeathCommunication	3	scripts/entities/actor/basicactor.lua scripts/entities/ai/humans/humanbase.lua scripts/entities/ai/humans/humangrunt_x.lua
+AI.SetBehaviorVariable	3	scripts/entities/ai/humans/humanbase.lua scripts/entities/ai/humans/humangrunt_x.lua scripts/entities/ai/shared/aibase.lua
+CryAction.ActivateExtensionForGameObject	3	scripts/entities/doors/door.lua scripts/entities/elevators/elevator.lua scripts/entities/items/scavengablestash.lua
+CryAction.RegisterWithAI	3	scripts/entities/actor/player.lua scripts/entities/ai/shared/basicai.lua scripts/entities/vehicles/vehiclebaseai.lua
+DestroyableObject.Server	3	scripts/entities/multiplayer/mpdestroyableobjective.lua scripts/entities/multiplayer/mpplantobjective.lua scripts/entities/physics/destroyableobject.lua
+GameObjectNetManager.RegisterNetObject	3	scripts/entities/doors/door.lua scripts/entities/others/switch.lua scripts/entities/physics/animobject.lua
+GameObjectNetManager.UnregisterNetObject	3	scripts/entities/doors/door.lua scripts/entities/others/switch.lua scripts/entities/physics/animobject.lua
+HumanBase.OnResetCustom	3	scripts/entities/ai/humans/humandumb_x.lua scripts/entities/ai/humans/humangrunt_x.lua scripts/entities/ai/humans/police_x.lua
+Physics.RayWorldIntersection	3	scripts/entities/actor/basicactor.lua scripts/entities/others/decalplacer.lua scripts/entities/physics/pressurizedobject.lua
+Physics.SamplePhysEnvironment	3	scripts/entities/physics/cloth.lua scripts/entities/physics/constraint.lua scripts/entities/physics/rope.lua
+Set.Get	3	scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua scripts/utils/containers.lua
+Set.Remove	3	scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua scripts/utils/containers.lua
+Sound.Play	3	scripts/entities/doors/door.lua scripts/entities/multiplayer/assaultintel.lua scripts/entities/multiplayer/btbbomb.lua
+Sound.SetParameterValue	3	scripts/entities/sound/ambientvolume.lua scripts/entities/sound/randomsoundvolume.lua scripts/entities/sound/soundeventspot.lua
+System.GetCRCLowercase	3	scripts/entities/emergence/claimlocation.lua scripts/entities/mission/jobboarditem.lua scripts/entities/multiplayer/coophackobjective.lua
+System.GetCurrTime	3	scripts/entities/doors/advanceddoor.lua scripts/entities/others/checkpoint.lua scripts/entities/triggers/delaytrigger.lua
+System.GetLocalOSTime	3	scripts/common.lua scripts/tweaks.lua scripts/tweaksystem.lua
+System.IsEditing	3	scripts/entities/emergence/claimlocation.lua scripts/entities/emergence/explorationdriver.lua scripts/entities/triggers/cinematictrigger.lua
+System.LogToConsole	3	scripts/entities/sound/dialog.lua scripts/entities/sound/soundeventspot.lua scripts/entities/sound/soundspot.lua
+Tweaks.Menus	3	scripts/tweaks.lua scripts/tweaksconfig.lua scripts/tweaksystem.lua
+Tweaks.Scratchpad	3	scripts/tweaks.lua scripts/tweaksconfig.lua scripts/tweaksystem.lua
+Tweaks.State	3	scripts/tweaks.lua scripts/tweaksconfig.lua scripts/tweaksystem.lua
+g_gameRules.CreateHit	3	scripts/entities/ai/shared/basicaievent.lua scripts/entities/others/hazard.lua scripts/entities/physics/pressurizedobject.lua
+g_localActor.GetWorldPos	3	scripts/entities/sound/randomsoundvolume.lua scripts/entities/triggers/cinematictrigger.lua scripts/gamerules/singleplayer.lua
+math.atan2	3	scripts/entities/items/itemsystemmath.lua scripts/entities/lights/destroyablelight.lua scripts/entities/lights/rigidbodylight.lua
+props.Properties	3	scripts/entities/sound/randomambientsound.lua scripts/entities/sound/soundexclusive.lua scripts/entities/sound/soundexclusivepreset.lua
+AI.AddCoverEntity	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/utils/entityutils.lua
+AI.PlayCommunication	2	scripts/entities/actor/basicactor.lua scripts/entities/ai/humans/humanbase.lua
+AI.SetPostures	2	scripts/entities/ai/humans/humandumb_x.lua scripts/entities/ai/humans/humangrunt_x.lua
+BaseTrigger.CreateAIDeathsCheckTrigger	2	scripts/entities/triggers/areatrigger.lua scripts/entities/triggers/proximitytrigger.lua
+BasicActor.Client	2	scripts/entities/actor/basicactor.lua scripts/entities/actor/player.lua
+BasicActor.OnLoad	2	scripts/entities/actor/player.lua scripts/entities/ai/humans/humanbase.lua
+BasicActor.OnSave	2	scripts/entities/actor/player.lua scripts/entities/ai/humans/humanbase.lua
+BasicActor.Server	2	scripts/entities/actor/basicactor.lua scripts/entities/ai/shared/aibase.lua
+BasicActor.ShutDown	2	scripts/entities/actor/player.lua scripts/entities/ai/shared/basicai.lua
+CryAction.AutoDisablePhysics	2	scripts/entities/physics/cloth.lua scripts/entities/physics/destroyableobject.lua
+CryAction.HasAI	2	scripts/entities/ai/shared/basicai.lua scripts/entities/vehicles/vehiclebase.lua
+DestroyableObject.Client	2	scripts/entities/multiplayer/mpplantobjective.lua scripts/entities/physics/destroyableobject.lua
+EntityCommon.TempPhysParams	2	scripts/entities/render/geomcache.lua scripts/utils/entityutils.lua
+Game.QueryBattleStatus	2	scripts/entities/sound/ambientvolume.lua scripts/entities/sound/randomsoundvolume.lua
+GameAudio.JustPlayEntitySignal	2	scripts/entities/ai/humans/humanbase.lua scripts/entities/items/pickableammo.lua
+GameAudio.PlayEntitySignal	2	scripts/entities/ai/shared/basicaievent.lua scripts/entities/others/resistancenetworkaccesspoint.lua
+GameObjectNetManager.ClRequestUse	2	scripts/entities/doors/door.lua scripts/entities/others/switch.lua
+GameObjectNetManager.SvInformClientsOfStateChange	2	scripts/entities/doors/door.lua scripts/entities/others/switch.lua
+HUD.SetIconPulse	2	scripts/entities/emergence/claimlocation.lua scripts/entities/hud/hud_mapicon.lua
+InteractiveObjectEx.Event_DisableUsable	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.Event_EnableUsable	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.Event_Hide	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.Event_UnHide	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.Event_Use	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.Event_UserId	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.StopUse	2	scripts/entities/playerinteractive/deployablebarrier.lua scripts/entities/playerinteractive/scavengablestashex.lua
+MissionSystem.CompleteObjective	2	scripts/entities/others/interactiveentity.lua scripts/entities/others/missionsystemobjective.lua
+MissionSystem.ResetTrackedEntity	2	scripts/entities/others/missionsystemmission.lua scripts/entities/others/missionsystemobjective.lua
+MissionSystem.SetTrackedEntity	2	scripts/entities/others/missionsystemmission.lua scripts/entities/others/missionsystemobjective.lua
+Particle.CreateDecal	2	scripts/entities/others/decalplacer.lua scripts/entities/others/mine.lua
+Particle.CreateMatDecal	2	scripts/entities/actor/basicactor.lua scripts/entities/others/decalplacer.lua
+RigidBodyEx.Event_DisableUsable	2	scripts/entities/doors/door.lua scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_EnableUsable	2	scripts/entities/doors/door.lua scripts/entities/physics/rigidbodyex.lua
+Script.SetTimer	2	scripts/gamerules/singleplayer.lua scripts/utils/entityutils.lua
+Set.DeserializeEntities	2	scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua
+Set.RemoveAll	2	scripts/saveutils.lua scripts/utils/containers.lua
+Set.SerializeEntities	2	scripts/entities/ai/aiterritory.lua scripts/entities/ai/aiwave.lua
+Set.Set	2	scripts/entities/ai/aiwave.lua scripts/utils/containers.lua
+Sound.EndMusicTheme	2	scripts/entities/sound/musicendtheme.lua scripts/entities/sound/musicthemeselector.lua
+Sound.IsEvent	2	scripts/entities/sound/soundeventspot.lua scripts/entities/sound/soundspot.lua
+Sound.IsVoice	2	scripts/entities/sound/dialog.lua scripts/entities/sound/soundspot.lua
+Sound.SetDefaultMusicMood	2	scripts/entities/sound/musicmoodselector.lua scripts/entities/sound/musicthemeselector.lua
+Sound.SetMusicMood	2	scripts/entities/sound/musicmoodselector.lua scripts/entities/sound/musicthemeselector.lua
+SoundEventSpot.Play	2	scripts/entities/multiplayer/teamrandomsoundvolume.lua scripts/entities/multiplayer/teamsoundspot.lua
+System.GetDefaultHandle	2	scripts/entities/multiplayer/coophackobjective.lua scripts/utils/entityutils.lua
+System.GetEntitiesInSphere	2	scripts/entities/others/clonefactory.lua scripts/entities/others/switch.lua
+System.GetEntityIdByGUID	2	scripts/entities/ai/aiwave.lua scripts/entities/ai/shared/aibase.lua
+System.SetCVar	2	scripts/common.lua scripts/tweaksconfig.lua
+System.SetSkyHighlight	2	scripts/entities/render/flash.lua scripts/entities/render/lightning.lua
+Tweaks.Saving	2	scripts/tweaksconfig.lua scripts/tweaksystem.lua
+VehicleBaseAI.ResetAI	2	scripts/entities/vehicles/implementations/drone_turret.lua scripts/entities/vehicles/implementations/mountable_turret.lua
+VehicleSystem.VehicleImpls	2	scripts/entities/vehicles/vehiclepool.lua scripts/entities/vehicles/vehiclesystem.lua
+g_Vectors.temp	2	scripts/entities/doors/animdoor.lua scripts/entities/others/shootingtarget.lua
+g_Vectors.temp_v5	2	scripts/entities/others/battery.lua scripts/entities/physics/destroyableobject.lua
+g_Vectors.temp_v6	2	scripts/entities/others/battery.lua scripts/entities/physics/destroyableobject.lua
+math.acos	2	scripts/entities/items/itemsystemmath.lua scripts/utils/math.lua
+math.rad	2	scripts/entities/doors/door.lua scripts/entities/items/scavengablestash.lua
+obj.GetState	2	scripts/gamerules/gamerulesutils.lua scripts/gamerules/singleplayer.lua
+obj.GetUsableMessage	2	scripts/gamerules/gamerulesutils.lua scripts/gamerules/singleplayer.lua
+self.Properties	2	scripts/entities/others/rigidbody.lua scripts/entities/sound/randomambientsound.lua
+AI.AutoDisable	1	scripts/entities/vehicles/vehiclebaseai.lua
+AI.ChangeParameter	1	scripts/entities/vehicles/vehiclebaseai.lua
+AI.EnableWeaponAccessory	1	scripts/entities/ai/shared/basicai.lua
+AI.Hostile	1	scripts/entities/ai/humans/humanbase.lua
+AI.IsEnabled	1	scripts/entities/ai/shared/basicaievent.lua
+AI.ProcessBalancedDamage	1	scripts/gamerules/singleplayer.lua
+AI.UpdateGlobalPerceptionScale	1	scripts/entities/ai/vvvarea.lua
+AIAirDroneSpawnPoint.Editor	1	scripts/entities/multiplayer/aiairdronespawnpoint.lua
+AIBase.OnError	1	scripts/entities/ai/shared/aibase.lua
+AIGroundDroneSpawnPoint.Editor	1	scripts/entities/multiplayer/aigrounddronespawnpoint.lua
+AIPatrolPoint.Event_Continue	1	scripts/entities/ai/aipatrolpoint.lua
+AITerritory.Event_Disable	1	scripts/entities/ai/aiterritory.lua
+AITerritory.Event_DisableAndClear	1	scripts/entities/ai/aiterritory.lua
+AITerritory.Event_Enable	1	scripts/entities/ai/aiterritory.lua
+AITerritory.Event_Kill	1	scripts/entities/ai/aiterritory.lua
+AITerritory.Event_Spawn	1	scripts/entities/ai/aiterritory.lua
+AIWave.Event_Disable	1	scripts/entities/ai/aiwave.lua
+AIWave.Event_DisableAndClear	1	scripts/entities/ai/aiwave.lua
+AIWave.Event_Enable	1	scripts/entities/ai/aiwave.lua
+AIWave.Event_Kill	1	scripts/entities/ai/aiwave.lua
+AIWave.Event_Spawn	1	scripts/entities/ai/aiwave.lua
+ActivityPoint.Client	1	scripts/entities/emergence/activitypoint.lua
+ActivityPoint.Server	1	scripts/entities/emergence/activitypoint.lua
+Actor.CreateActor	1	scripts/gamerules/singleplayer.lua
+AdvancedDoor.Client	1	scripts/entities/doors/advanceddoor.lua
+AdvancedDoor.Event_Close	1	scripts/entities/doors/advanceddoor.lua
+AdvancedDoor.Event_Destroyed	1	scripts/entities/doors/advanceddoor.lua
+AdvancedDoor.Event_Lock	1	scripts/entities/doors/advanceddoor.lua
+AdvancedDoor.Event_Open	1	scripts/entities/doors/advanceddoor.lua
+AdvancedDoor.Event_Unlock	1	scripts/entities/doors/advanceddoor.lua
+AdvancedDoor.Server	1	scripts/entities/doors/advanceddoor.lua
+AirVehicleSpawnPoint.Editor	1	scripts/entities/others/airvehiclespawnpoint.lua
+AlarmArea.Event_Disable	1	scripts/entities/emergence/alarmarea.lua
+AlarmArea.Event_Enable	1	scripts/entities/emergence/alarmarea.lua
+AmbientVolume.Event_Activate	1	scripts/entities/sound/ambientvolume.lua
+AmbientVolume.Event_Deactivate	1	scripts/entities/sound/ambientvolume.lua
+AmbientVolume.Event_Radius	1	scripts/entities/sound/ambientvolume.lua
+AmbientVolume.Event_SoundName	1	scripts/entities/sound/ambientvolume.lua
+AmmoCrate.Client	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Event_DisableUsable	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Event_EnableUsable	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Event_Hide	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Event_HideFromMinimap	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Event_ShowOnMinimap	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Event_UnHide	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Event_Used	1	scripts/entities/items/ammocrate.lua
+AmmoCrate.Server	1	scripts/entities/items/ammocrate.lua
+AmmoCrateMP.Client	1	scripts/entities/multiplayer/ammocratemp.lua
+AmmoCrateMP.Properties	1	scripts/entities/multiplayer/ammocratemp.lua
+AmmoCrateMP.Server	1	scripts/entities/multiplayer/ammocratemp.lua
+AmmoPackDropped.Client	1	scripts/entities/items/ammopackdropped.lua
+AmmoStash.Event_OnPlayerDiscovered	1	scripts/entities/items/ammostash.lua
+AnimDoor.Event_Close	1	scripts/entities/doors/animdoor.lua
+AnimDoor.Event_Hide	1	scripts/entities/doors/animdoor.lua
+AnimDoor.Event_Lock	1	scripts/entities/doors/animdoor.lua
+AnimDoor.Event_Open	1	scripts/entities/doors/animdoor.lua
+AnimDoor.Event_UnHide	1	scripts/entities/doors/animdoor.lua
+AnimDoor.Event_Unlock	1	scripts/entities/doors/animdoor.lua
+AnimDoor.Server	1	scripts/entities/doors/animdoor.lua
+AnimObject.Event_DisableRenderNearest	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_DisableUsable	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_EnableRenderNearest	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_EnableUsable	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_Hide	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_MakeInvulnerable	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_MakeVulnerable	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_ModelLoad	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_ModelUnload	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_Ragdollize	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_Remove	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_ResetAnimation	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_ResetHealth	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_StartAnimation	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_StopAnimation	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_UnHide	1	scripts/entities/physics/animobject.lua
+AnimObject.Event_Used	1	scripts/entities/physics/animobject.lua
+Arcade.RadicalActive	1	scripts/entities/playerinteractive/radical.lua
+Arcade.RadicalRendererInitialised	1	scripts/entities/playerinteractive/radical.lua
+Arcade.StartRadical	1	scripts/entities/playerinteractive/radical.lua
+Arcade.StopRadical	1	scripts/entities/playerinteractive/radical.lua
+AreaBezierVolume.Event_Disable	1	scripts/entities/physics/areabeziervolume.lua
+AreaBezierVolume.Event_Enable	1	scripts/entities/physics/areabeziervolume.lua
+AreaTrigger.Client	1	scripts/entities/triggers/areatrigger.lua
+AreaTrigger.FlowEvents	1	scripts/entities/triggers/areatrigger.lua
+AreaTrigger.Server	1	scripts/entities/triggers/areatrigger.lua
+AreaTrigger.TryTriggerAllPlayers	1	scripts/entities/triggers/areatrigger.lua
+AssaultConvoyVehicle.Server	1	scripts/entities/multiplayer/assaultconvoyvehicle.lua
+AssaultHelicopter_HF2.Event_Debug	1	scripts/entities/vehicles/implementations/assaulthelicopter_hf2.lua
+AssaultIntel.Client	1	scripts/entities/multiplayer/assaultintel.lua
+AssaultIntel.Server	1	scripts/entities/multiplayer/assaultintel.lua
+AutomaticDoor1Piece.Event_Close	1	scripts/entities/doors/automaticdoor1piece.lua
+AutomaticDoor1Piece.Event_Closed	1	scripts/entities/doors/automaticdoor1piece.lua
+AutomaticDoor1Piece.Event_Disable	1	scripts/entities/doors/automaticdoor1piece.lua
+AutomaticDoor1Piece.Event_Enable	1	scripts/entities/doors/automaticdoor1piece.lua
+AutomaticDoor1Piece.Event_Open	1	scripts/entities/doors/automaticdoor1piece.lua
+AutomaticDoor1Piece.Event_Opened	1	scripts/entities/doors/automaticdoor1piece.lua
+AutomaticDoor1Piece.OnInit	1	scripts/entities/doors/automaticdoor1piece.lua
+BTBBomb.Client	1	scripts/entities/multiplayer/btbbomb.lua
+BTBBomb.Server	1	scripts/entities/multiplayer/btbbomb.lua
+BTBBombBase.Server	1	scripts/entities/multiplayer/btbbombbase.lua
+BTBBombSite.Client	1	scripts/entities/multiplayer/btbbombsite.lua
+BTBBombSite.Server	1	scripts/entities/multiplayer/btbbombsite.lua
+BaseDumb.Event_MakeInvulnerable	1	scripts/entities/ai/humans/humandumb.lua
+BaseDumb.Event_MakeVulnerable	1	scripts/entities/ai/humans/humandumb.lua
+BaseTrigger.Client	1	scripts/entities/triggers/basetrigger.lua
+BasicAI.AnimationEvent	1	scripts/entities/ai/humans/humangrunt_x.lua
+BasicAI.Client	1	scripts/entities/ai/shared/basicai.lua
+BasicAI.OnSpawn	1	scripts/entities/actor/basicactor.lua
+BasicAI.Server	1	scripts/entities/ai/shared/basicai.lua
+BasicAIEvent.Event_Disable	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_DisableUsable	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_Enable	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_EnableUsable	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_Kill	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_MakeInvulnerable	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_MakeVulnerable	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_ResetHealth	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_Used	1	scripts/entities/ai/shared/basicaievent.lua
+BasicAIEvent.Event_WakeUp	1	scripts/entities/ai/shared/basicaievent.lua
+BasicActor.AnimationEvent	1	scripts/entities/ai/shared/basicai.lua
+BasicActor.GrabObject	1	scripts/entities/actor/player.lua
+BasicActor.InitSoundTables	1	scripts/entities/actor/basicactor.lua
+BasicActor.OnBatchCreationComplete	1	scripts/entities/ai/shared/aibase.lua
+BasicActor.OnPostLoad	1	scripts/entities/ai/humans/humanbase.lua
+BasicActor.ResetCommon	1	scripts/entities/actor/basicactor.lua
+BasicEntity.Client	1	scripts/entities/physics/basicentity.lua
+BasicEntity.Event_DisableUsable	1	scripts/entities/physics/basicentity.lua
+BasicEntity.Event_EnableUsable	1	scripts/entities/physics/basicentity.lua
+BasicEntity.Event_Hide	1	scripts/entities/physics/basicentity.lua
+BasicEntity.Event_Ragdollize	1	scripts/entities/physics/basicentity.lua
+BasicEntity.Event_Remove	1	scripts/entities/physics/basicentity.lua
+BasicEntity.Event_UnHide	1	scripts/entities/physics/basicentity.lua
+BasicEntity.Event_Used	1	scripts/entities/physics/basicentity.lua
+BasicEntity.OnCollide	1	scripts/entities/others/breakableobject.lua
+BasicEntity.OnStopRollSlideContact	1	scripts/entities/others/breakableobject.lua
+BasicEntity.PhysicalizeThis	1	scripts/entities/physics/animobject.lua
+BasicEntity.StopLastPhysicsSounds	1	scripts/entities/others/breakableobject.lua
+Battery.Client	1	scripts/entities/others/battery.lua
+Battery.Event_DisableUsable	1	scripts/entities/others/battery.lua
+Battery.Event_EnableUsable	1	scripts/entities/others/battery.lua
+Battery.Event_Explode	1	scripts/entities/others/battery.lua
+Battery.Event_Hide	1	scripts/entities/others/battery.lua
+Battery.Event_Reset	1	scripts/entities/others/battery.lua
+Battery.Event_UnHide	1	scripts/entities/others/battery.lua
+Battery.Event_Used	1	scripts/entities/others/battery.lua
+Battery.Server	1	scripts/entities/others/battery.lua
+Birds.Event_Activate	1	scripts/entities/boids/birds.lua
+Birds.Event_AttractTo	1	scripts/entities/boids/birds.lua
+Birds.Event_Deactivate	1	scripts/entities/boids/birds.lua
+Boid.Client	1	scripts/entities/boids/boid.lua
+Boid.Server	1	scripts/entities/boids/boid.lua
+Boids.FLOCK_BIRDS	1	scripts/entities/boids/birds.lua
+Boids.FLOCK_BUGS	1	scripts/entities/boids/bugs.lua
+Boids.FLOCK_CHICKENS	1	scripts/entities/boids/chickens.lua
+Boids.FLOCK_FISH	1	scripts/entities/boids/fish.lua
+Boids.FLOCK_FROGS	1	scripts/entities/boids/frogs.lua
+Boids.FLOCK_TURTLES	1	scripts/entities/boids/turtles.lua
+Boids.OnBoidHit	1	scripts/entities/boids/boid.lua
+Boids.SetAttractionPoint	1	scripts/entities/boids/birds.lua
+BreakableObject.Event_Die	1	scripts/entities/others/breakableobject.lua
+BreakableObject.Event_IsDead	1	scripts/entities/others/breakableobject.lua
+BreakableObject.Event_OnBreak	1	scripts/entities/physics/breakableobject.lua
+BreakableObject.Event_OnFirstBreak	1	scripts/entities/physics/breakableobject.lua
+BreakableObject.OnDamage	1	scripts/entities/others/breakableobject.lua
+Bugs.Event_Activate	1	scripts/entities/boids/bugs.lua
+Bugs.Event_Deactivate	1	scripts/entities/boids/bugs.lua
+CTFBase.Client	1	scripts/entities/multiplayer/ctfbase.lua
+CTFBase.Server	1	scripts/entities/multiplayer/ctfbase.lua
+CameraShake.Event_Shake	1	scripts/entities/others/camerashake.lua
+CarryObjective.Event_Disable	1	scripts/entities/multiplayer/carryobjective.lua
+CarryObjective.Event_Enable	1	scripts/entities/multiplayer/carryobjective.lua
+CarryObjective.Event_IsCarried	1	scripts/entities/multiplayer/carryobjective.lua
+CarryObjective.Event_IsCarrier	1	scripts/entities/multiplayer/carryobjective.lua
+CautiousArea.Properties	1	scripts/entities/emergence/cautiousarea.lua
+CharacterAttachHelper.OnBindThis	1	scripts/entities/others/characterattachhelper.lua
+CharacterAttachHelper.OnUnBindThis	1	scripts/entities/others/characterattachhelper.lua
+Checkpoint.Event_LoadCheckpoint	1	scripts/entities/others/checkpoint.lua
+Checkpoint.Event_SaveCheckpoint	1	scripts/entities/others/checkpoint.lua
+ChemicalMP.Expose	1	scripts/entities/ai/multiplayer/chemicalmp.lua
+Chickens.Event_Activate	1	scripts/entities/boids/chickens.lua
+Chickens.Event_Deactivate	1	scripts/entities/boids/chickens.lua
+CinematicTrigger.Client	1	scripts/entities/triggers/cinematictrigger.lua
+CinematicTrigger.Event_Disable	1	scripts/entities/triggers/cinematictrigger.lua
+CinematicTrigger.Event_Enable	1	scripts/entities/triggers/cinematictrigger.lua
+CinematicTrigger.Event_LookingAt	1	scripts/entities/triggers/cinematictrigger.lua
+CinematicTrigger.Event_Reset	1	scripts/entities/triggers/cinematictrigger.lua
+CinematicTrigger.Server	1	scripts/entities/triggers/cinematictrigger.lua
+Civilian.Expose	1	scripts/entities/ai/humans/civilian.lua
+ClaimLocation.Event_Claim	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_ClearDanger	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_ClearIconPulse	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_Enable	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_OverrideInteractEntity	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_PulseMapIcon	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_SetBlockMessage	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_SetDanger	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocation.Event_UnBlock	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocations.Claimed	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocations.Enabled	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocations.IsInCombat	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocations.OverrideInteractEntity	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocations.UnBlock	1	scripts/entities/emergence/claimlocation.lua
+ClaimLocations.UnHideIcon	1	scripts/entities/emergence/claimlocation.lua
+CloneFactory.Event_Clone	1	scripts/entities/others/clonefactory.lua
+CloneFactory.Event_CloneDied	1	scripts/entities/others/clonefactory.lua
+CloneFactory.Properties	1	scripts/entities/others/clonefactory.lua
+Cloth.Event_WindOff	1	scripts/entities/physics/cloth.lua
+Cloth.Event_WindOn	1	scripts/entities/physics/cloth.lua
+Cloth.Server	1	scripts/entities/physics/cloth.lua
+Cloud.Event_Hide	1	scripts/entities/render/cloud.lua
+Cloud.Event_Show	1	scripts/entities/render/cloud.lua
+CoOpCheckpoint.Event_Disable	1	scripts/entities/multiplayer/coopcheckpoint.lua
+CoOpCheckpoint.Event_Enable	1	scripts/entities/multiplayer/coopcheckpoint.lua
+CollapsingGate.Event_Close	1	scripts/entities/emergence/collapsinggate.lua
+CollapsingGate.Event_Open	1	scripts/entities/emergence/collapsinggate.lua
+CollectBlueprint.Event_GetStatus	1	scripts/entities/playerinteractive/collectblueprint.lua
+CollectCurrency.Event_GetStatus	1	scripts/entities/playerinteractive/collectcurrency.lua
+CollectableItem.OnSpawn	1	scripts/entities/items/scavengeabletypeitem.lua
+Constraint.Event_ConstraintBroken	1	scripts/entities/physics/constraint.lua
+ContextualNavigationDisablingVolume.Event_Disable	1	scripts/entities/contextualnavigation/contextualnavigationdisablingvolume.lua
+ContextualNavigationDisablingVolume.Event_Enable	1	scripts/entities/contextualnavigation/contextualnavigationdisablingvolume.lua
+CryAction.GetServerTime	1	scripts/entities/physics/animobject.lua
+CryAction.GetWaterInfo	1	scripts/entities/actor/basicactor.lua
+CryAction.IsGameStarted	1	scripts/entities/others/interactiveentity.lua
+CryAction.SendGameplayEvent	1	scripts/gamerules/singleplayer.lua
+CustomAmmoPickup.Properties	1	scripts/entities/items/item.lua
+DamageTestEnt.Expose	1	scripts/entities/ai/damagetestent.lua
+DamageTestEnt.Properties	1	scripts/entities/ai/damagetestent.lua
+DamageTestEnt.Server	1	scripts/entities/ai/damagetestent.lua
+DangerousRigidBody.Event_MakeDangerous	1	scripts/entities/multiplayer/dangerousrigidbody.lua
+DangerousRigidBody.Event_MakeNotDangerous	1	scripts/entities/multiplayer/dangerousrigidbody.lua
+DangerousRigidBody.FlowEvents	1	scripts/entities/multiplayer/dangerousrigidbody.lua
+DeadBody.Client_OnDamage	1	scripts/entities/physics/deadbody.lua
+DeadBody.Client_OnInit	1	scripts/entities/physics/deadbody.lua
+DeadBody.Event_Awake	1	scripts/entities/physics/deadbody.lua
+DeadBody.Event_Hide	1	scripts/entities/physics/deadbody.lua
+DeadBody.Event_UnHide	1	scripts/entities/physics/deadbody.lua
+DeadBody.OnHit	1	scripts/entities/physics/deadbody.lua
+DeadBody.OnPropertyChange	1	scripts/entities/physics/deadbody.lua
+DeadBody.OnUpdate	1	scripts/entities/physics/deadbody.lua
+DeadBody.Server_OnDamageDead	1	scripts/entities/physics/deadbody.lua
+DeadBody.Server_OnInit	1	scripts/entities/physics/deadbody.lua
+DecalPlacer.Event_SpawnDecal	1	scripts/entities/others/decalplacer.lua
+DeflectorShield.Event_Hide	1	scripts/entities/others/deflectorshield.lua
+DeflectorShield.Event_UnHide	1	scripts/entities/others/deflectorshield.lua
+DeflectorShield.Server	1	scripts/entities/others/deflectorshield.lua
+DelayTrigger.Event_Disable	1	scripts/entities/triggers/delaytrigger.lua
+DelayTrigger.Event_Enable	1	scripts/entities/triggers/delaytrigger.lua
+DelayTrigger.Event_InputTrigger	1	scripts/entities/triggers/delaytrigger.lua
+DelayTrigger.Event_OutputTrigger	1	scripts/entities/triggers/delaytrigger.lua
+DestroyableLight.Client	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_DisableUsable	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_EnableUsable	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_Explode	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_Hide	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_Hit	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_LightOff	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_LightOn	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_Reset	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_UnHide	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Event_Used	1	scripts/entities/lights/destroyablelight.lua
+DestroyableLight.Server	1	scripts/entities/lights/destroyablelight.lua
+DestroyableObject.Event_DisableUsable	1	scripts/entities/physics/destroyableobject.lua
+DestroyableObject.Event_EnableUsable	1	scripts/entities/physics/destroyableobject.lua
+DestroyableObject.Event_Explode	1	scripts/entities/physics/destroyableobject.lua
+DestroyableObject.Event_Hide	1	scripts/entities/physics/destroyableobject.lua
+DestroyableObject.Event_Reset	1	scripts/entities/physics/destroyableobject.lua
+DestroyableObject.Event_UnHide	1	scripts/entities/physics/destroyableobject.lua
+DestroyableObject.Event_Used	1	scripts/entities/physics/destroyableobject.lua
+DestroyableObject.OnInit	1	scripts/entities/multiplayer/mpdestroyableobjective.lua
+DestroyableObject.OnReset	1	scripts/entities/multiplayer/mpdestroyableobjective.lua
+Dialog.Event_DialogLine	1	scripts/entities/sound/dialog.lua
+Dialog.Event_Disable	1	scripts/entities/sound/dialog.lua
+Dialog.Event_Enable	1	scripts/entities/sound/dialog.lua
+Dialog.Event_Once	1	scripts/entities/sound/dialog.lua
+Dialog.Event_Play	1	scripts/entities/sound/dialog.lua
+Dialog.Event_Stop	1	scripts/entities/sound/dialog.lua
+Door.Event_Close	1	scripts/entities/doors/door.lua
+Door.Event_GetStatus	1	scripts/entities/doors/door.lua
+Door.Event_Lock	1	scripts/entities/doors/door.lua
+Door.Event_Open	1	scripts/entities/doors/door.lua
+Door.Event_OpenBackwards	1	scripts/entities/doors/door.lua
+Door.Event_OpenForwards	1	scripts/entities/doors/door.lua
+Door.Event_Reset	1	scripts/entities/doors/door.lua
+Door.Event_ToggleOpenClose	1	scripts/entities/doors/door.lua
+Door.Event_UnLock	1	scripts/entities/doors/door.lua
+DroneConsole.FlowEvents	1	scripts/entities/others/droneconsole.lua
+DroneConsole.Properties	1	scripts/entities/others/droneconsole.lua
+DroneConsole.PropertiesInstance	1	scripts/entities/others/droneconsole.lua
+DroneConsole.Server	1	scripts/entities/others/droneconsole.lua
+DroneConsole.SetDroneConsoleLink	1	scripts/entities/others/droneconsole.lua
+DroneConsole.SetDroneConsoleLinks	1	scripts/entities/others/droneconsole.lua
+DroneConsole.UpdateEnabled	1	scripts/entities/others/droneconsole.lua
+DummyPlayer.Expose	1	scripts/entities/ai/dummyplayer.lua
+Elevator.Client	1	scripts/entities/elevators/elevator.lua
+Elevator.Down	1	scripts/entities/elevators/elevator.lua
+Elevator.Server	1	scripts/entities/elevators/elevator.lua
+Elevator.Up	1	scripts/entities/elevators/elevator.lua
+ElevatorSwitch.Client	1	scripts/entities/elevators/elevatorswitch.lua
+ElevatorSwitch.Event_Disable	1	scripts/entities/elevators/elevatorswitch.lua
+ElevatorSwitch.Event_Enable	1	scripts/entities/elevators/elevatorswitch.lua
+ElevatorSwitch.Event_Use	1	scripts/entities/elevators/elevatorswitch.lua
+ElevatorSwitch.Server	1	scripts/entities/elevators/elevatorswitch.lua
+Emergent.DeleteActivity	1	scripts/entities/emergence/activity.lua
+Emergent.DisablePopulationArea	1	scripts/entities/emergence/populationarea.lua
+Emergent.DiscoverEntity	1	scripts/utils/entityutils.lua
+Emergent.EnableActivity	1	scripts/entities/emergence/activity.lua
+Emergent.EnableActivityGroupPoint	1	scripts/entities/emergence/activitygrouppoint.lua
+Emergent.EnableAlarmArea	1	scripts/entities/emergence/alarmarea.lua
+Emergent.EnableDynamicPatrolArea	1	scripts/entities/emergence/dynamicpatrolsarea.lua
+Emergent.EnableDynamicStimsArea	1	scripts/entities/emergence/dynamicstimsarea.lua
+Emergent.EnableExplorationDriversArea	1	scripts/entities/emergence/explorationdriversarea.lua
+Emergent.EnableKnowledgebaseArea	1	scripts/entities/emergence/knowledgebasearea.lua
+Emergent.EnablePacingArea	1	scripts/entities/emergence/pacingarea.lua
+Emergent.EnablePopulationArea	1	scripts/entities/emergence/populationarea.lua
+Emergent.EnableReinforcementArea	1	scripts/entities/emergence/reinforcementarea.lua
+Emergent.EnableUprisingArea	1	scripts/entities/emergence/uprisingarea.lua
+Emergent.EnableUprisingEventArea	1	scripts/entities/emergence/dynamiceventsarea.lua
+Emergent.FastTravelToEntity	1	scripts/gamerules/singleplayer.lua
+Emergent.GetFastTravelDestinationForLocalPlayer	1	scripts/gamerules/singleplayer.lua
+Emergent.GetNameForGroupCrc	1	scripts/entities/emergence/activitygrouppoint.lua
+Emergent.IsActivityEnabled	1	scripts/entities/emergence/activity.lua
+Emergent.KillPopulationArea	1	scripts/entities/emergence/populationarea.lua
+Emergent.MapRegionAreaFanfare	1	scripts/entities/emergence/mapregionarea.lua
+Emergent.MapRegionAreaSetState	1	scripts/entities/emergence/mapregionarea.lua
+Emergent.OnAlarmAreaPropertyChanged	1	scripts/entities/emergence/alarmarea.lua
+Emergent.OnDiscoveryAreaPropertyChanged	1	scripts/entities/emergence/discoveryarea.lua
+Emergent.OnDynamicPatrolAreaPropertyChanged	1	scripts/entities/emergence/dynamicpatrolsarea.lua
+Emergent.OnDynamicStimsAreaPropertyChanged	1	scripts/entities/emergence/dynamicstimsarea.lua
+Emergent.OnExplorationDriversAreaPropertyChanged	1	scripts/entities/emergence/explorationdriversarea.lua
+Emergent.OnKnowledgebaseAreaPropertyChanged	1	scripts/entities/emergence/knowledgebasearea.lua
+Emergent.OnMapRegionAreaPropertyChanged	1	scripts/entities/emergence/mapregionarea.lua
+Emergent.OnPacingAreaPropertyChanged	1	scripts/entities/emergence/pacingarea.lua
+Emergent.OnReinforcementAreaPropertyChanged	1	scripts/entities/emergence/reinforcementarea.lua
+Emergent.OnUprisingAreaPropertyChanged	1	scripts/entities/emergence/uprisingarea.lua
+Emergent.OnUprisingEventAreaPropertyChanged	1	scripts/entities/emergence/dynamiceventsarea.lua
+Emergent.RegisterActivityGroupPoint	1	scripts/entities/emergence/activitygrouppoint.lua
+Emergent.RegisterAlarmArea	1	scripts/entities/emergence/alarmarea.lua
+Emergent.RegisterDiscoverable	1	scripts/utils/entityutils.lua
+Emergent.RegisterDiscoveryArea	1	scripts/entities/emergence/discoveryarea.lua
+Emergent.RegisterDynamicPatrolArea	1	scripts/entities/emergence/dynamicpatrolsarea.lua
+Emergent.RegisterDynamicStimsArea	1	scripts/entities/emergence/dynamicstimsarea.lua
+Emergent.RegisterExplorationDriversArea	1	scripts/entities/emergence/explorationdriversarea.lua
+Emergent.RegisterHideSpot	1	scripts/entities/playerinteractive/hidespot.lua
+Emergent.RegisterKnowledgebaseArea	1	scripts/entities/emergence/knowledgebasearea.lua
+Emergent.RegisterPacingArea	1	scripts/entities/emergence/pacingarea.lua
+Emergent.RegisterReinforcementArea	1	scripts/entities/emergence/reinforcementarea.lua
+Emergent.RegisterSafeHouse	1	scripts/entities/emergence/safehouse.lua
+Emergent.RegisterUprisingArea	1	scripts/entities/emergence/uprisingarea.lua
+Emergent.RegisterUprisingEventArea	1	scripts/entities/emergence/dynamiceventsarea.lua
+Emergent.RegisterUprisingEventPoint	1	scripts/entities/emergence/uprisingeventpoint.lua
+Emergent.RegisterWithEmergentSpawnManager	1	scripts/entities/emergence/activitypoint.lua
+Emergent.ResetPopulationArea	1	scripts/entities/emergence/populationarea.lua
+Emergent.SpawnActivity	1	scripts/entities/emergence/activity.lua
+Emergent.UnregisterActivityGroupPoint	1	scripts/entities/emergence/activitygrouppoint.lua
+Emergent.UnregisterAlarmArea	1	scripts/entities/emergence/alarmarea.lua
+Emergent.UnregisterDiscoverable	1	scripts/utils/entityutils.lua
+Emergent.UnregisterDiscoveryArea	1	scripts/entities/emergence/discoveryarea.lua
+Emergent.UnregisterDynamicPatrolArea	1	scripts/entities/emergence/dynamicpatrolsarea.lua
+Emergent.UnregisterDynamicStimsArea	1	scripts/entities/emergence/dynamicstimsarea.lua
+Emergent.UnregisterExplorationDriversArea	1	scripts/entities/emergence/explorationdriversarea.lua
+Emergent.UnregisterHideSpot	1	scripts/entities/playerinteractive/hidespot.lua
+Emergent.UnregisterKnowledgebaseArea	1	scripts/entities/emergence/knowledgebasearea.lua
+Emergent.UnregisterPacingArea	1	scripts/entities/emergence/pacingarea.lua
+Emergent.UnregisterReinforcementArea	1	scripts/entities/emergence/reinforcementarea.lua
+Emergent.UnregisterSafeHouse	1	scripts/entities/emergence/safehouse.lua
+Emergent.UnregisterUprisingArea	1	scripts/entities/emergence/uprisingarea.lua
+Emergent.UnregisterUprisingEventArea	1	scripts/entities/emergence/dynamiceventsarea.lua
+Emergent.UnregisterUprisingEventPoint	1	scripts/entities/emergence/uprisingeventpoint.lua
+Emergent.UnregisterWithEmergentSpawnManager	1	scripts/entities/emergence/activitypoint.lua
+Emergent.UpdateActivity	1	scripts/entities/emergence/activity.lua
+Emergent.UpdatePopulationAreaProperties	1	scripts/entities/emergence/populationarea.lua
+Emergent.UpdateSpawnActivity	1	scripts/entities/emergence/activitypoint.lua
+Entity.DetachThis	1	scripts/entities/others/switch.lua
+EntityCommon.TempPhysicsFlags	1	scripts/utils/entityutils.lua
+EntityCommon.TempSimulationParams	1	scripts/utils/entityutils.lua
+EnvironmentLight.Event_Active	1	scripts/entities/lights/environmentlight.lua
+EnvironmentLight.Event_Disable	1	scripts/entities/lights/environmentlight.lua
+EnvironmentLight.Event_Enable	1	scripts/entities/lights/environmentlight.lua
+ExplorationDriver.Event_GetStatus	1	scripts/entities/emergence/explorationdriver.lua
+ExplorationDriver.Event_OnCompleted	1	scripts/entities/emergence/explorationdriver.lua
+ExplorationDrivers.Completed	1	scripts/entities/emergence/explorationdriver.lua
+ExplorationDrivers.Register	1	scripts/entities/emergence/explorationdriver.lua
+ExplorationDrivers.Unregister	1	scripts/entities/emergence/explorationdriver.lua
+Explosion.Event_Activate	1	scripts/entities/physics/explosion.lua
+Explosion.Event_Deactivate	1	scripts/entities/physics/explosion.lua
+Explosion.Event_Explode	1	scripts/entities/physics/explosion.lua
+Fan.Client	1	scripts/entities/others/fan.lua
+Fan.Event_Destroyed	1	scripts/entities/others/fan.lua
+Fan.Event_Switch	1	scripts/entities/others/fan.lua
+Fan.Event_TurnOff	1	scripts/entities/others/fan.lua
+Fan.Event_TurnOn	1	scripts/entities/others/fan.lua
+Fan.Event_hit	1	scripts/entities/others/fan.lua
+Fan.Server	1	scripts/entities/others/fan.lua
+FastTravelDestination.Event_TravelToHere	1	scripts/entities/emergence/fasttraveldestination.lua
+Filters.Initial	1	scripts/matchmaking/matchmaking.lua
+Filters.Max	1	scripts/matchmaking/matchmaking.lua
+Fish.Event_Activate	1	scripts/entities/boids/fish.lua
+Fish.Event_Deactivate	1	scripts/entities/boids/fish.lua
+Flash.Event_Stop	1	scripts/entities/render/flash.lua
+Flash.Event_Strike	1	scripts/entities/render/flash.lua
+FogVolume.Event_Fade	1	scripts/entities/render/fogvolume.lua
+FogVolume.Event_FadeTime	1	scripts/entities/render/fogvolume.lua
+FogVolume.Event_FadeValue	1	scripts/entities/render/fogvolume.lua
+FogVolume.Event_Hide	1	scripts/entities/render/fogvolume.lua
+FogVolume.Event_Show	1	scripts/entities/render/fogvolume.lua
+ForbiddenArea.Event_Disable	1	scripts/entities/multiplayer/forbiddenarea.lua
+ForbiddenArea.Event_Enable	1	scripts/entities/multiplayer/forbiddenarea.lua
+Frogs.Event_Activate	1	scripts/entities/boids/frogs.lua
+Frogs.Event_Deactivate	1	scripts/entities/boids/frogs.lua
+Frontend.Client	1	scripts/gamerules/frontend.lua
+Frontend.Server	1	scripts/gamerules/frontend.lua
+Game.CollectBlueprint	1	scripts/entities/playerinteractive/collectblueprint.lua
+Game.DebugDrawCylinder	1	scripts/entities/multiplayer/assaultintel.lua
+Game.DoRayCastFromPlayerToTarget	1	scripts/entities/triggers/cinematictrigger.lua
+Game.DrawLadder	1	scripts/entities/others/ladder.lua
+Game.FastTravelFlowNodeCreated	1	scripts/entities/emergence/fasttraveldestination.lua
+Game.FastTravelTo	1	scripts/entities/emergence/fasttraveldestination.lua
+Game.GetEntitiesInsideArea	1	scripts/entities/triggers/basetrigger.lua
+Game.GetNumModelVariations	1	scripts/entities/actor/basicactor.lua
+Game.GiveReward	1	scripts/entities/playerinteractive/collectcurrency.lua
+Game.HackLinkedDroneFromConsole	1	scripts/entities/others/droneconsole.lua
+Game.IsCheckpointLoad	1	scripts/gamerules/singleplayer.lua
+Game.IsPlayer	1	scripts/entities/triggers/proximitytrigger.lua
+Game.IsPlayerLookingAt	1	scripts/entities/triggers/cinematictrigger.lua
+Game.KillTimer	1	scripts/entities/doors/automaticdoor1piece.lua
+Game.LoadCheckpoint	1	scripts/entities/others/checkpoint.lua
+Game.OnAmmoCrateSpawned	1	scripts/entities/items/ammocrate.lua
+Game.PauseGame	1	scripts/gamerules/singleplayer.lua
+Game.RegisterDetectableByTransponder	1	scripts/utils/entityutils.lua
+Game.RegisterRevivePosition	1	scripts/entities/others/reviveposition.lua
+Game.RegisterWithAutoAimManager	1	scripts/utils/entityutils.lua
+Game.ResetEntity	1	scripts/entities/playerinteractive/interactiveobjectex.lua
+Game.SaveCheckpoint	1	scripts/entities/others/checkpoint.lua
+Game.SeekerAmbientScan	1	scripts/entities/vehicles/implementations/seeker.lua
+Game.SeekerStartScan	1	scripts/entities/vehicles/implementations/seeker.lua
+Game.SetDangerousRigidBodyDangerStatus	1	scripts/entities/multiplayer/dangerousrigidbody.lua
+Game.SetTimer	1	scripts/entities/doors/automaticdoor1piece.lua
+Game.ShowIngameDialog	1	scripts/entities/doors/automaticdoor1piece.lua
+Game.ShowMainMenu	1	scripts/gamerules/singleplayer.lua
+Game.UnregisterDetectableByTransponder	1	scripts/utils/entityutils.lua
+Game.UnregisterFromAutoAimManager	1	scripts/utils/entityutils.lua
+GameAI.AIPatrolPointContinue	1	scripts/entities/ai/aipatrolpoint.lua
+GameAI.CreateStimOnEntity	1	scripts/entities/ai/stimgenerator.lua
+GameAI.GetLocalPlayerEntity	1	scripts/entities/ai/stimgenerator.lua
+GameAI.RegisterPatrolWithPatrolModule	1	scripts/entities/ai/aipatrolpoint.lua
+GameAI.UnregisterPatrolWithPatrolModule	1	scripts/entities/ai/aipatrolpoint.lua
+GameAudio.IsPlayingEntitySignal	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+GameAudio.JustPlayPosSignal	1	scripts/entities/actor/basicactor.lua
+GameAudio.JustPlaySignal	1	scripts/entities/actor/player.lua
+GameAudio.StopEntitySignal	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+GameObjectNetManager.ClRequestSetState	1	scripts/entities/others/switch.lua
+GameObjectNetManager.SvInformClientsOfStateChange_NoUser	1	scripts/entities/physics/animobject.lua
+GameToken.GetToken	1	scripts/gamerules/singleplayer.lua
+GameToken.SetToken	1	scripts/gamerules/singleplayer.lua
+GeomCache.Event_Hide	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_PrecacheTime	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_SetTime	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_Start	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_StartDrawing	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_StartStreaming	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_Stop	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_StopDrawing	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_StopStreaming	1	scripts/entities/render/geomcache.lua
+GeomCache.Event_Unhide	1	scripts/entities/render/geomcache.lua
+GeomEntity.Event_Hide	1	scripts/entities/default/geomentity.lua
+GeomEntity.Event_Remove	1	scripts/entities/default/geomentity.lua
+GeomEntity.Event_UnHide	1	scripts/entities/default/geomentity.lua
+GrabableLedge.Event_Disable	1	scripts/entities/contextualnavigation/grabableledge.lua
+GrabableLedge.Event_Enable	1	scripts/entities/contextualnavigation/grabableledge.lua
+GravityBox.Event_Activate	1	scripts/entities/physics/gravitybox.lua
+GravityBox.Event_Deactivate	1	scripts/entities/physics/gravitybox.lua
+GravityGlobals.AddGravityArea	1	scripts/entities/zerog/gravitysphere.lua
+GravityGlobals.GetPosGravity	1	scripts/utils/zerog.lua
+GravityGlobals.RemoveGravityArea	1	scripts/entities/zerog/gravitysphere.lua
+GravitySphere.Event_Activate	1	scripts/entities/physics/gravitysphere.lua
+GravitySphere.Event_Deactivate	1	scripts/entities/physics/gravitysphere.lua
+GravitySphere.Event_Disable	1	scripts/entities/zerog/gravitysphere.lua
+GravitySphere.Event_Enable	1	scripts/entities/zerog/gravitysphere.lua
+GravityStream.OnUpdate	1	scripts/entities/physics/gravitystream.lua
+GravityValve.Client	1	scripts/entities/physics/gravityvalve.lua
+GravityValve.Event_Disable	1	scripts/entities/physics/gravityvalve.lua
+GravityValve.Event_Enable	1	scripts/entities/physics/gravityvalve.lua
+GravityValve.OnUpdate	1	scripts/entities/physics/gravityvalve.lua
+GravityValve.Server	1	scripts/entities/physics/gravityvalve.lua
+GroundVehicleSpawnPoint.Editor	1	scripts/entities/others/groundvehiclespawnpoint.lua
+HMG.Properties	1	scripts/entities/items/item.lua
+HUD.AddContextNotification	1	scripts/entities/items/ammostash.lua
+HUD.AddEntityToRadar	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+HUD.AddMapIconAutoType	1	scripts/entities/ai/humans/humangrunt_x.lua
+HUD.HideHintMessage	1	scripts/hud/hudutils.lua
+HUD.OpenWeaponConversionScreen	1	scripts/entities/items/weaponconversioncache.lua
+HUD.RemoveEntityFromRadar	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+HUD.SetInstructionObsolete	1	scripts/gamerules/singleplayer.lua
+HUD.ShowHintMessage	1	scripts/hud/hudutils.lua
+HUD_MapIcon.Event_ClearPulse	1	scripts/entities/hud/hud_mapicon.lua
+HUD_MapIcon.Event_OnDisable	1	scripts/entities/hud/hud_mapicon.lua
+HUD_MapIcon.Event_OnEnable	1	scripts/entities/hud/hud_mapicon.lua
+HUD_MapIcon.Event_OnPulse	1	scripts/entities/hud/hud_mapicon.lua
+HUD_MessagePlane.Event_Disable	1	scripts/entities/hud/hud_messageplane.lua
+HUD_MessagePlane.Event_Enable	1	scripts/entities/hud/hud_messageplane.lua
+HamRadio.Event_Disable	1	scripts/entities/playerinteractive/hamradio.lua
+HamRadio.Event_Enable	1	scripts/entities/playerinteractive/hamradio.lua
+HamRadio.Server	1	scripts/entities/playerinteractive/hamradio.lua
+Hazard.Client	1	scripts/entities/others/hazard.lua
+Hazard.Event_Activated	1	scripts/entities/others/hazard.lua
+Hazard.Event_Deactivated	1	scripts/entities/others/hazard.lua
+Hazard.Server	1	scripts/entities/others/hazard.lua
+HealthPackWallMounted.Event_Disable	1	scripts/entities/items/healthpackwallmounted.lua
+HealthPackWallMounted.Event_Enable	1	scripts/entities/items/healthpackwallmounted.lua
+HealthPackWallMounted.Server	1	scripts/entities/items/healthpackwallmounted.lua
+HeavyMP.Expose	1	scripts/entities/ai/multiplayer/heavymp.lua
+HeavyMP2.Expose	1	scripts/entities/ai/multiplayer/heavymp2.lua
+HostileArea.Properties	1	scripts/entities/emergence/hostilearea.lua
+Hud.AddMessage	1	scripts/entities/doors/automaticdoor1piece.lua
+HumanBase.EyeAnimation	1	scripts/entities/ai/humans/mannequinbase.lua
+HumanBase.OnCustomKill	1	scripts/entities/ai/humans/humangrunt_x.lua
+HumanGrunt.Expose	1	scripts/entities/ai/humans/humangrunt.lua
+InteractiveEntity.Client	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_Destroyed	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_DisableScannable	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_DisableUsable	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_EnableScannable	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_EnableUsable	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_Hide	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_Hit	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_ResetProgress	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_SetProgress	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_TurnedOff	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_TurnedOn	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_UnHide	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Event_Use	1	scripts/entities/others/interactiveentity.lua
+InteractiveEntity.Server	1	scripts/entities/others/interactiveentity.lua
+InteractiveObjectEx.AbortUse	1	scripts/entities/playerinteractive/radical.lua
+InteractiveObjectEx.Event_Reset	1	scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.Event_Stop	1	scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.Event_UseOptionID	1	scripts/entities/playerinteractive/interactiveobjectex.lua
+InteractiveObjectEx.OnReset	1	scripts/entities/playerinteractive/radical.lua
+InteractiveObjectEx.OnShutDown	1	scripts/entities/playerinteractive/radical.lua
+InteractiveObjectEx.OnUsed	1	scripts/entities/playerinteractive/radical.lua
+Item.Event_Hide	1	scripts/entities/items/item.lua
+Item.Event_UnHide	1	scripts/entities/items/item.lua
+Item.Event_Use	1	scripts/entities/items/item.lua
+Item.Event_UserId	1	scripts/entities/items/item.lua
+Item.OnUsed	1	scripts/entities/items/item.lua
+Item.Server	1	scripts/entities/items/item.lua
+ItemSystem.GetPackItemByIndex	1	scripts/entities/ai/shared/basicai.lua
+ItemSystem.GetPackNumItems	1	scripts/entities/ai/shared/basicai.lua
+ItemSystem.GetPackPrimaryItem	1	scripts/entities/ai/shared/basicai.lua
+ItemSystem.GiveItemPack	1	scripts/gamerules/singleplayer.lua
+JobBoard.Event_Disable	1	scripts/entities/mission/jobboard.lua
+JobBoard.Event_Enable	1	scripts/entities/mission/jobboard.lua
+JobBoardMgr.EnableJobBoard	1	scripts/entities/mission/jobboard.lua
+JobBoardMgr.OnUpdateProperties	1	scripts/entities/mission/jobboard.lua
+JobBoardMgr.OnUsedJob	1	scripts/entities/mission/jobboarditem.lua
+JobBoardMgr.RegisterJobBoard	1	scripts/entities/mission/jobboard.lua
+JobBoardMgr.UnregisterJobBoard	1	scripts/entities/mission/jobboard.lua
+Journal.CanPickUpJournalEntry	1	scripts/entities/emergence/journalentry.lua
+Journal.PickUpJournalEntry	1	scripts/entities/emergence/journalentry.lua
+Ladder.Event_Disable	1	scripts/entities/others/ladder.lua
+Ladder.Event_Enable	1	scripts/entities/others/ladder.lua
+Ladder.Event_TopBlocked	1	scripts/entities/others/ladder.lua
+Ladder.Event_TopUnblocked	1	scripts/entities/others/ladder.lua
+LedgeObject.Event_Disable	1	scripts/entities/contextualnavigation/ledgeobject.lua
+LedgeObject.Event_Enable	1	scripts/entities/contextualnavigation/ledgeobject.lua
+LedgeObjectStatic.IsClosed	1	scripts/entities/contextualnavigation/ledgeobject.lua
+LedgeObjectStatic.IsShapeOnly	1	scripts/entities/contextualnavigation/ledgeobject.lua
+LedgeObjectStatic.ShapeMaxPoints	1	scripts/entities/contextualnavigation/ledgeobject.lua
+LedgeObjectStatic.ShapeMinPoints	1	scripts/entities/contextualnavigation/ledgeobject.lua
+LevelComment.Event_Hide	1	scripts/entities/others/levelcomment.lua
+LevelComment.Event_UnHide	1	scripts/entities/others/levelcomment.lua
+Light.Event_Active	1	scripts/entities/lights/light.lua
+Light.Event_Disable	1	scripts/entities/lights/light.lua
+Light.Event_Enable	1	scripts/entities/lights/light.lua
+Lightning.Event_Disable	1	scripts/entities/render/lightning.lua
+Lightning.Event_Enable	1	scripts/entities/render/lightning.lua
+Lightning.Event_Strike	1	scripts/entities/render/lightning.lua
+MPDestroyableObjective.Event_ObjectiveStarted	1	scripts/entities/multiplayer/mpdestroyableobjective.lua
+MPDestroyableObjective.FlowEvents	1	scripts/entities/multiplayer/mpdestroyableobjective.lua
+MPDestroyableObjective.Properties	1	scripts/entities/multiplayer/mpdestroyableobjective.lua
+MPDestroyableObjective.Server	1	scripts/entities/multiplayer/mpdestroyableobjective.lua
+MPHoldObjective.FlowEvents	1	scripts/entities/multiplayer/mpholdobjective.lua
+MPObjective.Event_Hide	1	scripts/entities/multiplayer/mpobjective.lua
+MPObjective.Event_ObjectiveStarted	1	scripts/entities/multiplayer/mpobjective.lua
+MPObjective.Event_Show	1	scripts/entities/multiplayer/mpobjective.lua
+MPPlantObjective.Client	1	scripts/entities/multiplayer/mpplantobjective.lua
+MPPlantObjective.Event_ObjectiveStarted	1	scripts/entities/multiplayer/mpplantobjective.lua
+MPPlantObjective.FlowEvents	1	scripts/entities/multiplayer/mpplantobjective.lua
+MPPlantObjective.Properties	1	scripts/entities/multiplayer/mpplantobjective.lua
+MPPlantObjective.Server	1	scripts/entities/multiplayer/mpplantobjective.lua
+MPPushObjective.Event_Hide	1	scripts/entities/multiplayer/mppushobjective.lua
+MPPushObjective.Event_Pause	1	scripts/entities/multiplayer/mppushobjective.lua
+MPPushObjective.Event_Resume	1	scripts/entities/multiplayer/mppushobjective.lua
+MPPushObjective.Event_UnHide	1	scripts/entities/multiplayer/mppushobjective.lua
+MPPushObjective.FlowEvents	1	scripts/entities/multiplayer/mppushobjective.lua
+MPPushObjective.Server	1	scripts/entities/multiplayer/mppushobjective.lua
+MapRegionArea.Event_Fanfare	1	scripts/entities/emergence/mapregionarea.lua
+MapRegionArea.Event_SetHidden	1	scripts/entities/emergence/mapregionarea.lua
+MapRegionArea.Event_SetShowBorder	1	scripts/entities/emergence/mapregionarea.lua
+MapRegionArea.Event_SetVisible	1	scripts/entities/emergence/mapregionarea.lua
+Mine.Event_Activated	1	scripts/entities/others/mine.lua
+Mine.Event_Deactivated	1	scripts/entities/others/mine.lua
+Mine.Event_Detonated	1	scripts/entities/others/mine.lua
+Mine.Event_Disarmed	1	scripts/entities/others/mine.lua
+Mine.Server	1	scripts/entities/others/mine.lua
+MissionHint.Event_Disable	1	scripts/entities/sound/missionhint.lua
+MissionHint.Event_Enable	1	scripts/entities/sound/missionhint.lua
+MissionHint.Event_Play	1	scripts/entities/sound/missionhint.lua
+MissionHint.Event_Stop	1	scripts/entities/sound/missionhint.lua
+MissionObjective.Event_Activate	1	scripts/entities/others/missionobjective.lua
+MissionObjective.Event_Completed	1	scripts/entities/others/missionobjective.lua
+MissionObjective.Event_Deactivate	1	scripts/entities/others/missionobjective.lua
+MissionObjective.Event_Failed	1	scripts/entities/others/missionobjective.lua
+MissionObjective.Event_SilentActivate	1	scripts/entities/others/missionobjective.lua
+MissionObjective.Event_SilentDeactivate	1	scripts/entities/others/missionobjective.lua
+MissionSystem.ActivateObjective	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.CompleteObjectiveSilent	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.DoSkipTo	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.FailObjective	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.GiveMission	1	scripts/entities/others/interactiveentity.lua
+MissionSystem.IncrementObjectiveCounter	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.RemoveObjectiveEntity	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.ResetMissionEntity	1	scripts/entities/others/missionsystemmission.lua
+MissionSystem.SetInitialObjectiveMarkerVisibility	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.SetMissionEntity	1	scripts/entities/others/missionsystemmission.lua
+MissionSystem.SetObjectiveEntity	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.SetObjectiveMarkerVisibility	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.SetStartPosForLocalPlayer	1	scripts/gamerules/singleplayer.lua
+MissionSystem.ShowReminder	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystem.StartMission	1	scripts/entities/others/interactiveentity.lua
+MissionSystemObjective.Event_Activate	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_Complete	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_CompleteSilent	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_DoSkipTo	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_Failed	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_FailedWithReason	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_Hide	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_IncrementCounterAndHide	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_Remind	1	scripts/entities/others/missionsystemobjective.lua
+MissionSystemObjective.Event_Show	1	scripts/entities/others/missionsystemobjective.lua
+MultipleTrigger.Event_Disable	1	scripts/entities/triggers/multipletrigger.lua
+MultipleTrigger.Event_Enable	1	scripts/entities/triggers/multipletrigger.lua
+MultipleTrigger.Event_InputTrigger	1	scripts/entities/triggers/multipletrigger.lua
+MultipleTrigger.Event_OutputTrigger	1	scripts/entities/triggers/multipletrigger.lua
+MusicEndTheme.Client_OnEnterArea	1	scripts/entities/sound/musicendtheme.lua
+MusicEndTheme.Client_OnLeaveArea	1	scripts/entities/sound/musicendtheme.lua
+MusicEndTheme.Client_OnProceedFadeArea	1	scripts/entities/sound/musicendtheme.lua
+MusicEndTheme.Event_Stop	1	scripts/entities/sound/musicendtheme.lua
+MusicLogic.SetEvent	1	scripts/entities/actor/basicactor.lua
+MusicLogic.StartLogic	1	scripts/entities/sound/musiclogictrigger.lua
+MusicLogic.StopLogic	1	scripts/entities/sound/musiclogictrigger.lua
+MusicLogicTrigger.Client_OnEnterArea	1	scripts/entities/sound/musiclogictrigger.lua
+MusicLogicTrigger.Client_OnLeaveArea	1	scripts/entities/sound/musiclogictrigger.lua
+MusicLogicTrigger.Event_Disable	1	scripts/entities/sound/musiclogictrigger.lua
+MusicLogicTrigger.Event_Enable	1	scripts/entities/sound/musiclogictrigger.lua
+MusicMoodSelector.Client_OnEnterArea	1	scripts/entities/sound/musicmoodselector.lua
+MusicMoodSelector.Client_OnLeaveArea	1	scripts/entities/sound/musicmoodselector.lua
+MusicMoodSelector.Client_OnProceedFadeArea	1	scripts/entities/sound/musicmoodselector.lua
+MusicMoodSelector.Event_ResetDefaultMood	1	scripts/entities/sound/musicmoodselector.lua
+MusicMoodSelector.Event_SetDefaultMood	1	scripts/entities/sound/musicmoodselector.lua
+MusicMoodSelector.Event_SetMood	1	scripts/entities/sound/musicmoodselector.lua
+MusicMoodSelector.InsideAreaRefCount	1	scripts/entities/sound/musicmoodselector.lua
+MusicPlayPattern.Client_OnEnterArea	1	scripts/entities/sound/musicplaypattern.lua
+MusicPlayPattern.Event_PlayPattern	1	scripts/entities/sound/musicplaypattern.lua
+MusicStinger.Client_OnEnterArea	1	scripts/entities/sound/musicstinger.lua
+MusicStinger.Client_OnLeaveArea	1	scripts/entities/sound/musicstinger.lua
+MusicStinger.Client_OnProceedFadeArea	1	scripts/entities/sound/musicstinger.lua
+MusicStinger.Event_Play	1	scripts/entities/sound/musicstinger.lua
+MusicThemeSelector.Client_OnEnterArea	1	scripts/entities/sound/musicthemeselector.lua
+MusicThemeSelector.Client_OnLeaveArea	1	scripts/entities/sound/musicthemeselector.lua
+MusicThemeSelector.Client_OnProceedFadeArea	1	scripts/entities/sound/musicthemeselector.lua
+MusicThemeSelector.Event_EndTheme	1	scripts/entities/sound/musicthemeselector.lua
+MusicThemeSelector.Event_Reset	1	scripts/entities/sound/musicthemeselector.lua
+MusicThemeSelector.Event_SetTheme	1	scripts/entities/sound/musicthemeselector.lua
+ParticleEffect.Client	1	scripts/entities/particle/particleeffect.lua
+ParticleEffect.DefaultState	1	scripts/entities/particle/particleeffect.lua
+ParticleEffect.Event_Disable	1	scripts/entities/particle/particleeffect.lua
+ParticleEffect.Event_Enable	1	scripts/entities/particle/particleeffect.lua
+ParticleEffect.Event_Kill	1	scripts/entities/particle/particleeffect.lua
+ParticleEffect.Event_Restart	1	scripts/entities/particle/particleeffect.lua
+ParticleEffect.Event_Spawn	1	scripts/entities/particle/particleeffect.lua
+PersistentMapIcons.Disable	1	scripts/entities/hud/hud_mapicon.lua
+PersistentMapIcons.Discover	1	scripts/entities/hud/hud_mapicon.lua
+PersistentMapIcons.Enable	1	scripts/entities/hud/hud_mapicon.lua
+Personalities.GetPersonalityTags	1	scripts/entities/ai/humans/humanbase.lua
+Personalities.GivePersonality	1	scripts/entities/ai/humans/humanbase.lua
+PhotoEntity.Event_Disable	1	scripts/entities/default/photoentity.lua
+PhotoEntity.Event_Enable	1	scripts/entities/default/photoentity.lua
+Physics.RegisterExplosionShape	1	scripts/physics.lua
+PhysicsSoundsTable.Hard	1	scripts/entities/others/breakableobject.lua
+PhysicsSoundsTable.Soft	1	scripts/entities/others/breakableobject.lua
+Player.Client	1	scripts/entities/actor/player.lua
+Player.Expose	1	scripts/entities/actor/player.lua
+Player.Server	1	scripts/entities/actor/player.lua
+Player.SignalData	1	scripts/entities/actor/player.lua
+PlayerModelChanger.Event_ChangePlayerModel	1	scripts/entities/others/playermodelchanger.lua
+PlayerModelChanger.Event_Reset	1	scripts/entities/others/playermodelchanger.lua
+Police.Expose	1	scripts/entities/ai/humans/police.lua
+PopulationArea.Event_HardDisable	1	scripts/entities/emergence/populationarea.lua
+PopulationArea.Event_HardEnable	1	scripts/entities/emergence/populationarea.lua
+PopulationArea.Event_Kill	1	scripts/entities/emergence/populationarea.lua
+PopulationArea.Event_ResetPopulation	1	scripts/entities/emergence/populationarea.lua
+PopulationArea.Event_SoftDisable	1	scripts/entities/emergence/populationarea.lua
+PopulationArea.Event_SoftEnable	1	scripts/entities/emergence/populationarea.lua
+PrefabInstanceObject.Event_1	1	scripts/entities/render/prefabinstanceobject.lua
+PrefabInstanceObject.Event_2	1	scripts/entities/render/prefabinstanceobject.lua
+PrefabInstanceObject.Event_3	1	scripts/entities/render/prefabinstanceobject.lua
+PrefabInstanceObject.Event_4	1	scripts/entities/render/prefabinstanceobject.lua
+PrefabInstanceObject.Event_5	1	scripts/entities/render/prefabinstanceobject.lua
+PrefabInstanceObject.Event_6	1	scripts/entities/render/prefabinstanceobject.lua
+PressurizedObject.Client	1	scripts/entities/physics/pressurizedobject.lua
+PressurizedObject.Event_Hide	1	scripts/entities/physics/pressurizedobject.lua
+PressurizedObject.Event_Hit	1	scripts/entities/physics/pressurizedobject.lua
+PressurizedObject.Event_UnHide	1	scripts/entities/physics/pressurizedobject.lua
+PressurizedObject.Server	1	scripts/entities/physics/pressurizedobject.lua
+PrismObject.Event_Hide	1	scripts/entities/render/prismobject.lua
+PrismObject.Event_Show	1	scripts/entities/render/prismobject.lua
+ProtectedBinds.GetPersistantStat	1	scripts/datapatcher/runonce.lua
+ProtectedBinds.GetProfileAttribute	1	scripts/datapatcher/runonce.lua
+ProtectedBinds.SavePersistantStatsToBlaze	1	scripts/datapatcher/runonce.lua
+ProtectedBinds.SetPersistantStat	1	scripts/datapatcher/runonce.lua
+ProtectedBinds.SetProfileAttribute	1	scripts/datapatcher/runonce.lua
+ProximityTrigger.Client	1	scripts/entities/triggers/proximitytrigger.lua
+ProximityTrigger.Server	1	scripts/entities/triggers/proximitytrigger.lua
+RaisingWater.Event_RaiseWater	1	scripts/entities/others/raisingwater.lua
+RaisingWater.Event_StopWater	1	scripts/entities/others/raisingwater.lua
+RandomAmbientSound.Client_Active_OnLeaveArea	1	scripts/entities/sound/randomambientsound.lua
+RandomAmbientSound.Client_Active_OnProceedFadeArea	1	scripts/entities/sound/randomambientsound.lua
+RandomAmbientSound.Client_Active_OnTimer	1	scripts/entities/sound/randomambientsound.lua
+RandomAmbientSound.Client_Inactive_OnEnterArea	1	scripts/entities/sound/randomambientsound.lua
+RandomAmbientSoundPreset.Client_Active_OnEnterArea	1	scripts/entities/sound/randomambientsoundpreset.lua
+RandomAmbientSoundPreset.Client_Active_OnLeaveArea	1	scripts/entities/sound/randomambientsoundpreset.lua
+RandomAmbientSoundPreset.Client_Active_OnProceedFadeArea	1	scripts/entities/sound/randomambientsoundpreset.lua
+RandomAmbientSoundPreset.Client_Active_OnTimer	1	scripts/entities/sound/randomambientsoundpreset.lua
+RandomAmbientSoundPreset.Client_Inactive_OnEnterArea	1	scripts/entities/sound/randomambientsoundpreset.lua
+RandomSoundVolume.Event_Activate	1	scripts/entities/sound/randomsoundvolume.lua
+RandomSoundVolume.Event_Deactivate	1	scripts/entities/sound/randomsoundvolume.lua
+RandomSoundVolume.Event_Radius	1	scripts/entities/sound/randomsoundvolume.lua
+RandomSoundVolume.Event_SoundName	1	scripts/entities/sound/randomsoundvolume.lua
+ResistanceNetworkAccessPoint.Client	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+ResistanceNetworkAccessPoint.Event_Activate	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+ResistanceNetworkAccessPoint.Event_Deactivate	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+ResistanceNetworkAccessPoint.Event_Disable	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+ResistanceNetworkAccessPoint.Event_Enable	1	scripts/entities/others/resistancenetworkaccesspoint.lua
+ReverbVolume.Event_Activate	1	scripts/entities/sound/reverbvolume.lua
+ReverbVolume.Event_Deactivate	1	scripts/entities/sound/reverbvolume.lua
+ReverbVolume.RegisterReverb	1	scripts/entities/sound/reverbvolume.lua
+ReverbVolume.UnregisterReverb	1	scripts/entities/sound/reverbvolume.lua
+ReverbVolume.UpdateReverb	1	scripts/entities/sound/reverbvolume.lua
+RevivePosition.Event_Disable	1	scripts/entities/others/reviveposition.lua
+RevivePosition.Event_Enable	1	scripts/entities/others/reviveposition.lua
+RigidBody.Event_Activate	1	scripts/entities/others/rigidbody.lua
+RigidBody.Event_AddImpulse	1	scripts/entities/others/rigidbody.lua
+RigidBody.Event_Hide	1	scripts/entities/others/rigidbody.lua
+RigidBody.Event_OnTouch	1	scripts/entities/others/rigidbody.lua
+RigidBody.Event_Show	1	scripts/entities/others/rigidbody.lua
+RigidBody.OnReset	1	scripts/entities/vehicles/destroyedvehicle.lua
+RigidBodyEx.Client	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_Activate	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_DisableCollisions	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_EnableCollisions	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_Hide	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_MakeInvulnerable	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_MakeVulnerable	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_Ragdollize	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_RePhysicalize	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_Remove	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_ResetHealth	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_ScheduleRespawn	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_SwitchToMaterial1	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_SwitchToMaterial2	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_SwitchToMaterialOriginal	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_UnHide	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.Event_Used	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.FlowEvents	1	scripts/entities/multiplayer/dangerousrigidbody.lua
+RigidBodyEx.OnDamage	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.OnPhysicsBreak	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyEx.OnReset	1	scripts/entities/items/scavengablestash.lua
+RigidBodyEx.OnSpawn	1	scripts/entities/items/scavengablestash.lua
+RigidBodyEx.Server	1	scripts/entities/physics/rigidbodyex.lua
+RigidBodyLight.Client	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.Event_Disable	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.Event_DisableUsable	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.Event_Enable	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.Event_EnableUsable	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.Event_Hide	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.Event_UnHide	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.Event_Use	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.OnDamage	1	scripts/entities/lights/rigidbodylight.lua
+RigidBodyLight.OnPhysicsBreak	1	scripts/entities/lights/rigidbodylight.lua
+RippableTurretGun.Properties	1	scripts/entities/items/item.lua
+Rope.Event_ChainBroken	1	scripts/entities/physics/rope.lua
+Rope.Server	1	scripts/entities/physics/rope.lua
+RopeEntity.Event_BreakEnd	1	scripts/entities/default/ropeentity.lua
+RopeEntity.Event_BreakStart	1	scripts/entities/default/ropeentity.lua
+RopeEntity.Event_Hide	1	scripts/entities/default/ropeentity.lua
+RopeEntity.Event_Remove	1	scripts/entities/default/ropeentity.lua
+RopeEntity.Event_UnHide	1	scripts/entities/default/ropeentity.lua
+ScavengableStash.Client	1	scripts/entities/items/scavengablestash.lua
+ScavengableStash.Event_ResetScavengable	1	scripts/entities/items/scavengablestash.lua
+ScavengableStash.Event_SetPosition	1	scripts/entities/items/scavengablestash.lua
+ScavengableStash.FlowEvents	1	scripts/entities/items/scavengablestash.lua
+ScavengableStash.Server	1	scripts/entities/items/scavengablestash.lua
+Script.LoadScript	1	scripts/tweaksystem.lua
+Script.ReloadEntityScript	1	scripts/entities/physics/gravitystream.lua
+SectorGateway.Disable	1	scripts/entities/emergence/sectorgateway.lua
+SectorGateway.Enable	1	scripts/entities/emergence/sectorgateway.lua
+SectorGroup.Client	1	scripts/entities/multiplayer/sectorgroup.lua
+SectorGroup.Event_Disable	1	scripts/entities/multiplayer/sectorgroup.lua
+SectorGroup.Event_Enable	1	scripts/entities/multiplayer/sectorgroup.lua
+SectorGroup.Server	1	scripts/entities/multiplayer/sectorgroup.lua
+SectorMgr.AddSectorGateway	1	scripts/entities/emergence/sectorgateway.lua
+SectorMgr.OnPropertyChange	1	scripts/entities/emergence/sector.lua
+SectorMgr.RemoveSectorGateway	1	scripts/entities/emergence/sectorgateway.lua
+SectorMgr.ToggleGatewayActive	1	scripts/entities/emergence/sectorgateway.lua
+Seeker.Event_AmbientScanDisable	1	scripts/entities/vehicles/implementations/seeker.lua
+Seeker.Event_AmbientScanEnable	1	scripts/entities/vehicles/implementations/seeker.lua
+Seeker.Event_StartScan	1	scripts/entities/vehicles/implementations/seeker.lua
+Server.BroadcastCommand	1	scripts/entities/zerog/gravitysphere.lua
+Set.Check	1	scripts/utils/containers.lua
+Set.Merge	1	scripts/utils/containers.lua
+Set.Size	1	scripts/utils/containers.lua
+Set.Test	1	scripts/utils/containers.lua
+Set.countTable	1	scripts/utils/containers.lua
+Set.throwAnError	1	scripts/utils/containers.lua
+Shake.Event_Disable	1	scripts/entities/environment/shake.lua
+Shake.Event_Enable	1	scripts/entities/environment/shake.lua
+ShootingTarget.Event_Activated	1	scripts/entities/others/shootingtarget.lua
+ShootingTarget.Event_Deactivated	1	scripts/entities/others/shootingtarget.lua
+ShootingTarget.Server	1	scripts/entities/others/shootingtarget.lua
+Simulation.bFixedDamping	1	scripts/utils/entityutils.lua
+Simulation.bUseSimpleSolver	1	scripts/utils/entityutils.lua
+SinglePlayer.AreUsable	1	scripts/gamerules/gamerulesutils.lua
+SinglePlayer.Client	1	scripts/gamerules/singleplayer.lua
+SinglePlayer.CreateExplosion	1	scripts/gamerules/gamerulesutils.lua
+SinglePlayer.CreateHit	1	scripts/gamerules/gamerulesutils.lua
+SinglePlayer.EquipActor	1	scripts/gamerules/gamerulesutils.lua
+SinglePlayer.ProcessActorDamage	1	scripts/gamerules/gamerulesutils.lua
+SinglePlayer.Server	1	scripts/gamerules/singleplayer.lua
+SniperMP.Expose	1	scripts/entities/ai/multiplayer/snipermp.lua
+SoldierMP.Expose	1	scripts/entities/ai/multiplayer/soldiermp.lua
+SoldierMP2.Expose	1	scripts/entities/ai/multiplayer/soldiermp2.lua
+Sound.GetSoundLength	1	scripts/entities/actor/player.lua
+Sound.GetSoundVolume	1	scripts/entities/sound/ambientvolume.lua
+Sound.IsSoundLooped	1	scripts/entities/sound/soundeventspot.lua
+Sound.LoadStreamSound	1	scripts/entities/sound/randomambientsoundpreset.lua
+Sound.PlayEx	1	scripts/entities/sound/randomsoundvolume.lua
+Sound.PlayPattern	1	scripts/entities/sound/musicplaypattern.lua
+Sound.PlayStinger	1	scripts/entities/sound/musicstinger.lua
+Sound.RegisterSoundMood	1	scripts/entities/sound/soundmoodvolume.lua
+Sound.RegisterWeightedEaxEnvironment	1	scripts/entities/sound/reverbvolume.lua
+Sound.RotateVectorAroundR	1	scripts/entities/sound/soundeventspot.lua
+Sound.SetFadeTime	1	scripts/entities/sound/ambientvolume.lua
+Sound.SetMusicTheme	1	scripts/entities/sound/musicthemeselector.lua
+Sound.SetObstructionOffset	1	scripts/entities/sound/soundeventspot.lua
+Sound.UnregisterSoundMood	1	scripts/entities/sound/soundmoodvolume.lua
+Sound.UnregisterWeightedEaxEnvironment	1	scripts/entities/sound/reverbvolume.lua
+Sound.UpdateSoundMood	1	scripts/entities/sound/soundmoodvolume.lua
+Sound.UpdateWeightedEaxEnvironment	1	scripts/entities/sound/reverbvolume.lua
+SoundEventSpot.Event_Disable	1	scripts/entities/sound/soundeventspot.lua
+SoundEventSpot.Event_Enable	1	scripts/entities/sound/soundeventspot.lua
+SoundEventSpot.Event_Once	1	scripts/entities/sound/soundeventspot.lua
+SoundEventSpot.Event_ParamName	1	scripts/entities/sound/soundeventspot.lua
+SoundEventSpot.Event_ParamValue	1	scripts/entities/sound/soundeventspot.lua
+SoundEventSpot.Event_Play	1	scripts/entities/sound/soundeventspot.lua
+SoundEventSpot.Event_Stop	1	scripts/entities/sound/soundeventspot.lua
+SoundExclusive.Client_Active_OnEnterArea	1	scripts/entities/sound/soundexclusive.lua
+SoundExclusive.Client_Active_OnLeaveArea	1	scripts/entities/sound/soundexclusive.lua
+SoundExclusive.Client_Active_OnProceedFadeArea	1	scripts/entities/sound/soundexclusive.lua
+SoundExclusive.Client_Active_OnTimer	1	scripts/entities/sound/soundexclusive.lua
+SoundExclusive.Client_Inactive_OnEnterArea	1	scripts/entities/sound/soundexclusive.lua
+SoundExclusivePreset.Client_Active_OnEnterArea	1	scripts/entities/sound/soundexclusivepreset.lua
+SoundExclusivePreset.Client_Active_OnLeaveArea	1	scripts/entities/sound/soundexclusivepreset.lua
+SoundExclusivePreset.Client_Active_OnProceedFadeArea	1	scripts/entities/sound/soundexclusivepreset.lua
+SoundExclusivePreset.Client_Active_OnTimer	1	scripts/entities/sound/soundexclusivepreset.lua
+SoundExclusivePreset.Client_Inactive_OnEnterArea	1	scripts/entities/sound/soundexclusivepreset.lua
+SoundMoodVolume.Event_Activate	1	scripts/entities/sound/soundmoodvolume.lua
+SoundMoodVolume.Event_Deactivate	1	scripts/entities/sound/soundmoodvolume.lua
+SoundMoodVolume.Event_Fade	1	scripts/entities/sound/soundmoodvolume.lua
+SoundMoodVolume.RegisterSoundMood	1	scripts/entities/sound/soundmoodvolume.lua
+SoundMoodVolume.UnregisterSoundMood	1	scripts/entities/sound/soundmoodvolume.lua
+SoundMoodVolume.UpdateSoundMood	1	scripts/entities/sound/soundmoodvolume.lua
+SoundSpot.Client	1	scripts/entities/sound/soundspot.lua
+SoundSpot.Event_Disable	1	scripts/entities/sound/soundspot.lua
+SoundSpot.Event_Enable	1	scripts/entities/sound/soundspot.lua
+SoundSpot.Event_Play	1	scripts/entities/sound/soundspot.lua
+SoundSpot.Event_Stop	1	scripts/entities/sound/soundspot.lua
+SoundSupressor.Event_TurnOff	1	scripts/entities/others/soundsupressor.lua
+SoundSupressor.Event_TurnOn	1	scripts/entities/others/soundsupressor.lua
+SpawnGroup.Client	1	scripts/entities/multiplayer/spawngroup.lua
+SpawnGroup.Event_Disable	1	scripts/entities/multiplayer/spawngroup.lua
+SpawnGroup.Event_Enable	1	scripts/entities/multiplayer/spawngroup.lua
+SpawnGroup.Server	1	scripts/entities/multiplayer/spawngroup.lua
+SpawnPoint.Event_Disable	1	scripts/entities/others/spawnpoint.lua
+SpawnPoint.Event_Enable	1	scripts/entities/others/spawnpoint.lua
+SpawnPoint.Event_Spawn	1	scripts/entities/others/spawnpoint.lua
+SpectatorPoint.Client	1	scripts/entities/multiplayer/spectatorpoint.lua
+SpectatorPoint.Server	1	scripts/entities/multiplayer/spectatorpoint.lua
+SpotterScannable.Event_Disable	1	scripts/entities/others/spotterscannable.lua
+SpotterScannable.Event_Enable	1	scripts/entities/others/spotterscannable.lua
+StimGenerator.Event_Disable	1	scripts/entities/ai/stimgenerator.lua
+StimGenerator.Event_Enable	1	scripts/entities/ai/stimgenerator.lua
+StimGenerator.Event_SetCreatorId	1	scripts/entities/ai/stimgenerator.lua
+StimGenerator.Event_SetPositionId	1	scripts/entities/ai/stimgenerator.lua
+StringStream.New	1	scripts/saveutils.lua
+StringStream.Reset	1	scripts/saveutils.lua
+StringStream.buffer	1	scripts/saveutils.lua
+Switch.Event_Destroyed	1	scripts/entities/others/switch.lua
+Switch.Event_Disable	1	scripts/entities/others/switch.lua
+Switch.Event_Enable	1	scripts/entities/others/switch.lua
+Switch.Event_Hide	1	scripts/entities/others/switch.lua
+Switch.Event_Hit	1	scripts/entities/others/switch.lua
+Switch.Event_Switch	1	scripts/entities/others/switch.lua
+Switch.Event_TurnedOff	1	scripts/entities/others/switch.lua
+Switch.Event_TurnedOn	1	scripts/entities/others/switch.lua
+Switch.Event_Unhide	1	scripts/entities/others/switch.lua
+System.BookmarkEntity	1	scripts/entities/ai/aiwave.lua
+System.GetEntities	1	scripts/utils/entityutils.lua
+System.GetEntitiesByClass	1	scripts/entities/actor/basicactor.lua
+System.GetEntityClass	1	scripts/entities/others/mine.lua
+System.GetEntityIdByGUID64	1	scripts/entities/ai/aiwave.lua
+System.GetFrameID	1	scripts/entities/actor/basicactor.lua
+System.GetSurfaceTypeIdByName	1	scripts/entities/physics/rope.lua
+System.GetTerrainElevation	1	scripts/entities/others/mine.lua
+System.GetUserName	1	scripts/tweaksystem.lua
+System.GetViewCameraDir	1	scripts/entities/render/lightning.lua
+System.GetViewCameraFov	1	scripts/entities/triggers/cinematictrigger.lua
+System.GetWind	1	scripts/entities/others/wind.lua
+System.IsPointVisible	1	scripts/entities/triggers/cinematictrigger.lua
+System.RegisterVisRegSamplePoint	1	scripts/entities/others/visregsamplepoint.lua
+System.SetScreenFx	1	scripts/entities/others/hazard.lua
+System.SetVolumetricFogModifiers	1	scripts/entities/render/fog.lua
+System.SetWaterVolumeOffset	1	scripts/entities/others/raisingwater.lua
+System.SetWind	1	scripts/entities/others/wind.lua
+System.ShowDebugger	1	scripts/utils/containers.lua
+System.UnbookmarkEntity	1	scripts/entities/ai/aiwave.lua
+System.ViewDistanceGet	1	scripts/entities/render/viewdist.lua
+System.ViewDistanceSet	1	scripts/entities/render/viewdist.lua
+System.Warning	1	scripts/entities/ai/aiwave.lua
+Tannoy.Event_OnDamaged	1	scripts/entities/sound/tannoy.lua
+Tannoy.Event_OnDestroyed	1	scripts/entities/sound/tannoy.lua
+TeamRandomSoundVolume.MAX_TEAM_COUNT	1	scripts/entities/multiplayer/teamrandomsoundvolume.lua
+TeamRandomSoundVolume.Properties	1	scripts/entities/multiplayer/teamrandomsoundvolume.lua
+TeamSoundSpot.MAX_TEAM_COUNT	1	scripts/entities/multiplayer/teamsoundspot.lua
+TeamSoundSpot.Properties	1	scripts/entities/multiplayer/teamsoundspot.lua
+Television.Event_Register	1	scripts/entities/playerinteractive/television.lua
+Television.Event_Unregister	1	scripts/entities/playerinteractive/television.lua
+Tornado.Event_Disable	1	scripts/entities/environment/tornado.lua
+Tornado.Event_Enable	1	scripts/entities/environment/tornado.lua
+TransportHelicopter_HF2.Event_Debug	1	scripts/entities/vehicles/implementations/transporthelicopter_hf2.lua
+Tweaks.ReloadStructure	1	scripts/tweaksconfig.lua
+UprisingEventPoint.Server	1	scripts/entities/emergence/uprisingeventpoint.lua
+VVVArea.Client	1	scripts/entities/ai/vvvarea.lua
+VVVArea.Server	1	scripts/entities/ai/vvvarea.lua
+Vehicle.GetOptionalScript	1	scripts/entities/vehicles/vehiclepool.lua
+Vehicle.GetVehicleImplementations	1	scripts/entities/vehicles/vehiclesystem.lua
+Vehicle.ReloadSystem	1	scripts/entities/vehicles/vehiclesystem.lua
+VehicleBase.Client	1	scripts/entities/vehicles/vehiclebase.lua
+VehicleBase.OnPowerChanged	1	scripts/entities/vehicles/implementations/seeker.lua
+VehicleBase.OnVehicleDestroyedAI	1	scripts/entities/vehicles/implementations/seeker.lua
+VehicleBase.ResetVehicleBase	1	scripts/entities/vehicles/implementations/seeker.lua
+VehicleBase.Server	1	scripts/entities/vehicles/vehiclebase.lua
+VehicleWeapon.Properties	1	scripts/entities/items/item.lua
+ViewDist.Event_Disable	1	scripts/entities/render/viewdist.lua
+ViewDist.Event_Enable	1	scripts/entities/render/viewdist.lua
+VisRegSamplePoint.Event_AfterSampling	1	scripts/entities/others/visregsamplepoint.lua
+VisRegSamplePoint.Event_BeforeSampling	1	scripts/entities/others/visregsamplepoint.lua
+VolumeObject.Event_Hide	1	scripts/entities/render/volumeobject.lua
+VolumeObject.Event_Show	1	scripts/entities/render/volumeobject.lua
+WaterPuddle.Event_Hide	1	scripts/entities/environment/waterpuddle.lua
+WaterPuddle.Event_UnHide	1	scripts/entities/environment/waterpuddle.lua
+WaterRipplesGenerator.Event_AutoSpawn	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_Disable	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_Enable	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SetFrequency	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SetRandomFreq	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SetRandomOffset	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SetRandomScale	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SetRandomStrength	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SetScale	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SetStrength	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterRipplesGenerator.Event_SpawnOnMovement	1	scripts/entities/environment/waterripplesgenerator.lua
+WaterVolume.Event_Hide	1	scripts/entities/environment/watervolume.lua
+WaterVolume.Event_PhysicsDisable	1	scripts/entities/environment/watervolume.lua
+WaterVolume.Event_PhysicsEnable	1	scripts/entities/environment/watervolume.lua
+WaterVolume.Event_UnHide	1	scripts/entities/environment/watervolume.lua
+WhitePhosphorusLauncher.Properties	1	scripts/entities/items/item.lua
+Wind.Event_Disable	1	scripts/entities/others/wind.lua
+Wind.Event_Enable	1	scripts/entities/others/wind.lua
+WindArea.Event_Activate	1	scripts/entities/physics/windarea.lua
+WindArea.Event_Deactivate	1	scripts/entities/physics/windarea.lua
+entity.actor	1	scripts/entities/ai/shared/basicaievent.lua
+g_Vectors.down	1	scripts/entities/others/mine.lua
+g_Vectors.tempColor	1	scripts/utils/math.lua
+g_Vectors.up	1	scripts/gamerules/singleplayer.lua
+g_Vectors.v100	1	scripts/entities/sound/soundeventspot.lua
+g_Vectors.v111	1	scripts/gamerules/singleplayer.lua
+g_Vectors.vecMathTemp1	1	scripts/entities/items/itemsystemmath.lua
+g_Vectors.vecMathTemp2	1	scripts/entities/items/itemsystemmath.lua
+g_gameRules.CanEnterVehicle	1	scripts/entities/vehicles/vehiclebase.lua
+g_gameRules.Client	1	scripts/entities/multiplayer/btbbombsite.lua
+g_gameRules.ClientViewShake	1	scripts/entities/others/camerashake.lua
+g_gameRules.EquipActor	1	scripts/entities/actor/basicactor.lua
+g_gameRules.OnEnterVehicleSeat	1	scripts/entities/vehicles/vehiclebase.lua
+g_gameRules.OnLeaveVehicleSeat	1	scripts/entities/vehicles/vehiclebase.lua
+g_gameRules.OnVehicleUnlocked	1	scripts/entities/vehicles/vehiclepool.lua
+g_gameRules.ProcessActorDamage	1	scripts/entities/actor/basicactor.lua
+g_localActor.IsDead	1	scripts/entities/sound/missionhint.lua
+g_localActor.SetModel	1	scripts/entities/others/playermodelchanger.lua
+g_localActor.SetWorldPos	1	scripts/entities/others/spawnpoint.lua
+mapPlotCharName.len	1	scripts/entities/ai/humans/humangrunt_x.lua
+math.floor	1	scripts/gamerules/singleplayer.lua
+math.randomseed	1	scripts/utils/math.lua
+os.time	1	scripts/utils/math.lua
+passenger.IsDead	1	scripts/entities/vehicles/vehiclebase.lua
+passenger.ai	1	scripts/entities/vehicles/vehiclebase.lua
+player.GetName	1	scripts/gamerules/singleplayer.lua
+player.SetWorldPos	1	scripts/gamerules/singleplayer.lua
+player.actor	1	scripts/gamerules/singleplayer.lua
+props.object_Model	1	scripts/utils/entityutils.lua
+self.ABox	1	scripts/entities/sound/randomambientsound.lua
+self.FlashSounds	1	scripts/entities/sound/randomambientsound.lua
+self.GotoState	1	scripts/entities/sound/randomambientsound.lua
+self.Initialized	1	scripts/entities/sound/randomambientsound.lua
+self.LoadSounds	1	scripts/entities/sound/randomambientsound.lua
+self.SetTimer	1	scripts/entities/sound/randomambientsound.lua
+self.fLastFadeCoeff	1	scripts/entities/sound/randomambientsound.lua
+self.maxChance	1	scripts/entities/sound/randomambientsound.lua
+string.gsub	1	scripts/entities/actor/basicactor.lua
+string.rep	1	scripts/saveutils.lua
+table.foreach	1	scripts/saveutils.lua
